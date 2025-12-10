@@ -43,1127 +43,5597 @@ f. Service User Group (KPL): the establishment, membership, and role of the KPL,
 
 #### a_cov.dta
 - **Description**: Survey Data: Module A, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 40
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `acov02a1`: Kode Pewawancara — string
+  - `acov02b1`: Kode Editor — string
+  - `acov02c1`: Kode Supervisor — string
+  - `atk`: Total Kunjungan — numeric
+  - `acov03a_1`: Tanggal wawancara Kunjungan — numeric
+  - `acov03b_1`: Bulan wawancara Kunjungan — numeric
+  - `acov03c_1`: Tahun wawancara Kunjungan — numeric
+  - `acov04a_1`: Jam mulai wawancara — numeric
+  - `acov04b_1`: Menit mulai wawancara — numeric
+  - `acov04c_1`: Jam akhir wawancara — numeric
+  - `acov04d_1`: Menit akhir wawancara — numeric
+  - `acov05_1`: Hasil ku_1njungan — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `acov06_1`: Alasan tidak/belum selesai wawancara — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `acov03a_2`: Tanggal wawancara Kunjungan — numeric
+  - `acov03b_2`: Bulan wawancara Kunjungan — numeric
+  - `acov03c_2`: Tahun wawancara Kunjungan — numeric
+  - `acov04a_2`: Jam mulai wawancara — numeric
+  - `acov04b_2`: Menit mulai wawancara — numeric
+  - `acov04c_2`: Jam akhir wawancara — numeric
+  - `acov04d_2`: Menit akhir wawancara — numeric
+  - `acov05_2`: Hasil ku_2njungan — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `acov06_2`: Alasan tidak/belum selesai wawancara — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak)
+  - `acov03a_3`: Tanggal wawancara Kunjungan — numeric
+  - `acov03b_3`: Bulan wawancara Kunjungan — numeric
+  - `acov03c_3`: Tahun wawancara Kunjungan — numeric
+  - `acov04a_3`: Jam mulai wawancara — numeric
+  - `acov04b_3`: Menit mulai wawancara — numeric
+  - `acov04c_3`: Jam akhir wawancara — numeric
+  - `acov04d_3`: Menit akhir wawancara — numeric
+  - `acov05_3`: Hasil ku_3njungan — categorical (1. Selesai)
+  - `acov06_3`: Alasan tidak/belum selesai wawancara — categorical (no labels)
+  - `acov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `acov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `acov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `acov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa tanpa kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `acov08_ot`: Pemeriksaan oleh Supervisor#Lainnya,___ — string
+  - `acov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tanpa kesalahan, 2. Data dientri dan dikoreksi)
+  - `acov09_ot`: Pemeriksaan oleh Editor#Lainnya,___ — string
 
 #### a_cp.dta
 - **Description**: Survey Data: Module A, Section CP part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 17
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `anote1`: Interview note — string
+  - `anote2`: Interview note — string
+  - `anote3`: Interview note — string
+  - `anote4`: Interview note — string
+  - `anote5`: Interview note — string
+  - `anote6`: Interview note — string
+  - `anote7`: Interview note — string
+  - `anote8`: Interview note — string
+  - `anote9`: Interview note — string
+  - `anote10`: Interview note — string
+  - `anote11`: Interview note — string
+  - `anote12`: Interview note — string
+  - `anote13`: Interview note — string
+  - `anote14`: Interview note — string
+  - `anote15`: Interview note — string
 
 #### a_cp0.dta
 - **Description**: Survey Data: Module A, Section CP part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 10
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `acp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (1.Indonesia, 2.Melayu)
+  - `acp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#others — string
+  - `acp02`: Bahasa lain apa yang digunakan? — string
+  - `acp02oth`: Bahasa lain apa yang digunakan?#others — string
+  - `acp03`: Siapa saja (orang lain selain responden) yang hadir pada saat wawancara berlangs — string
+  - `acp03oth`: Siapa saja (orang lain selain responden) yang hadir pada saat wawancara berlangs — string
+  - `acp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik)
+  - `acp05`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
 
 #### a_ik01.dta
 - **Description**: Survey Data: Module A, Section IK part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1175
+- **Variables**: 7
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `aik01type`: Jenis sarana listrik telekomunikasi — string
+  - `aik01`: Apakah di desa ini terdapat sarana [â€¦]? — categorical (1.Ada, 3.Tidak ada)
+  - `aik02`: Berapa persentase keluarga yang menggunakan jenis sarana [â€¦]? — numeric
+  - `aik03`: Bagaimana jaringan / sinyal jenis sarana [â€¦] di desa ini? — categorical (1.Tidak lancar/Lemah, 2.Tidak stabil, 3.Lancar/kuat)
+  - `aik04`: Nama operator / pengelola jenis sarana — string
 
 #### a_ik05.dta
 - **Description**: Survey Data: Module A, Section IK part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 6
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `aik05`: Apakah ada Base Transceiver Station (BTS) atau menara telepon seluler di desa in — categorical (1.Ya, 3.Tidak ada)
+  - `aik05a`: Operator seluler apa yang memberikan sinyal paling baik di desa ini? — categorical (2.PT. XL Axiata: XL, 3.PT. Indosat Ooredoo: Matrix, Indosat, IM3, 4.PT. Sampoerna Telekomunikasi Indonesia: Ceria, 5.PT. Telekomunikasi Selular (Telkomsel): Kartu Halo, Simpati, As, Loop, 6.PT. Smartfren: Smartfren, 96. Tidak ada sinyal operator seluler yang bisa ditangkap)
+  - `aik06`: Bahan bakar yang digunakan oleh sebagian besar keluarga di desa ini untuk memasa — categorical (2.LPG, 3.Minyak tanah, 4.Kayu bakar)
+  - `aik06oth`: Bahan bakar yang digunakan oleh sebagian besar keluarga di desa ini untuk memasa — string
 
 #### a_ikd.dta
 - **Description**: Survey Data: Module A, Section IKD
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 24
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `aikd02`: Apa jabatan Ibu/Bapak di desa ini? — categorical (1.Kepala desa, 2.PJS SK resmi, 3.Sekretaris desa, 4.Kepala urusan, 5.Lainnya)
+  - `aikd02oth`: Apa jabatan Ibu/Bapak di desa ini?#others — string
+  - `aikd03`: Apakah posisi kepala desa saat ini sedang lowong/kosong? — categorical (1.Ya,posisi kepala desa kosong, 3.Tidak ,posisi terisi)
+  - `aikd04mth`: Sejak kapan posisi tersebut lowong/kosong?#bulan — numeric
+  - `aikd04yr`: Sejak kapan posisi tersebut lowong/kosong?#tahun — numeric
+  - `aikd05`: INFORMASI SIAPAKAH YANG AKAN RESPONDEN JELASKAN? — categorical (1.Kepala desa, 2.PJS SK resmi, 3.Sekretaris desa, 4.Kepala urusan)
+  - `aikd06mth`: Sejak kapan Ibu/Bapak menjabat sebagai [IKD05] di desa ini?#bulan — numeric
+  - `aikd06yr`: Sejak kapan Ibu/Bapak menjabat sebagai [IKD05] di desa ini?#tahun — numeric
+  - `aikd07`: Jenis kelamin [IKD05]? — categorical (1.Laki-laki, 3.Perempuan)
+  - `aikd08x`: Berapa umur Ibu/Bapak?#option — categorical (1.Tahun___)
+  - `aikd08`: Berapa umur Ibu/Bapak? — numeric
+  - `aikd09`: Apa status perkawinan Ibu/Bapak? — categorical (1.Belum menikah, 2.Menikah, 4.Cerai mati)
+  - `aikd10`: Pendidikan tertinggi yang ditamatkan Ibu/Bapak? — categorical (4.SMP/Sederajat, 5.SMU/Sederajat, 6.D1/D2/D3, 7.D4/S1)
+  - `aikd11`: Apakah agama yang dianut Ibu/Bapak? — categorical (1.Islam, 2.Kristen, 3.Katholik)
+  - `aikd11oth`: Apakah agama yang dianut Ibu/Bapak?#others — string
+  - `aikd12`: Nama suku/etnis Ibu/Bapak? — string
+  - `aikd13`: Dimana tempat lahir Ibu/Bapak? — categorical (1.Di desa ini, 2.Di desa yang berbeda dalam satu kecamatan, 3.Di kecamatan yang berbeda dalam satu kabupaten, 4.Di kabupaten yang berbeda dalam satu provinsi, 5.Propinsi lain, sebutkan)
+  - `aikd135`: Dimana tempat lahir Ibu/Bapak?#nama provinsi — string
+  - `aikd14`: Dimana tempat tinggal Ibu/Bapak saat ini? — categorical (1.Di desa ini, 2.Di desa yang berbeda dalam satu kecamatan, 3.Di kecamatan yang berbeda dalam satu kabupaten)
+  - `aikd145`: Dimana tempat tinggal Ibu/Bapak saat ini?#nama provinsi — string
+  - `aikd15x`: Sejak kapan Ibu/Bapak mulai tinggal di [IKD14] tersebut?#option — categorical (1.Tahun___, 8.Tidak tahu)
+  - `aikd15`: Sejak kapan Ibu/Bapak mulai tinggal di [IKD14] tersebut? — numeric
 
 #### a_kd1.dta
 - **Description**: Survey Data: Module A, Section KD part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2115
+- **Variables**: 11
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `akd01type`: Bentuk perkelahian — string
+  - `akd01`: Selama satu tahun terakhir, apakah ada kejadian perkelahian massal berupa — categorical (1.Ya, 3.Tidak ada)
+  - `akd02`: Selama satu tahun terakhir, berapa jumlah perkelahian massal berupa — numeric
+  - `akd03`: Apakah ada korban yang meninggal pada perkelahian massal berupa [â€¦], — categorical (1.Ya, 3.Tidak ada)
+  - `akd04`: Apakah ada korban luka luka pada perkelahian massal berupa [â€¦] — categorical (1.Ya, 3.Tidak ada)
+  - `akd05`: Apakah ada kerusakan bangunan/kendaraan pada perkelahian massal berupa [â€¦] — categorical (1.Ya, 3.Tidak ada)
+  - `akd06`: Penyebab Utama terjadinya perkelahian massal berupa [â€¦] — categorical (1.Keramaian, 7.Dendam lama, 8.Ketidakpuasan atas kebijakan/pelayanan, 9.Penguasaaan SDA, 95.Lainnya)
+  - `akd06oth`: Penyebab Utama terjadinya perkelahian massal berupa [â€¦]#others — string
+  - `akd01tyoth`: Jenis perkelahian lainnya__________ — string
 
 #### a_lk.dta
 - **Description**: Survey Data: Module A, Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 8
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `alk1cd`: Kode Propinsi — numeric
+  - `alk2cd`: Kode Kabupaten/Kota — numeric
+  - `alk3cd`: Kode Kecamatan — numeric
+  - `alk4cd`: Kode Kel/Desa — numeric
+  - `alk81`: Telepon — categorical (6. Tidak ada)
+  - `alk92`: hp — categorical (1. Handphone, 6. Tidak ada)
 
 #### a_not.dta
 - **Description**: Survey Data: Module A, Section NOT
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 223
+- **Variables**: 5
+- **Variables**:
+  - `id`: Village ID — string
+  - `nmvar`: Varriabel terkait — string
+  - `date`: Tanggal — string
+  - `time`: Waktu — string
+  - `note`: Catatan pewawancara — string
 
 #### a_pd1.dta
 - **Description**: Survey Data: Module A, Section PD part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 27
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apd01a`: Berapa jumlah Satuan Lingkungan Setempat (SLS) terkecil di bawah desa di desa in — numeric
+  - `apd01b`: Berapa jumlah Satuan Lingkungan Setempat (SLS) terkecil di bawah desa di desa in — numeric
+  - `apd01c`: Berapa jumlah Satuan Lingkungan Setempat (SLS) terkecil di bawah desa di desa in — numeric
+  - `apd02a`: Jumlah Penduduk laki-laki — string
+  - `apd02b`: Jumlah Penduduk Perempuan — string
+  - `apd02c`: Jumlah KK — string
+  - `apd02ax`: Sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apd02adoc`: Sumber data dokumen:_____ — string
+  - `apd02amth`: Bulan sumber data — numeric
+  - `apd02ayr`: Tahun sumber data — numeric
+  - `apd03x`: Jumlah penduduk usia sekolah #option — string
+  - `apd03a`: Jumlah penduduk usia sekolah 4-6 tahun — string
+  - `apd03b`: Jumlah penduduk usia sekolah 7-12 tahun — string
+  - `apd03c`: Jumlah penduduk usia sekolah 13-15 tahun — string
+  - `apd03d`: Jumlah penduduk usia sekolah 16-20 tahun — string
+  - `apd03ax`: Sumber data — categorical (1.Dokumen, 3.Perkiraan, 8.Tidak tahu)
+  - `apd03adoc`: Sumber data dokumen:_____ — string
+  - `apd03amth`: Bulan sumber data — numeric
+  - `apd03ayr`: Tahun sumber data — numeric
+  - `apd05ax`: Sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apd05adoc`: Sumber data dokumen:_____ — string
+  - `apd05amth`: Bulan sumber data — numeric
+  - `apd05ayr`: Tahun sumber data — numeric
+  - `apd11`: Berapa persen penduduk di desa ini yang berasal dari transmigran? — numeric
+  - `apd12`: Berapa persen penduduk di desa ini yang berasal dari Pulau Jawa? — numeric
 
 #### a_pd4.dta
 - **Description**: Survey Data: Module A, Section PD part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 705
+- **Variables**: 5
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apd04type`: Type pendatang — string
+  - `apd04`: Dalam 12 bulan terakhir, apakah ada penduduk pendatang yang berasal ... — categorical (1.Ya, 3.Tidak ada)
+  - `apd05`: Berapa jumlah penduduk pendatang [â€¦]  di desa ini? — numeric
 
 #### a_pd6.dta
 - **Description**: Survey Data: Module A, Section PD part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1645
+- **Variables**: 5
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apd06type`: Jenis Agama — string
+  - `apd06`: Berapa persentase warga desa yang menganut agama [â€¦]? — numeric
+  - `apd06tyoth`: Agama Lainnya________ — string
 
 #### a_pd7.dta
 - **Description**: Survey Data: Module A, Section PD part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 660
+- **Variables**: 5
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apd07type`: Sequence Number — numeric
+  - `apd07`: Sebutkan Tiga kelompok suku/etnis terbanyak di desa ini — string
+  - `apd08`: Berapa persentase warga desa ini yang berasal dari suku/etnis [â€¦]? — numeric
 
 #### a_pdd01.dta
 - **Description**: Survey Data: Module A, Section PDD part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 81
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apdd01`: Berapa persen jumlah warga desa yang berumur 16 tahun ke atas yang dapat baca, t — numeric
+  - `apdd05a`: Seberapa sering Ibu/Bapak bertemu formal dengan kepala sekolah atau guru [SD Sam — categorical (1.Tidak Pernah, 2. Jarang/Kadang-Kadang, 3. Sering)
+  - `apdd05b`: Seberapa sering Ibu/Bapak bertemu informal dengan kepala sekolah atau guru [SD S — categorical (1.Tidak Pernah, 2. Jarang/Kadang-Kadang, 3. Sering)
+  - `apdd05xx`: PEWAWANCARA PERIKSA :APAKAH DESA SAMPEL TERMASUK DESA TREATMENT PROGRAM KIAT GUR — categorical (1.Ya, 3.Tidak)
+  - `apdd05c`: Apakah Ibu/Bapak mengetahui program KIAT Guru tersebut? — categorical (1.Ya, 3.Tidak)
+  - `apdd05d`: Apakah Ibu/Bapak pernah mengikuti kegiatan yang berhubungan dengan Program KIAT — categorical (1.Ya, 3.Tidak)
+  - `apdd05e`: Berapa kali Ibu/Bapak mengikuti kegiatan KIAT GURU tersebut? — categorical (1.1 Kali, 2.2-3 kali, 3.Lebih dari 3 kali)
+  - `apdd05f`: Apakah Ibu/Bapak adalah anggota Kelompok Pengguna Layanan dari Program KIAT Guru — categorical (1.Ya, 3.Tidak)
+  - `apdd05g`: Apakah ada aparat desa lain yang pernah mengikuti/menghadiri kegiatan Program KI — categorical (1.Ya, 3.Tidak)
+  - `apdd05h`: Apakah aparat desa lain tersebut [PDD05g] adalah anggota Kelompok Pengguna Layan — categorical (1.Ya, 3.Tidak, 8.TIDAK TAHU)
+  - `apdd05i`: Penilaian terhadap KIAT Guru menghasilkan kerjasama yang lebih baik antara guru — numeric
+  - `apdd05j`: Penilaian terhadap KIAT Guru meningkatkan ketegangan antara guru, orang tua dan — numeric
+  - `apdd05k`: Seberapa puaskah Ibu/Bapak terhadap penerapan KIAT Guru di sekolah dasar? — numeric
+  - `apdd05l`: Seberapa puaskah Ibu/Bapak terhadap hasil KIAT Guru dalam meningkatkan keberhasi — numeric
+  - `apdd05m`: Apakah pihak Desa mendukung program KIAT Guru? — categorical (1.Ya, 3.Tidak)
+  - `apdd05n`: Bentuk dukungan seperti apa yang diberikan pihak Desa untuk program KIAT Guru? — string
+  - `apdd05noth`: Bentuk dukungan seperti apa yang diberikan pihak Desa untuk program KIAT Guru?#o — string
+  - `apdd05o_1`: Apa alasan pihak Desa tidak memberikan dukungan untuk program KIAT Guru?#1 — string
+  - `apdd05o_2`: Apa alasan pihak Desa tidak memberikan dukungan untuk program KIAT Guru?#2 — string
+  - `apdd05o_3`: Apa alasan pihak Desa tidak memberikan dukungan untuk program KIAT Guru?#3 — string
+  - `apdd05p`: Pernahkah Ibu/Bapak mendengar program KIAT Guru diterapkan di beberapa sekolah d — categorical (1.Ya, 3.Tidak)
+  - `apdd05q`: Apakah ada inisiatif baru tentang pendidikan di sekolah dasar di desa ini setela — categorical (1.Ya, 3.Tidak)
+  - `apdd05r`: Inisiatif baru apakah yang telah Ibu/Bapak mulai lakukan sebagai hasil belajar m — string
+  - `apdd05roth`: Inisiatif baru apakah yang telah Ibu/Bapak mulai lakukan sebagai hasil belajar m — string
+  - `apdd06`: DOKUMEN YANG  TERSEDIA :REALISASI PELAKSANAAN ANGGARAN PENDAPATAN DAN BELANJA DE — string
+  - `apdd07aa`: Jumlah anggaran:Pendapatan asli desa — numeric
+  - `apdd07ba`: Jumlah anggaran:Pendapatan asli desa #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08a1a`: Jumlah realisasi:Pendapatan asli desa — numeric
+  - `apdd08ba`: Jumlah realisasi:Pendapatan asli desa #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd07ab`: Jumlah anggaran:Pendapatan transfer — numeric
+  - `apdd07bb`: Jumlah anggaran:Pendapatan transfer #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08a1b`: Jumlah anggaran:Pendapatan transfer — numeric
+  - `apdd08bb`: Jumlah anggaran:Pendapatan transfer #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd07ac`: Jumlah anggaran:Pendapatan lain-lain — numeric
+  - `apdd07bc`: Jumlah anggaran:Pendapatan lain-lain#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08a1c`: Jumlah realisasi:Pendapatan lain-lain — numeric
+  - `apdd08bc`: Jumlah realisasi:Pendapatan lain-lain#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd07ad`: Jumlah anggaran:Jumlah Pendapatan — numeric
+  - `apdd07bd`: Jumlah anggaran: Jumlah Pendapatan#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08a1d`: Jumlah realisasi:Jumlah Pendapatan — numeric
+  - `apdd08bd`: Jumlah realisasi:Jumlah Pendapatan#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aa`: Jumlah anggaran:Belanja Bidang Penyelenggaraan Pemerintahan Desa — numeric
+  - `apdd09ba`: Jumlah anggaran:Belanja Bidang Penyelenggaraan Pemerintahan Desa#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1a`: Jumlah realisasi:Belanja Bidang Penyelenggaraan Pemerintahan Desa — numeric
+  - `apdd10ba`: Jumlah realisasi:Belanja Bidang Penyelenggaraan Pemerintahan Desa#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09ab`: Jumlah anggaran:Belanja Pelaksanaan Pembangunan Desa — numeric
+  - `apdd09bb`: Jumlah anggaran:Belanja Pelaksanaan Pembangunan Desa#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1b`: Jumlah realisasi:Belanja Pelaksanaan Pembangunan Desa — numeric
+  - `apdd10bb`: Jumlah realisasi:Belanja Pelaksanaan Pembangunan Desa#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09ac`: Jumlah anggaran:Belanja Pembinaan Kemasyarakatan — numeric
+  - `apdd09bc`: Jumlah anggaran:Belanja Pembinaan Kemasyarakatan#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1c`: Jumlah realisasi:Belanja Pembinaan Kemasyarakatan — numeric
+  - `apdd10bc`: Jumlah realisasi:Belanja Pembinaan Kemasyarakatan#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09ad`: Jumlah anggaran:Belanja Bidang Pemberdayaan Masyarakat — numeric
+  - `apdd09bd`: Jumlah anggaran:Belanja Bidang Pemberdayaan Masyarakat#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1d`: Jumlah realisasi:Belanja Bidang Pemberdayaan Masyarakat — numeric
+  - `apdd10bd`: Jumlah realisasi:Belanja Bidang Pemberdayaan Masyarakat#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09ae`: Jumlah anggaran:Belanja Bidang Pendidikan Fisik — numeric
+  - `apdd09be`: Jumlah anggaran:Belanja Bidang Pendidikan Fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1e`: Jumlah realisasi:Belanja Bidang Pendidikan Fisik — numeric
+  - `apdd10be`: Jumlah realisasi:Belanja Bidang Pendidikan Fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09af`: Jumlah anggaran:Belanja Bidang Pendidikan Non-Fisik — numeric
+  - `apdd09bf`: Jumlah anggaran:Belanja Bidang Pendidikan Non-Fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1f`: Jumlah realisasi:Belanja Bidang Pendidikan Non-Fisik — numeric
+  - `apdd10bf`: Jumlah realisasi:Belanja Bidang Pendidikan Non-Fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09ag`: Jumlah anggaran:Belanja Bidang Tidak Terduga — numeric
+  - `apdd09bg`: Jumlah anggaran:Belanja Bidang Tidak Terduga#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1g`: Jumlah realisasi:Belanja Bidang Tidak Terduga — numeric
+  - `apdd10bg`: Jumlah realisasi:Belanja Bidang Tidak Terduga#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09ah`: Jumlah anggaran:Jumlah Belanja — numeric
+  - `apdd09bh`: Jumlah anggaran:Jumlah Belanja#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10a1h`: Jumlah realisasi:Jumlah Belanja — numeric
+  - `apdd10bh`: Jumlah realisasi:Jumlah Belanja#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd11`: Apakah pendidikan sudah masuk ke dalam  RPJMDes? — categorical (1.Sudah, 3.Belum, 6.Tidak ada RPJMDES, 8.Tidak tahu)
+  - `apdd12_1`: Tolong Ibu/Bapak sebutkan tiga hal utama yang menyebabkan pendidikan belum masuk — string
+  - `apdd12_2`: Tolong Ibu/Bapak sebutkan tiga hal utama yang menyebabkan pendidikan belum masuk — string
+  - `apdd12_3`: Tolong Ibu/Bapak sebutkan tiga hal utama yang menyebabkan pendidikan belum masuk — string
+  - `apdd13row`: jumlah baris apdd13 — numeric
+  - `apdd13arow`: jumlah baris apdd13a — numeric
 
 #### a_pdd02.dta
 - **Description**: Survey Data: Module A, Section PDD part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 11
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apdd02type`: Jenis sekolah — numeric
+  - `apdd02`: Apakah di desa ini terdapat sarana? — categorical (1.Ya, 3.Tidak ada)
+  - `apdd03`: Berapa jumlah fasilitas yang ada di desa ini — numeric
+  - `apdd04x`: Jarak ke Sarana Pendidikan terdekat dari Kantor kepala Desa#option — categorical (1.Ya)
+  - `apdd04`: Jarak ke Sarana Pendidikan terdekat dari Kantor kepala Desa — numeric
+  - `apdd05x`: Waktu tempuh ke Sarana Pendidikan terdekat dengan jenis angkutan yang sering dig — categorical (1.Ya)
+  - `apdd05dy`: Waktu tempuh ke Sarana Pendidikan terdekat dengan jenis angkutan yang sering dig — numeric
+  - `apdd05hr`: Waktu tempuh ke Sarana Pendidikan terdekat dengan jenis angkutan yang sering dig — numeric
+  - `apdd05mnt`: Waktu tempuh ke Sarana Pendidikan terdekat dengan jenis angkutan yang sering dig — numeric
 
 #### a_pdd07a.dta
 - **Description**: Survey Data: Module A, Section PDD part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 52
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apdd06a`: DOKUMEN LPJ YANG  TERSEDIA :PELAKSANAAN APBDes PERIODE JANUARI 2017â€“DESEMBER — string
+  - `apdd07aaa`: Jumlah anggaran:Pendapatan asli desa — numeric
+  - `apdd07aba`: Jumlah anggaran:Pendapatan asli desa #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08aaa`: Jumlah realisasi:Pendapatan asli desa — numeric
+  - `apdd08aba`: Jumlah realisasi:Pendapatan asli desa #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd07aab`: Jumlah anggaran:Pendapatan transfer — numeric
+  - `apdd07abb`: Jumlah anggaran:Pendapatan transfer #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08aab`: Jumlah realisasi:Pendapatan transfer — numeric
+  - `apdd08abb`: Jumlah realisasi:Pendapatan transfer #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd07aac`: Jumlah anggaran:Pendapatan lain-lain — numeric
+  - `apdd07abc`: Jumlah anggaran:Pendapatan lain-lain #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08aac`: Jumlah realisasi:Pendapatan lain-lain — numeric
+  - `apdd08abc`: Jumlah realisasi:Pendapatan lain-lain #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd07aad`: Jumlah anggaran:Jumlah pendapatan — numeric
+  - `apdd07abd`: Jumlah anggaran:Jumlah pendapatan  #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd08aad`: Jumlah realisasi:Jumlah pendapatan — numeric
+  - `apdd08abd`: Jumlah realisasi:Jumlah pendapatan  #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aaa`: Jumlah anggaran:Belanja bidang penyelenggaraan pemerintah desa — numeric
+  - `apdd09aba`: Jumlah anggaran:Belanja bidang penyelenggaraan pemerintah desa#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aaa`: Jumlah realisasi:Belanja bidang penyelenggaraan pemerintah desa — numeric
+  - `apdd10aba`: Jumlah realisasi:Belanja bidang penyelenggaraan pemerintah desa#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aab`: Jumlah anggaran:Belanja pelaksanaan pembangunan desa — numeric
+  - `apdd09abb`: Jumlah anggaran:Belanja pelaksanaan pembangunan desa #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aab`: Jumlah realisasi:Belanja pelaksanaan pembangunan desa — numeric
+  - `apdd10abb`: Jumlah realisasi:Belanja pelaksanaan pembangunan desa #sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aac`: Jumlah anggaran:Belanja pembinaan kemasyarakatan — numeric
+  - `apdd09abc`: Jumlah anggaran:Belanja pembinaan kemasyarakatan#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aac`: Jumlah realisasi:Belanja pembinaan kemasyarakatan — numeric
+  - `apdd10abc`: Jumlah realisasi:Belanja pembinaan kemasyarakatan#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aad`: Jumlah anggaran:Belanja bidang pemberdayaan masyarakat — numeric
+  - `apdd09abd`: Jumlah anggaran:Belanja bidang pemberdayaan masyarakat#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aad`: Jumlah realisasi:Belanja bidang pemberdayaan masyarakat — numeric
+  - `apdd10abd`: Jumlah realisasi:Belanja bidang pemberdayaan masyarakat#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aae`: Jumlah anggaran:Belanja bidang pendidikan fisik — numeric
+  - `apdd09abe`: Jumlah anggaran:Belanja bidang pendidikan fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aae`: Jumlah realisasi:Belanja bidang pendidikan fisik — numeric
+  - `apdd10abe`: Jumlah realisasi:Belanja bidang pendidikan fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aaf`: Jumlah anggaran:Belanja bidang pendidikan non fisik — numeric
+  - `apdd09abf`: Jumlah anggaran:Belanja bidang pendidikan non fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aaf`: Jumlah realisasi:Belanja bidang pendidikan non fisik — numeric
+  - `apdd10abf`: Jumlah realisasi:Belanja bidang pendidikan non fisik#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aag`: Jumlah anggaran:Belanja bidang tidak terduga — numeric
+  - `apdd09abg`: Jumlah anggaran:Belanja bidang tidak terduga#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aag`: Jumlah realisasi:Belanja bidang tidak terduga — numeric
+  - `apdd10abg`: Jumlah realisasi:Belanja bidang tidak terduga#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd09aah`: Jumlah anggaran:Jumlah belanja total — numeric
+  - `apdd09abh`: Jumlah anggaran:Jumlah belanja total#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd10aah`: Jumlah realisasi:Jumlah belanja total — numeric
+  - `apdd10abh`: Jumlah realisasi:Jumlah belanja total#sumber data — categorical (1.Dokumen, 3.Perkiraan)
+  - `apdd16x`: APAKAH DESA SAMPEL TERMASUK DESA INTERVENSI PROGRAM KIAT GURU? — categorical (1.Ya, 3.Tidak, 9.Missing)
 
 #### a_pdd13.dta
 - **Description**: Survey Data: Module A, Section PDD part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 148
+- **Variables**: 7
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apdd13type`: sequence number — string
+  - `apdd13`: Sebutkan jenis kegiatan yang terkait dengan pendidikan periode 1 tahun ke belaka — string
+  - `apdd14`: Masuk ke dalam kategori belanja apa kegiatan [â€¦]? — categorical (2.Pelaksanaan pembangunan desa, 3.Pembinaan masyarakat, 4.Pemberdayaan masyarakat, 95.Lainnya)
+  - `apdd14oth`: Masuk ke dalam kategori belanja apa kegiatan [â€¦]?#others — string
+  - `apdd15`: Berapa jumlah realisasi dana untuk kegiatan [...] periode 1 tahun ke belakang — numeric
 
 #### a_pdd13a.dta
 - **Description**: Survey Data: Module A, Section PDD part 5
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 277
+- **Variables**: 7
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apdd13atype`: sequence number — string
+  - `apdd13a`: Sebutkan jenis kegiatan yang terkait dengan pendidikan periode Januari 2017 â€“ — string
+  - `apdd14a`: Masuk ke dalam kategori belanja apa kegiatan [â€¦]? — categorical (1.Penyelenggaraan pemerintahan desa, 2.Pelaksanaan pembangunan desa, 3.Pembinaan masyarakat, 4.Pemberdayaan masyarakat, 5.Tak terduga, 95.Lainnya)
+  - `apdd14aoth`: Masuk ke dalam kategori belanja apa kegiatan [â€¦]?#Lainnya — string
+  - `apdd15a`: Berapa jumlah realisasii dana APBDes untuk kegiatan [...]pada periode Januari 20 — numeric
 
 #### a_pdd17.dta
 - **Description**: Survey Data: Module A, Section PDD part 6
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 585
+- **Variables**: 6
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `apdd17type`: Jenias Kegiatan — string
+  - `apdd17`: Apakah pemerintah desa mengalokasikan APBDes yang berasal dari Dana Desa untuk k — categorical (1.Ya, 3.Tidak)
+  - `apdd18a`: Berapa jumlah alokasi APBDes dari Dana Desa untuk [...]? — numeric
+  - `apdd18b`: Berapa jumlah alokasi APBDes dari Dana Desa untuk [...]?#sumber data — categorical (1.DOKUMEN, 3.PERKIRAAN)
 
 #### a_td.dta
 - **Description**: Survey Data: Module A, Section TD
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 235
+- **Variables**: 44
+- **Variables**:
+  - `villageid_new`: Village ID — string
+  - `aea`: VillageID — string
+  - `atd01_1`: 3 (tiga) macam tanaman pangan dan non pangan yang paling banyak diusahakan#1 — string
+  - `atd01_2`: 3 (tiga) macam tanaman pangan dan non pangan yang paling banyak diusahakan#2 — string
+  - `atd01_3`: 3 (tiga) macam tanaman pangan dan non pangan yang paling banyak diusahakan#3 — string
+  - `atd02nma`: Nama tanaman yang paling sering ditanam #1 — string
+  - `atd02xa`: Bulan panen tanaman1 — numeric
+  - `atd02nmb`: Nama tanaman yang paling sering ditanam #2 — string
+  - `atd02xb`: Bulan panen tanaman2 — numeric
+  - `atd02nmc`: Nama tanaman yang paling sering ditanam #1 — string
+  - `atd02xc`: Bulan panen tanaman3 — numeric
+  - `atd02xab`: Bulan panen tanaman1 — numeric
+  - `atd02xac`: Bulan panen tanaman1 — numeric
+  - `atd02xad`: Bulan panen tanaman1 — numeric
+  - `atd02xae`: Bulan panen tanaman1 — numeric
+  - `atd02xaf`: Bulan panen tanaman1 — numeric
+  - `atd02xag`: Bulan panen tanaman1 — numeric
+  - `atd02xah`: Bulan panen tanaman1 — numeric
+  - `atd02xai`: Bulan panen tanaman1 — numeric
+  - `atd02xaj`: Bulan panen tanaman1 — numeric
+  - `atd02xak`: Bulan panen tanaman1 — numeric
+  - `atd02xal`: Bulan panen tanaman1 — numeric
+  - `atd02xbb`: Bulan panen tanaman2 — numeric
+  - `atd02xbc`: Bulan panen tanaman2 — numeric
+  - `atd02xbd`: Bulan panen tanaman2 — numeric
+  - `atd02xbe`: Bulan panen tanaman2 — numeric
+  - `atd02xbf`: Bulan panen tanaman2 — numeric
+  - `atd02xbg`: Bulan panen tanaman2 — numeric
+  - `atd02xbh`: Bulan panen tanaman2 — numeric
+  - `atd02xbi`: Bulan panen tanaman2 — numeric
+  - `atd02xbj`: Bulan panen tanaman2 — numeric
+  - `atd02xbk`: Bulan panen tanaman2 — numeric
+  - `atd02xbl`: Bulan panen tanaman2 — numeric
+  - `atd02xcb`: Bulan panen tanaman3 — numeric
+  - `atd02xcc`: Bulan panen tanaman3 — numeric
+  - `atd02xcd`: Bulan panen tanaman3 — numeric
+  - `atd02xce`: Bulan panen tanaman3 — numeric
+  - `atd02xcf`: Bulan panen tanaman3 — numeric
+  - `atd02xcg`: Bulan panen tanaman3 — numeric
+  - `atd02xch`: Bulan panen tanaman3 — numeric
+  - `atd02xci`: Bulan panen tanaman3 — numeric
+  - `atd02xcj`: Bulan panen tanaman3 — numeric
+  - `atd02xck`: Bulan panen tanaman3 — numeric
+  - `atd02xcl`: Bulan panen tanaman3 — numeric
 
----
 
 ### Module B: School Principal (Buku B)
 
 #### b_ag01.dta
 - **Description**: Survey Data: Module B, Section AG part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1080
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: ID WILCAH — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bag01type`: Sumber anggaran — string
+  - `bag01`: Apakah dalam tahun anggaran 2017, sekolah ini menerima Dana Operasional dari [â — categorical (1.Ya, 3.Tidak)
+  - `bag02`: Berapakah jumlah dana yang diperoleh dari [â€¦..] ? — numeric
+  - `bago2doc`: sumber dokumen — categorical (1.Dokumen, 3.Perkiraan)
 
 #### b_ag03.dta
 - **Description**: Survey Data: Module B, Section AG part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2970
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: ID WILCAH — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bag03type`: Jenis pengeluaran — numeric
+  - `bag03x`: Opsi pengeluaran — categorical (1.Rp.______, 6.Tidak berlaku, 8.Tidak tahu, 9.MIssing)
+  - `bag03`: Nilai pengeluaran — numeric
+  - `bag03doc`: Sumber data dari nilai pengeluaran — categorical (1.Dokumen, 3.Perkiraan)
+  - `bag03tyoth`: Jenis pengeluaran lainnya — string
 
 #### b_ag04.dta
 - **Description**: Survey Data: Module B, Section AG part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2430
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: ID WILCAH — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bag04type`: Jenis pungutan atau iuran apa saja yang dikenakan pada orang tua murid di sekola — string
+  - `bag04x`: Opsi dari nilai — categorical (1.Rp.______, 6.Tidak berlaku, 8.Tidak tahu)
+  - `bag04`: Nilai pungutan — numeric
+  - `bag04doc`: Sumber data dari nilai pungutan — categorical (1.Dokumen, 3.Perkiraan, 9.Missing)
+  - `bag04tyoth`: Jenis pungutan atau iuran lainnya — string
 
 #### b_ag05.dta
 - **Description**: Survey Data: Module B, Section AG part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1080
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: ID WILCAH — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bag05type`: sumber dana operasional dari sumber-sumber lain — string
+  - `bag05x`: Opsi nilai — categorical (1.Rp.__________, 6.Tidak berlaku, 9.MIssing)
+  - `bag05`: Nilai dana operasional dari sumber-sumber lain — numeric
+  - `bag05tyoth`: sumber dana operasional lain dari sumber-sumber lain — string
 
 #### b_ag06.dta
 - **Description**: Survey Data: Module B, Section AG part 5
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bag06a`: Persen Sumber dana operasional sekolah dari Pemerintah (Pusat, Provinsi, Kab/Kot — numeric
+  - `bag06b`: Persen Sumber dana operasional sekolah dari Iuran Masyarakat Desa — numeric
+  - `bag06c`: Persen Sumber dana operasional sekolah dari Pungutan/Iuran Orang Tua Murid — numeric
+  - `bag06d`: Persen Sumber dana operasional sekolah dari Sumber-sumber lain — numeric
+  - `bag06e`: Persen Sumber dana operasional sekolah dari Total — numeric
 
 #### b_cov.dta
 - **Description**: Survey Data: Module B, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 305
+- **Variables**: 46
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bcov01a`: JENIS RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `bcov01b`: JENIS SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `bcov02a1`: Kode Pewawancara — string
+  - `bcov02b1`: Kode Editor — string
+  - `bcov02c1`: Code Supervisor — string
+  - `btk`: Total Kunjungan — numeric
+  - `bcov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `bcov03b_1`: Bulan Kunjungan 1 — numeric
+  - `bcov03c_1`: Tahun Kunjungan 1 — numeric
+  - `bcov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `bcov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `bcov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `bcov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `bcov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `bcov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 9. Missing)
+  - `bcov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `bcov03b_2`: Bulan Kunjungan 2 — numeric
+  - `bcov03c_2`: Tahun Kunjungan 2 — numeric
+  - `bcov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `bcov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `bcov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `bcov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `bcov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `bcov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `bcov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `bcov03b_3`: Bulan Kunjungan 3 — numeric
+  - `bcov03c_3`: Tahun Kunjungan 3 — numeric
+  - `bcov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `bcov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `bcov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `bcov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `bcov05_3`: Hasil kunjungan 3 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `bcov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (1. Tidak ada di tempat / Tidak ditemukan)
+  - `bcov06c`: Consent respondent — categorical (1.Ya, 3.Tidak, 9.Missing)
+  - `bcov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `bcov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `bcov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tanpa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `bcov08_ot`: Lainnya,___ — string
+  - `bcov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tanpa kesalahan, 2. Data dientri dan dikoreksi)
+  - `bcov09_ot`: Lainnya,___ — string
 
 #### b_cov_upd.dta
 - **Description**: Survey Data: Module B, Section Cover (Updated)
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 47
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bcov01a`: JENIS RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `bcov01b`: JENIS SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `bcov02a1`: Kode Pewawancara — string
+  - `bcov02b1`: Kode Editor — string
+  - `bcov02c1`: Code Supervisor — string
+  - `btk`: Total Kunjungan — numeric
+  - `bcov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `bcov03b_1`: Bulan Kunjungan 1 — numeric
+  - `bcov03c_1`: Tahun Kunjungan 1 — numeric
+  - `bcov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `bcov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `bcov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `bcov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `bcov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `bcov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `bcov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `bcov03b_2`: Bulan Kunjungan 2 — numeric
+  - `bcov03c_2`: Tahun Kunjungan 2 — numeric
+  - `bcov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `bcov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `bcov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `bcov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `bcov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `bcov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `bcov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `bcov03b_3`: Bulan Kunjungan 3 — numeric
+  - `bcov03c_3`: Tahun Kunjungan 3 — numeric
+  - `bcov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `bcov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `bcov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `bcov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `bcov05_3`: Hasil kunjungan 3 — categorical (1. Selesai)
+  - `bcov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (no labels)
+  - `bcov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `bcov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `bcov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `bcov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tanpa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `bcov08_ot`: Lainnya,___ — string
+  - `bcov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tanpa kesalahan, 2. Data dientri dan dikoreksi)
+  - `bcov09_ot`: Lainnya,___ — string
+  - `result_b`: result of principal endline — numeric
 
 #### b_cp.dta
 - **Description**: Survey Data: Module B, Section CP part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 305
+- **Variables**: 21
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bnote1`: Interview note — string
+  - `bnote2`: Interview note — string
+  - `bnote3`: Interview note — string
+  - `bnote4`: Interview note — string
+  - `bnote5`: Interview note — string
+  - `bnote6`: Interview note — string
+  - `bnote7`: Interview note — string
+  - `bnote8`: Interview note — string
+  - `bnote9`: Interview note — string
+  - `bnote10`: Interview note — string
+  - `bnote11`: Interview note — string
+  - `bnote12`: Interview note — string
+  - `bnote13`: Interview note — string
+  - `bnote14`: Interview note — string
+  - `bnote15`: Interview note — string
 
 #### b_cp0.dta
 - **Description**: Survey Data: Module B, Section CP part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 305
+- **Variables**: 14
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bcp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (1.Indonesia)
+  - `bcp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#others — string
+  - `bcp02`: Bahasa lain apa yang digunakan? — string
+  - `bcp02oth`: Bahasa lain apa yang digunakan?#others — string
+  - `bcp03`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `bcp03oth`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `bcp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik)
+  - `bcp05`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
 
 #### b_ev01.dta
 - **Description**: Survey Data: Module B, Section EV part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 45
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bev01`: Menurut Ibu/Bapak bagaimana tingkat disiplin/kehadiran murid di sekolah saat ini — categorical (1.Sangat buruk, 2.Buruk, 3.Agak baik, 4.Baik, 5.Sangat baik)
+  - `bev02`: Bagaimana tingkat kemampuan belajar murid di sekolah saat ini jika dibandingkan — categorical (2.Buruk, 3.Agak baik, 4.Baik, 5.Sangat baik)
+  - `bev03`: Bagaimana cara sekolah memantau kehadiran siswa setiap harinya? — string
+  - `bev03oth`: Bagaimana cara sekolah memantau kehadiran siswa setiap harinya?#others — string
+  - `bev04`: Menurut Ibu/Bapak hal-hal apa yang selama ini menghambat proses belajar murid? — string
+  - `bev04oth`: Menurut Ibu/Bapak hal-hal apa yang selama ini menghambat proses belajar murid?#o — string
+  - `bev05`: Menurut Ibu/Bapak apa yang harus dilakukan untuk meningkatkan kualitas belajar s — string
+  - `bev05oth`: Menurut Ibu/Bapak apa yang harus dilakukan untuk meningkatkan kualitas belajar s — string
+  - `bev07`: APAKAH RESPONDEN ADALAH KEPALA SEKOLAH/PJS RESMI? — categorical (1.Ya, 3.Tidak)
+  - `bev08`: Menurut Ibu/Bapak bagaimana tingkat kemampuan mengajar guru di sekolah ini? — categorical (2.Buruk, 3.Agak baik, 4.Baik, 5.Sangat baik)
+  - `bev09`: Menurut Ibu/Bapak apakah di sekolah ini kekurangan guru? — categorical (1.Ya, 3.Tidak)
+  - `bev12x`: Pada hari sekolah biasa, berapa guru piket yang dijadwalkan dan diharapkan hadir — categorical (1.Ya, 3.Sekolah ini tidak memiliki sistem guru piket)
+  - `bev12`: Pada hari sekolah biasa, berapa guru piket yang dijadwalkan dan diharapkan hadir — numeric
+  - `bev13`: Apakah guru piket mendapat bimbingan atau pelatihan khusus mengenai prosedur ata — categorical (1.Ya,bentuk dan isi, 3.Tidak)
+  - `bev131`: Bentuk dan Isi: — string
+  - `bev14`: Bila ada guru yang tidak hadir dan terdapat guru pengganti — categorical (1.Ya, 2.Kadang-kadang, 3.Tidak)
+  - `bev15`: Pada umumnya, apa yang dilakukan oleh guru pengganti — string
+  - `bev15oth`: Pada umumnya, apa yang dilakukan oleh guru pengganti#others — string
+  - `bev16`: Apa yang Ibu/Bapak lakukan ketika ada seorang guru tidak hadir dikelas? — string
+  - `bev16oth`: Apa yang Ibu/Bapak lakukan ketika ada seorang guru tidak hadir dikelas?#others — string
+  - `bev17`: Apakah Ibu/Bapak melakukan evaluasi kinerja/prestasi guru selain Sasaran Kerja P — categorical (1.Ya, 3.Tidak)
+  - `bev18`: Apa saja kriteria penilaian evaluasi guru tersebut? — string
+  - `bev18oth`: Apa saja kriteria penilaian evaluasi guru tersebut?#others — string
+  - `bev19x`: Apakah hasil evaluasi tersebut disampaikan kepada guru? — categorical (1.Ya, 3.Tidak)
+  - `bev193`: Apakah hasil evaluasi tersebut disampaikan kepada guru?#alasan Tidak — string
+  - `bev20`: Berapa lama rentang waktu yang dibutuhkan untuk menyampaikan hasil evaluasi kepa — numeric
+  - `bev21`: Bagaimana hasil evaluasi tersebut disampaikan kepada guru? — categorical (1.Secara lisan, 2.Secara tertulis, 3.Secara lisam dan tertulis)
+  - `bev22`: Apakah di sekolah ini pernah memberikan penghargaan (barang/sertifikat/pujian) k — categorical (1.Ya, 3.Tidak)
+  - `bev23`: Apa yang dilakukan Ibu/Bapak terhadap guru yang berprestasi? — string
+  - `bev23oth`: Apa yang dilakukan Ibu/Bapak terhadap guru yang berprestasi?#others — string
+  - `bev28`: Bagaimana pemantauan harian yang dilakukan terhadap kehadiran guru di sekolah in — string
+  - `bev28oth`: Bagaimana pemantauan harian yang dilakukan terhadap kehadiran guru di sekolah in — string
+  - `bev31a`: A. Sekolah ini sulit untuk menemukan guru pengganti untuk guru yang tidak hadir — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
+  - `bev31b`: B. Ketidakhadiran guru di sekolah ini menyebabkan kurangnya motivasi guru yang l — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
+  - `bev31c`: C. Ketidakhadiran guru di sekolah ini menyebabkan peningkatan masalah perilaku m — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
+  - `bev31d`: D. Prestasi akademik di sekolah ini menurun karena ketidakhadiran guru — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
+  - `bev31e`: E. Kurangnya jumlah murid yang hadir di sekolah menyebabkan beberapa guru tidak — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
+  - `bev31f`: F. Kurangnya keikutsertaan dan perhatian masyarakat terhadap pendidikan untuk an — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
+  - `bev31g`: G. Kondisi tempat tinggal yang sulit menyebabkan beberapa guru jarang hadir di s — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju)
 
 #### b_ev23.dta
 - **Description**: Survey Data: Module B, Section EV part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1834
+- **Variables**: 13
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bev24type`: Jenis perbuatan buruk guru — string
+  - `bev24`: Selama Tahun Ajaran 2017/2018 apakah Ibu/Bapak pernah mendapati guru dengan kine — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku)
+  - `bev25`: Berapa jumlah guru dengan kinerja [â€¦..] — numeric
+  - `bev26`: Bagaimana intensitasnya? — categorical (1.Jarang, 2.Kadang-kadang, 3.Sering)
+  - `bev27`: EV27. Apa yang Ibu/Bapak lakukan terhadap guru tersebut? — string
+  - `bev27oth`: EV27. Apa yang Ibu/Bapak lakukan terhadap guru tersebut?#others — string
+  - `bev27tyoth`: Jenis perbuatan buruk guru lainnya — string
 
 #### b_ev28.dta
 - **Description**: Survey Data: Module B, Section EV part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1834
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bev29type`: Institusi/Organisasi — string
+  - `bev29`: Apakah sekolah ini melaporkan data kehadiran guru kepada [â€¦â€¦] ? — categorical (1.Ya, 3.Tidak)
+  - `bev30`: Seberapa sering data tersebut dilaporkan kepada [â€¦..]? — string
+  - `bev29tyoth`: Institusi/Organisasi Lainnya — string
 
 #### b_ig01.dta
 - **Description**: Survey Data: Module B, Section IG part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 46
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `big01`: Biasanya, bagaimana cara guru-guru di sekolah ini (selain Kepala Sekolah/PJS res — string
+  - `big01oth`: Biasanya, bagaimana cara guru-guru di sekolah ini (selain Kepala Sekolah/PJS res — string
+  - `big02`: Apakah dalam upaya mengambil gaji tersebut guru-guru — categorical (1.Ya, 3.Tidak)
+  - `big03a`: Berapa jarak tempuh dari sekolah ke tempat tersebut? — numeric
+  - `big03bdy`: Berapa Waktu tempuh (rata-rata) dari sekolah ke tempat tersebut?#hari — numeric
+  - `big03bhr`: Berapa Waktu tempuh (rata-rata) dari sekolah ke tempat tersebut?#jam — numeric
+  - `big04`: Berapa rata-rata besar ongkos yang guru-guru keluarkan untuk mencapai tempat ter — numeric
+  - `big04a`: Apakah ada biaya lain — categorical (1.Ya, 3.Tidak, 6.GURU-GURU SELALU MENGAMBIL SENDIRI)
+  - `big04b`: Berapa rata-rata biaya lain yang guru-guru keluarkan untuk orang yang mengambilk — string
+  - `big05`: Seberapa sering guru-guru di sekolah ini pergi ke tempat tersebut? — categorical (1.Setiap bulan, 2.Setiap dua bula, 3.Setiap tiga bulan, 4.Setiap empat bulan, 95.Lainnya)
+  - `big05oth`: Seberapa sering guru-guru di sekolah ini pergi ke tempat tersebut?#others — string
+  - `big06`: APAKAH RESPONDEN ADALAH KEPALA SEKOLAH/ PJS RESMI? — categorical (1.Ya, 3.Tidak)
+  - `big07`: Biasanya, bagaimana cara Ibu/Bapak menerima gaji? — categorical (01.Langsung dikirim ke rekening Bank, 02.Secara tunai dari sekolah, 03.Secara tunai dari Kantor Dinas Pendidikan, 04.Secara tunai dari Kantor Pos, 05.Secara tunai dari UPPK, 06.Diambilkan petugas sekolah selain guru (Bendahara, Operator, dll), 95.Lainnya)
+  - `big07oth`: Biasanya, bagaimana cara Ibu/Bapak menerima gaji?#others — string
+  - `big08`: Siapakah yang biasa mengambil gaji Ibu/Bapak dari tempat [IG07]? — categorical (01.Diri Sendiri, 02.Guru, 04.Anggota keluarga, 05.Petugas sekolah selain guru, 95.Lainnya)
+  - `big08oth`: Siapakah yang biasa mengambil gaji Ibu/Bapak dari tempat [IG07]?#others — string
+  - `big09`: Apakah untuk mengambil gaji tersebut, harus pergi ke luar desa tempat sekolah be — categorical (1.Ya, 3.Tidak)
+  - `big10`: Seberapa sering [IG08] pergi ke tempat tersebut? — categorical (1.Setiap bulan, 2.Setiap dua bula, 3.Setiap tiga bulan, 95.Lainnya)
+  - `big10oth`: Seberapa sering [IG08] pergi ke tempat tersebut?#others — string
+  - `big11a`: Berapa jarak tempuh ke tempat tersebut? — numeric
+  - `big11bdy`: Berapa waktu tempuh ke tempat tersebut?#hari — numeric
+  - `big11bhr`: Berapa waktu tempuh ke tempat tersebut?#jam — numeric
+  - `big11bmnt`: Berapa waktu tempuh ke tempat tersebut?#menit — numeric
+  - `big12`: Berapa rata-rata besar ongkos yang dikeluarkan untuk mencapai tempat tersebut se — string
+  - `big12a`: Apakah ada biaya lain — categorical (1.Ya, 3.Tidak, 6.GURU-GURU SELALU MENGAMBIL SENDIRI)
+  - `big12b`: Berapa rata-rata biaya lain yang Ibu/Bapak keluarkan untuk orang yang mengambilk — string
+  - `big17`: Apakah selain bekerja di sekolah ini , Ibu/Bapak juga mengajar di luar ? — categorical (1.Ya, 3.Tidak)
+  - `big18`: Dimana sajakah Ibu/Bapak mengajar di luar sekolah ini? — string
+  - `big19ax`: Berapa jam yang Ibu/Bapak gunakan untuk mengajar di sekolah lain tersebut?#optio — categorical (6.TB)
+  - `big19ahr`: Berapa jam yang Ibu/Bapak gunakan untuk mengajar di sekolah lain tersebut? — numeric
+  - `big19bx`: Berapa jam yang Ibu/Bapak gunakan untuk mengajar di Rumah murid/ Bimbingan Belaj — categorical (1.Ya)
+  - `big19bhr`: Berapa jam yang Ibu/Bapak gunakan untuk mengajar di Rumah murid/ Bimbingan Belaj — numeric
+  - `big19cx`: Berapa jam yang Ibu/Bapak gunakan untuk mengajar di Di rumah sendiri tersebut?#o — categorical (6.TB)
+  - `big19chr`: Berapa jam yang Ibu/Bapak gunakan untuk mengajar di Di rumah sendiri tersebut? — numeric
+  - `big20`: Apakah selain bekerja di sekolah ini sebagai guru, Ibu/Bapak juga menggarap laha — categorical (1.Ya, 3.Tidak)
+  - `big21`: Apakah lahan pertanian/perkebunan/peternakan yang Ibu/Bapak garap tersebut adala — categorical (1.Ya, 3.Tidak)
+  - `big22`: Apakah lahan/kebun/sawah/kandang tersebut berada di desa tempat sekolah ini bera — categorical (1.Ya, 3.Tidak)
+  - `big23hr`: Dalam satu bulan terakhir, berapa jam kira-kira Ibu/Bapak menggarap lahan/kebun/ — numeric
+  - `big24`: Apakah Ibu/Bapak memiliki pekerjaan sampingan lain selain mengajar di luar sekol — categorical (1.Ya, 3.Tidak, 6.Tidak memiliki pekerjaan sampingan)
+  - `big26whr`: Total jam dalam satu bulan terakhir, berapa  jam kira-kira Ibu/Bapak melakukan p — numeric
 
 #### b_ig13.dta
 - **Description**: Survey Data: Module B, Section IG part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1834
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `big13type`: Berapa pendapatan yang didapat Ibu/Bapak dari sekolah ini — string
+  - `big13ax`: Besaran yang diterima B-G sebelum dipotong pajak bulan lalu#option — categorical (1.Ya, 6.Tidak Berlaku, 8.Tidak Tahu)
+  - `big13a`: Besaran yang diterima B-G sebelum dipotong pajak bulan lalu — numeric
+  - `big13bx`: Besaran yang diterima B-G sebelum dipotong pajak 12 bulan terakhir#option — categorical (1.Ya, 6.Tidak Berlaku, 8.Tidak Tahu)
+  - `big13b`: Besaran yang diterima B-G sebelum dipotong pajak 12 bulan terakhir — numeric
 
 #### b_ig16.dta
 - **Description**: Survey Data: Module B, Section IG part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 786
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `big16type`: Apakah Ibu/Bapak menerima  [â€¦] — string
+  - `big16a`: A.Tahun 2016 — categorical (1.Ya, 2.Ya,sebagian, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
+  - `big16b`: B.Tahun 2017 — categorical (1.Ya, 2.Ya,sebagian, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
+  - `big16c`: C.Tahun 2018 — categorical (1.Ya, 2.Ya,sebagian, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
 
 #### b_ig25.dta
 - **Description**: Survey Data: Module B, Section IG part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 170
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `big25type`: Jenis pekerjaan sampingan lainnya — string
+  - `big25`: Apakah Ibu/Bapak memiliki pekerjaan sampingan lain sebagai [â€¦]? — categorical (1.Ya, 3.Tidak)
+  - `big26hr`: Dalam satu bulan terakhir, berapa jam kira-kira Ibu/Bapak melakukan pekerjaan sa — numeric
+  - `big25tyoth`: Jenis pekerjaan sampingan lainnya — string
 
 #### b_ig27.dta
 - **Description**: Survey Data: Module B, Section IG part 5
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 154
+- **Variables**: 18
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `big27aa`: a.     Dari mengajar di sekolah lain bulan lalu — numeric
+  - `big27ba`: a.     Dari mengajar di sekolah lain 12 bulan terakhir — numeric
+  - `big27ab`: b.     Dari mengajar di rumah murid / tempat bimbingan belajar bulan lalu — numeric
+  - `big27bb`: b.     Dari mengajar di rumah murid / tempat bimbingan belajar 12 bulan terakhir — numeric
+  - `big27ac`: c.     Dari mengajar di rumah sendiri — numeric
+  - `big27bc`: c.     Dari mengajar di rumah sendiri 12 bulan terakhir — numeric
+  - `big27ad`: d.     Dari pekerjaan sampingan sektor pertanian bulan lalu — numeric
+  - `big27bd`: d.     Dari pekerjaan sampingan sektor pertanian 12 bulan terakhir — numeric
+  - `big27ae`: e.     Dari pekerjaan sampingan sektor non pertanian (Selain mengajar di luar se — numeric
+  - `big27be`: e.     Dari pekerjaan sampingan sektor non pertanian (Selain mengajar di luar se — numeric
+  - `big27af`: f.     Total dari pekerjaan sampingan bulan lalu — numeric
+  - `big27bf`: f.     Total dari pekerjaan sampingan 12 bulan terakhir — numeric
 
 #### b_ir.dta
 - **Description**: Survey Data: Module B, Section IR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 63
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bir01`: Apa jabatan Ibu/Bapak di sekolah ini — categorical (1.Kepala sekolah, 2.PJS resmi, 3.Guru)
+  - `bir02`: Apakah posisi kepala sekolah saat ini sedang lowong/kosong? — categorical (3.Tidak, posisi terisi)
+  - `bir03mth`: Sejak kapan posisi tersebut lowong/kosong?#Bulan — numeric
+  - `bir03yr`: Sejak kapan posisi tersebut lowong/kosong?#Tahun — numeric
+  - `bir04`: Apakah sekolah ini sudah memiliki PJS resmi? — categorical (no labels)
+  - `bir05`: Apakah kepala sekolah/PJS resmi hari ini berhalangan hadir? — categorical (1.Ya, 8.Tidak tahu)
+  - `bir06`: Mengapa kepala sekolah/PJS resmi hari ini berhalangan hadir? — categorical (1.Melakukan kegiatan yang terkait dengan tugas mengajar, 3.Sedang sakit, 4.Urusan keluarga)
+  - `bir06oth`: Mengapa kepala sekolah/PJS resmi hari ini berhalangan hadir?#others — string
+  - `bir07x`: Sudah berapa lama kepala sekolah/PJS resmi tidak hadir di Sekolah?#option — categorical (1.Ya tahu)
+  - `bir07mth`: Sudah berapa lama kepala sekolah/PJS resmi tidak hadir di Sekolah?#Bulan — numeric
+  - `bir07dy`: Sudah berapa lama kepala sekolah/PJS resmi tidak hadir di Sekolah?#Hari — numeric
+  - `bir08`: Siapa nama lengkap Kepala Sekolah/PJS? — string
+  - `bir08a`: APAKAH KEPALA SEKOLAH/PJS ADALAH KEPALA SEKOLAH/ PJS YANG SAMA DENGAN SAAT BASEL — categorical (1.YA, 3.TIDAK)
+  - `bir09`: Jenis kelamin Kepala Sekolah/PJS? — categorical (1.Laki-laki, 3.Perempuan)
+  - `bir10x`: Berapa usia Kepala Sekolah/PJS?option — categorical (1.Ya,tahu)
+  - `bir10`: Berapa usia Kepala Sekolah/PJS? — numeric
+  - `bir11`: Apakah Agama yang dianut Kepala Sekolah/PJS? — categorical (1.Islam, 2.Protestan, 3.Katolik)
+  - `bir11oth`: Apakah Agama yang dianut Kepala Sekolah/PJS?#others — string
+  - `bir12`: Apa status perkawinan Kepala Sekolah/PJS? — categorical (2.Menikah, 3.Cerai Hidup, 4.Cerai mati)
+  - `bir13x`: Berapa banyak anak Kepala Sekolah/PJS yang masih hidup ?#option — categorical (1.Tahu, 6.Tidak berlaku)
+  - `bir13`: Berapa banyak anak Kepala Sekolah/PJS yang masih hidup ? — numeric
+  - `bir14x`: Berapa banyak anak Kepala Sekolah/PJS yang tinggal bersama?#option — string
+  - `bir14a`: A.0-3 Tahun — numeric
+  - `bir14b`: B.4-6 Tahun — numeric
+  - `bir14c`: C.7-12 Tahun — numeric
+  - `bir14d`: D.13-18 Tahun — numeric
+  - `bir14e`: E.> 18 Tahun — numeric
+  - `bir15`: Apa status kepegawaian Kepala Sekolah/PJS? — categorical (1.Pegawai Negeri Sipil (PNS), 3.Non Pegawai Negeri Sipil (Non-PNS))
+  - `bir16x`: Apa golongan PNS Kepala Sekolah/PJS?#option — categorical (1.Ya tahu)
+  - `bir16`: Apa golongan PNS Kepala Sekolah/PJS? — string
+  - `bir17x`: Kapan terakhir Kepala Sekolah/PJS  mendapat kenaikan golongan?#option — categorical (1.Ya tahu, 8.Tidak tahu)
+  - `bir17mth`: Kapan terakhir Kepala Sekolah/PJS  mendapat kenaikan golongan?#Bulan — numeric
+  - `bir17yr`: Kapan terakhir Kepala Sekolah/PJS  mendapat kenaikan golongan?#Tahun — numeric
+  - `bir18`: Berapa sering Kepala Sekolah/PJS mendapatkan kenaikan golongan? — categorical (2.Setiap 2-3 tahun, 3.Setiap 4-5 tahun, 5.Lainnya, 8.Tidak tahu)
+  - `bir18oth`: Berapa sering Kepala Sekolah/PJS mendapatkan kenaikan golongan?#others — string
+  - `bir19`: Apa pendidikan tertinggi yang ditamatkan Kepala Sekolah/PJS? — categorical (1.SMA/MA/sederaja, 2.D1/D2/D3, 3.D4/S1, 4.S2)
+  - `bir20`: Apakah Kepala Sekolah/PJS  berasal dari jurusan kependidikan? — categorical (1.Ya, 3.Tidak)
+  - `bir20ayr`: Sudah berapa lama Kepala Sekolah/PJS menjadi Kepala Sekolah/PJS di sekolah ini?# — numeric
+  - `bir20amth`: Sudah berapa lama Kepala Sekolah/PJS menjadi Kepala Sekolah/PJS di sekolah ini?# — numeric
+  - `bir21`: Seberapa baik Kepala Sekolah/PJS menguasai bahasa yang dipakai? — categorical (1.Tidak lancar/fasih, 2.Kurang lancar, 3.Cukup lancar, 4.Lancar, 5.Sangat lancar)
+  - `bir22`: Di mana tempat kelahiran Kepala Sekolah/PJS? — categorical (1.Di desa/kampung/kelurahan yang sama dengan lokasi sekolah, 2.Di desa/kampung/kelurahan yang berbeda dengan lokasi sekolah, namun masih dalam satu kecamatan, 3.Di kecamatan yang berbeda dengan lokasi sekolah, namun masih dalam satu kabupaten, 4.Di kabupaten yang berbeda dengan lokasi sekolah, namun masih dalam satu propinsi, 5.Propinsi lain,)
+  - `bir225`: Lokasi provinsi kelahiran kepala sekolah (bir22=5) — string
+  - `bir226`: Lokasi negara kelahiran kepala sekolah (bir22=6) — string
+  - `bir27`: PILIH TEMPAT TINGGAL YANG FREKUENSINYA PALING SERING — categorical (1.TEMPAT TINGGAL 1, 2.TEMPAT TINGGAL 2)
+  - `bir28`: Dalam 10 hari terakhir , dimanakah Kepala Sekolah/PJS bertempat tinggal? — categorical (1.TEMPAT TINGGAL 1, 2.TEMPAT TINGGAL 2)
+  - `bir29x`: Sejak kapan Kepala Sekolah/PJS  mulai tinggal di [IR27]?#option — categorical (1.Ya)
+  - `bir29`: Sejak kapan Kepala Sekolah/PJS  mulai tinggal di [IR27]? — numeric
+  - `bir30x`: Kira-kira, berapa jarak dari [IR27] ke sekolah ini?#option — categorical (1.Ya, 8.Tidak tahu)
+  - `bir30`: Kira-kira, berapa jarak dari [IR27] ke sekolah ini? — numeric
+  - `bir31`: Apa alat transportasi yang biasa digunakan oleh Kepala Sekolah/PJS dari[IR27]men — string
+  - `bir31oth`: Apa alat transportasi yang biasa digunakan oleh Kepala Sekolah/PJS dari [IR27] m — string
+  - `bir32x`: Rata-rata, berapa lama perjalanan dari [IR27]  ke sekolah ini #option — categorical (1.Ya)
+  - `bir32hr`: Rata-rata, berapa lama perjalanan dari [IR27]  ke sekolah ini #dlm jam — numeric
+  - `bir32mnt`: Rata-rata, berapa lama perjalanan dari [IR27]  ke sekolah ini #dlm menit — numeric
+  - `bir33x`: Rata-rata, berapa biaya transportasi yang dikeluarkan sekali #option — categorical (1.Ya, 8.Tidak tahu)
+  - `bir33`: Rata-rata, berapa biaya transportasi yang dikeluarkan sekali — numeric
+  - `bir34`: Apakah saat ini Kepala Sekolah/PJS  terlibat aktif atau bekerja di organisasi — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
 
 #### b_ir23.dta
 - **Description**: Survey Data: Module B, Section IR part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 463
+- **Variables**: 16
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bir23type`: Tempat tinggal ke... — string
+  - `bir23`: Dimana biasanya Kepala Sekolah/PJS tinggal dalam setahun terakhir? — categorical (1.Di desa/kampung/kelurahan yang sama dengan lokasi sekolah, 2.Di desa/kampung/kelurahan yang berbeda dengan lokasi sekolah, namun masih dalam satu kecamatan, 3.Di kecamatan yang berbeda dengan lokasi sekolah, namun masih dalam satu kabupaten, 4.Di kabupaten yang berbeda dengan lokasi sekolah, namun masih dalam satu propinsi, 5.Propinsi lain,, 6.Di Negara lain)
+  - `bir235`: Dimana biasanya Kepala Sekolah/PJS tinggal dalam setahun terakhir?#propinsi lain — string
+  - `bir236`: Dimana biasanya Kepala Sekolah/PJS tinggal dalam setahun terakhir?#Negeri lain — string
+  - `bir24`: Apa alasan Kepala Sekolah/PJS bertempat tinggal  di [IR23]? — string
+  - `bir24oth`: Apa alasan Kepala Sekolah/PJS bertempat tinggal  di [IR23]?#others — string
+  - `bir25`: Dalam setahun terakhir, berapa sering Kepala Sekolah/PJS tinggal di [IR23]? — numeric
+  - `bir25x`: Dalam setahun terakhir, berapa sering Kepala Sekolah/PJS tinggal di [IR23]?#satu — categorical (1.Hari, 2.Minggu, 3.Dua minggu, 4.Bulan, 5.3 Bulan, 6.6 Bulan, 7.Tahun)
+  - `bir26`: Dalam setahun terakhir, apakah selain [IR23], Kepala Sekolah/PJS tinggal/berkunj — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `bir25num`: Dummy — numeric
 
 #### b_ir35.dta
 - **Description**: Survey Data: Module B, Section IR part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2295
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bir35type`: Jenis Ormas — string
+  - `bir35`: Apakah Kepala sekolah/PJS aktif di [...]?: — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `bir36`: Apakah [...] berada di desa tempat sekolah berada? — categorical (1.Ya, 3.Tidak)
+  - `bir35tyoth`: Jenis ormas lainnya — string
 
 #### b_is01.dta
 - **Description**: Survey Data: Module B, Section IS part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1080
+- **Variables**: 14
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bis01type`: Jenis Kurikulum — string
+  - `bis01`: Apakah di tahun ajaran 2017/2018, sekolah ini menggunakan [...] ? — categorical (1.Ya, 3.Tidak)
+  - `bis02a`: Kelas mana saja yang menggunakan [...] tersebut? — numeric
+  - `bis02b`: Kelas mana saja yang menggunakan [...] tersebut? — numeric
+  - `bis02c`: Kelas mana saja yang menggunakan [...] tersebut? — numeric
+  - `bis02d`: Kelas mana saja yang menggunakan [...] tersebut? — numeric
+  - `bis02e`: Kelas mana saja yang menggunakan [...] tersebut? — numeric
+  - `bis02f`: Kelas mana saja yang menggunakan [...] tersebut? — numeric
 
 #### b_is03.dta
 - **Description**: Survey Data: Module B, Section IS part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 43
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bis03a`: Pada TA 2017/2018,apakah mempunyai Rencana Kerja Jarak Menengah (RKJM)? — categorical (1.Ya, 3.Tidak)
+  - `bis03b`: Pada TA 2017/2018,apakah mempunyai Rencana Kerja Tahunan (RKT)? — categorical (1.Ya, 3.Tidak)
+  - `bis03c`: Pada TA 2017/2018,apakah mempunyai Dokumen Perencanaan Anggaran (DPA)? — categorical (1.Ya, 3.Tidak)
+  - `bis03d`: Pada TA 2017/2018,apakah mempunyai Rencana Pelaksanaan Pembelajaran (RPP)? — categorical (1.Ya,semua guru, 2.Ya,sebagian, 3.Tidak ada)
+  - `bis04mth`: Kapan tahun ajaran 2017/2018 dimulai?#Bulan — numeric
+  - `bis04yr`: Kapan tahun ajaran 2017/2018 dimulai?#Tahun — numeric
+  - `bis05oth`: Dalam tahun ajaran 2017/2018,  berapa  lama sekolah mendapat lainnya — string
+  - `bis05ax`: Berapa  lama sekolah mendapat Hari libur keagamaan Idul Fitri — categorical (1.Ya, 8.Tidak)
+  - `bis05a`: Berapa  lama sekolah mendapat Hari libur keagamaan Idul Fitri — numeric
+  - `bis05bx`: Berapa  lama sekolah mendapat Hari libur keagamaan Natal — categorical (1.Ya, 8.Tidak)
+  - `bis05b`: Berapa  lama sekolah mendapat Hari libur keagamaan Natal — numeric
+  - `bis05cx`: Berapa  lama sekolah mendapat Hari libur akademik (libur semester / kenaikan kel — categorical (1.Ya, 8.Tidak)
+  - `bis05c`: Berapa  lama sekolah mendapat Hari libur akademik (libur semester / kenaikan kel — numeric
+  - `bis05vx`: Berapa  lama sekolah mendapat Lainnya — categorical (1.Ya, 8.Tidak, 9.Missing)
+  - `bis05v`: Berapa  lama sekolah mendapat Lainnya — numeric
+  - `bis06`: berapa jumlah hari efektif murid di sekolah pada tahun ajaran 2017/2018 (Juli 20 — numeric
+  - `bis09`: Bahasa utama apa yang digunakan pada keseluruhan/sebagian besar kegiatan belajar — categorical (1.Indonesia, 2.Melayu, 5.Dayak, 6.Manggarai)
+  - `bis09oth`: Bahasa utama apa yang digunakan pada keseluruhan/sebagian besar kegiatan belajar — string
+  - `bis10`: Bahasa lain apa yang digunakan pada kegiatan belajar mengajar di sekolah ini? — string
+  - `bis10oth`: Bahasa lain apa yang digunakan pada kegiatan belajar mengajar di sekolah ini?#ot — string
+  - `bis11`: Apakah sekolah ini menggunakan buku paket tertentu ? — categorical (1.Ya, 3.Tidak)
+  - `bis12`: Buku pegangan/paket mata pelajaran apa saja yang disediakan di sekolah ini? — string
+  - `bis12oth`: Buku pegangan/paket mata pelajaran apa saja yang disediakan di sekolah ini?#othe — string
+  - `bis13`: Apakah di sekolah ini ada satu ruang kelas yang digunakan oleh lebih dari satu r — categorical (1.Ya, 3.Tidak)
+  - `bis14`: Apakah selain guru agama dan olah raga, di sekolah ini ada guru kelas yang menga — categorical (1.Ya, 3.Tidak)
+  - `bis17`: Selama tahun ajaran 2017/2018, apakah kegiatan belajar mengajar di sekolah ini p — categorical (1.Ya, 3.Tidak)
+  - `bis18brs`: Variable tambahan jumlah baris IS18 — numeric
+  - `bis28`: Pernahkah pengawas sekolah atau pejabat dari Dinas Pendidikan/Kantor Kemenag/UPT — categorical (1.Ya,pernah, 3.Belum pernah)
+  - `bis29x`: Kapan terakhir kali pengawas sekolah atau pejabat dari Dinas Pendidikan/Kantor K — categorical (1.Ya,pernah)
+  - `bis29mth`: Kapan terakhir kali pengawas sekolah atau pejabat dari Dinas Pendidikan/Kantor K — numeric
+  - `bis29yr`: Kapan terakhir kali pengawas sekolah atau pejabat dari Dinas Pendidikan/Kantor K — numeric
+  - `bis30x`: Apakah dinas pendidikan/kemenag/uptd/yayasan supervisi — categorical (1.Ya)
+  - `bis30`: Berapa kali dinas pendidikan/kemenag/uptd/yayasan supervisi — numeric
+  - `bis31x`: Apakah sekolah ini memiliki tenaga tata usaha yang tidak dirangkap oleh guru?#op — categorical (1.Ya, 3.Tidak)
+  - `bis311`: Apakah sekolah ini memiliki tenaga tata usaha yang tidak dirangkap oleh guru? — numeric
+  - `bis32`: Apakah di sekolah ini ada Program Pemberian Makanan Tambahan untuk Anak Sekolah — categorical (1.Ya,pernah, 3.Tidak)
+  - `bis33`: Berapa kali dalam sebulan sekolah ini meyediakan makanan tambahan dalam rangka P — numeric
 
 #### b_is18.dta
-- **Description**: Survey Data: Module B, Section IS part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module B, Section IS part 4
+- **Cases**: 27
+- **Variables**: 16
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bis18type`: Nomor urut waktu kejadian — string
+  - `bis18smth`: Kapan hal itu terjadi?#Bulan mulai — numeric
+  - `bis18syr`: Kapan hal itu terjadi?#Tahun mulai — numeric
+  - `bis18emth`: Kapan hal itu terjadi?#Sampai bulan — numeric
+  - `bis18eyr`: Kapan hal itu terjadi?#Sampai tahun — numeric
+  - `bis19`: Berapa lama kegiatan belajar mengajar terhenti?#hari — numeric
+  - `bis20`: Apa penyebab terhentinya kegiatan belajar tersebut — string
+  - `bis20oth`: Apa penyebab terhentinya kegiatan belajar tersebut#others — string
+  - `bis21`: Apa yang Ibu/Bapak lakukan untuk menggantikan jam pelajaran ? — string
+  - `bis21oth`: Apa yang Ibu/Bapak lakukan untuk menggantikan jam pelajaran ?#others — string
 
 #### b_is24.dta
-- **Description**: Survey Data: Module B, Section IS part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module B, Section IS part 6
+- **Cases**: 2160
+- **Variables**: 13
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bis24type`: Jenis Rapat — string
+  - `bis24`: Dalam tahun ajaran 2017/2018 apakah sekolah ini pernah melakukan/ mengikuti [... — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `bis25`: Apakah [...] dilakukan secara rutin? — categorical (1.Ya,rutin, 3.Tidak,insidental, 8.Tidak tahu)
+  - `bis26`: Selama Tahun Ajaran 2017/2018 berapa kali [...] telah dilaksanakan? — numeric
+  - `bis27`: Topik apa saja yang dibahas dalam [...]? — string
+  - `bis27oth`: Topik apa saja yang dibahas dalam [...]? #others — string
+  - `bis24tyoth`: Jenis rapat lainnya — string
 
 #### b_kk01.dta
 - **Description**: Survey Data: Module B, Section KK part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 18
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bkk01`: Apakah Sekolah ini sudah memiliki Komite Sekolah? — categorical (1.Ya)
+  - `bkk01a`: Apakah ada perubahan Komite Sekolah sejak bulan Maret 2017? — categorical (1.Ya, 3.Tidak)
+  - `bkk02x`: Berapakah jumlah anggota Komite Sekolah di sekolah ini?#option — categorical (1.Ya,ada, 8.Tidak tahu)
+  - `bkk02`: Berapakah jumlah anggota Komite Sekolah di sekolah ini? — numeric
+  - `bkk03`: Bagaimanakah anggota Komite Sekolah di sekolah ini dipilih? — categorical (1.Seluruh anggota dipilih oleh orang tua murid, 2.Sebagian anggota dipilih oleh orang tua murid, 3.Anggota tidak dipilih oleh orang tua murid, 5.Lainnya)
+  - `bkk03oth`: Bagaimanakah anggota Komite Sekolah di sekolah ini dipilih?#others — string
+  - `bkk04x`: Kapan terakhir kali diadakan rapat yang melibatkan Komite Sekolah di sekolah ini — categorical (1.Ya,ada, 8.Tidak tahu)
+  - `bkk04mth`: Kapan terakhir kali diadakan rapat yang melibatkan Komite Sekolah di sekolah ini — numeric
+  - `bkk04yr`: Kapan terakhir kali diadakan rapat yang melibatkan Komite Sekolah di sekolah ini — numeric
+  - `bkk05x`: Dalam tahun ajaran 2015/2016, berapa kali sekolah melakukan rapat dengan Komite — categorical (1.Ya,ada, 8.Tidak tahu)
+  - `bkk05`: Dalam tahun ajaran 2015/2016, berapa kali sekolah melakukan rapat dengan Komite — numeric
+  - `bkk07`: Bagaimana kerja sama antara sekolah dan komite sekolah untuk kepentingan kualita — numeric
 
 #### b_lk.dta
 - **Description**: Survey Data: Module B, Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 12
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `blk01cd`: Kode Propinsi — numeric
+  - `blk02cd`: Kode Kabupaten/Kota — numeric
+  - `blk03cd`: Kode Kecamatan — numeric
+  - `blk04cd`: Kode Kelurahan/Desa — numeric
+  - `blk08x`: Telepon — categorical (6. Tidak ada)
+  - `blk09x`: hp — categorical (1. Handphone, 6. Tidak ada)
 
 #### b_ot01.dta
 - **Description**: Survey Data: Module B, Section OT part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 20
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bot01`: Bertanya/menyampaikan pendapat/keluhan terkait dengan proses belajar mengajar, f — categorical (1.Ya, 3.Tidak)
+  - `bot02`: Bertanya/menyampaikan pendapat/keluhan terkait dengan proses belajar mengajar, f — string
+  - `b0t02oth`: Bertanya/menyampaikan pendapat/keluhan terkait dengan proses belajar mengajar, f — string
+  - `bot03`: Bagaimana respon pihak sekolah terhadap pertanyaan/keluhan yang disampaikan oleh — string
+  - `b0t03oth`: Bagaimana respon pihak sekolah terhadap pertanyaan/keluhan yang disampaikan oleh — string
+  - `bot04a`: a.     Keinginan orang tua/wali murid untuk menyekolahkan anaknya — categorical (2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04b`: b.     Keinginan orang tua/wali murid membantu anak belajar di rumah? — categorical (1.Menjadi sangat berkurang, 2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04c`: c.     Kemampuan orang tua/wali murid di sekolah ini dalam membantu anak belajar — categorical (1.Menjadi sangat berkurang, 2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04d`: d.     Perhatian orang tua pada proses belajar mengajar di sekolah ? — categorical (1.Menjadi sangat berkurang, 2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04e`: e.     Keterlibatan orang tua dalam kegiatan-kegiatan yang diselenggarakan sekol — categorical (2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04f`: f.     Kepedulian orang tua pada hasil pendidikan anak seperti nilai rapor — categorical (2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04g`: g.     Kepedulian orang tua pada kebutuhan sekolah akan dana/tenaga/ sumberdaya — categorical (1.Menjadi sangat berkurang, 2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04h`: h.     Komunikasi antara orang tua dan Komite Sekolah (KS) — categorical (1.Menjadi sangat berkurang, 2.Menjadi sedikit berKurang, 3.Sama saja, 4.Menjadi sedikit bertambah, 5.Menjadi sangat bertambah, 8.Tidak tahu)
+  - `bot04i`: Komunikasi antara orang tua dan Kelompok Pengguna Layanan (KPL) — categorical (1.Sanagat kurang, 2.Kurang, 3.Baik, 4.Sangat baik, 6.BELUM ADA KPL)
 
 #### b_ot05.dta
 - **Description**: Survey Data: Module B, Section OT part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1350
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bot05type`: Informasi tentang Sekolah — string
+  - `bot05`: Selama tahun ajaran 2017/2018, apakah informasi tentang [â€¦] disebarluaskan ke — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku)
+  - `bot06`: Media apa yang digunakan untuk penyebarluasan informasi [â€¦]? — string
+  - `bot06oth`: Media apa yang digunakan untuk penyebarluasan informasi [â€¦]?#others — string
 
 #### b_pg.dta
 - **Description**: Survey Data: Module B, Section PG
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 50
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bpg01a`: APAKAH KEPALA SEKOLAH/PJS ADALAH KEPALA SEKOLAH/ PJS YANG SAMA DENGAN SAAT BASEL — categorical (1.YA, 3.TIDAK)
+  - `bpg01x`: Sejak kapan [NAMA KEPALA SEKOLAH/PJS] menjabat sebagai kepala sekolah/PJS di sek — categorical (1.Ya, 8.Tidak tahu)
+  - `bpg01mth`: Sejak kapan [NAMA KEPALA SEKOLAH/PJS] menjabat sebagai kepala sekolah/PJS di sek — numeric
+  - `bpg01yr`: Sejak kapan [NAMA KEPALA SEKOLAH/PJS] menjabat sebagai kepala sekolah/PJS di sek — numeric
+  - `bpg02`: [NAMA KEPALA SEKOLAH/PJS] pernah juga menjabat sebagai kepala sekolah/PJS di sek — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `bpg03x`: Kapan pertama kali menjabat sebagai kepala sekolah/PJS?#option — categorical (1.Ya)
+  - `bpg03mth`: Kapan pertama kali menjabat sebagai kepala sekolah/PJS?#Bulan — numeric
+  - `bpg03yr`: Kapan pertama kali menjabat sebagai kepala sekolah/PJS?#Tahun — numeric
+  - `bpg04`: Apakah selain sebagai kepala sekolah, juga mengajar di kelas? — categorical (1.Ya, 3.Tidak)
+  - `bpg05x`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#opt — string
+  - `bpg05a`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `bpg05b`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `bpg05c`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `bpg05d`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `bpg05e`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `bpg05f`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `bpg06x`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#option — string
+  - `bpg06a`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 1 — numeric
+  - `bpg06b`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 2 — numeric
+  - `bpg06c`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 3 — numeric
+  - `bpg06d`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 4 — numeric
+  - `bpg06e`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 5 — numeric
+  - `bpg06f`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 6 — numeric
+  - `bpg07`: Apakah Anda pernah mengikuti pelatihan di bidang pendidikan? — categorical (1.Pernah, 3.Tidak, 8.Tidak tahu)
+  - `bpg09a`: PG09a. PEWAWANCARA PERIKSA : APAKAH RESPONDEN ADALAH KEPALA SEKOLAH/PJS RESMI? — categorical (1.Ya, 3.Tidak)
+  - `bpg10a`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ek — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10b`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #An — categorical (2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10c`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Kr — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10d`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Su — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10e`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Da — categorical (2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10f`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Di — categorical (2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10g`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ce — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10h`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Mu — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10i`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Te — categorical (2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10j`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ko — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `bpg10k`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Pe — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `bpg10m`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Si — categorical (2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10n`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ha — categorical (2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10o`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ti — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10p`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ce — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10q`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Te — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10r`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #St — categorical (2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `bpg10s`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ko — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai, 4.Sangat sesuai)
+  - `bpg10t`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ti — categorical (1.Sangat Tidak Sesuai, 2.Tidak Sesuai, 3.Sesuai)
 
 #### b_pg08.dta
 - **Description**: Survey Data: Module B, Section PG part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 350
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `bpg08type`: Jenis pelatihan — string
+  - `bpg08`: pakah Ibu/Bapak pernah mengikuti pelatihan khusus dengan topik [â€¦..] ? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `bpg09x`: Dalam 3 tahun terakhir, berapa kali Ibu/Bapak mengikuti pelatihan [â€¦..] terse — categorical (1.Tahu, 8.Tidak Tahu)
+  - `bpg09`: Dalam 3 tahun terakhir, berapa kali Ibu/Bapak mengikuti pelatihan [â€¦..] terse — numeric
+  - `bpg08tyoth`: Jenis pelatihan lainnya — string
 
 #### b_uc.dta
 - **Description**: Survey Data: Module B, Section UC
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 57
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `bea`: VillageID — string
+  - `bscid`: SCHOOL ID — string
+  - `bid`: TEACHER ID — string
+  - `buc01`: PEWAWANCARA PERIKSA COV01b : TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `buc02mth`: Sejak kapan Kelompok Pengguna Layanan di sekolah ini aktif bekerja sama dengan I — numeric
+  - `buc02yr`: Sejak kapan Kelompok Pengguna Layanan di sekolah ini aktif bekerja sama dengan I — numeric
+  - `buc03`: Aktivitas-aktivitas apa saja yang melibatkan Kelompok Pengguna Layanan di sekola — string
+  - `buc03oth`: Aktivitas-aktivitas apa saja yang melibatkan Kelompok Pengguna Layanan di sekola — string
+  - `buc04x`: Selama tahun ajaran 2017/2018 sudah berapa kali diadakan pertemuan antara sekola — categorical (1.Ya)
+  - `buc04`: Selama tahun ajaran 2017/2018 sudah berapa kali diadakan pertemuan antara sekola — numeric
+  - `buc05`: Selama tahun ajaran 2017/2018, apakah Kelompok Pengguna Layanan pernah memberika — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `buc07`: Menurut Ibu/Bapak, apakah Kelompok Pengguna Layanan sudah menentukan target-targ — numeric
+  - `buc08`: Apakah Kelompok Pengguna Layanan sudah melakukan evaluasi bulanan terhadap guru — numeric
+  - `buc09`: Apakah sekolah (Kepala sekolah dan para guru) sudah berlaku adil terhadap Kelomp — numeric
+  - `buc0a`: Apakah kerja sama antara kepala sekolah dengan Kelompok Pengguna Layanan dalam m — numeric
+  - `buc11`: Apakah kerja sama antara guru-guru dengan Kelompok Pengguna Layanan dalam mening — numeric
+  - `buc12`: Bagaimana kondisi pengelolaan sekolah sejak terbentuknya Kelompok Pengguna Layan — numeric
+  - `buc13`: Bagaiman kondisi kedisiplinan para guru sejak terbentuknya Kelompok Pengguna Lay — numeric
+  - `buc14`: Bagaimana perilaku para guru terhadap siswa sejak terbentuknya Kelompok Pengguna — numeric
+  - `buc15`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (3.Sama saja, 4.Membaik, 5.Sangat Membaik)
+  - `buc16`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (3.Sama saja, 4.Membaik, 5.Sangat Membaik)
+  - `buc17`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (2.Memburuk, 3.Sama saja, 4.Membaik, 5.Sangat Membaik)
+  - `buc18`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (3.Sama saja, 4.Membaik, 5.Sangat Membaik)
+  - `buc19`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan I — categorical (3.Sama saja, 4.Membaik, 5.Sangat Membaik)
+  - `buc20`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan I — categorical (3.Sama saja, 4.Membaik, 5.Sangat Membaik)
+  - `buc21`: PEWAWANCARA PERIKSA : TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3)
+  - `buc22`: Menurut Ibu/Bapak, apakah adil bagi guru jika besaran Tunjangan Khusus ditentuka — numeric
+  - `buc23`: Apakah adil bagi guru jika besaran Tunjangan Khusus ditentukan berdasarkan evalu — numeric
+  - `buc24`: Apakah di sekolah ini sudah ada guru yang kehilangan sebagian dari Tunjangan Khu — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `buc25`: Apakah sekolah kemudian memberikan kompensasi berupa uang kepada guru-guru terse — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `buc26`: Apakah guru-guru tersebut kemudian lebih banyak melakukan pekerjaan sampingan un — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `buc27`: Apakah di sekolah ini ada guru yang mendapatkan penilaian yang sangat baik dari — categorical (1.Ya, 3.Tidak)
+  - `buc28`: Apakah sekolah memberikan bonus tambahan baik berupa uang maupun bukan kepada gu — categorical (1.Ya, 3.Tidak)
+  - `buc29`: Apakah guru-guru penerima Tunjangan Khusus membagikan sebagian dari tunjangan me — categorical (1.Ya, 3.Tidak)
+  - `buc30`: Apakah pembagian sebagian Tunjangan Khusus tersebut, jumlahnya ditentukan? — categorical (1.Ya, 3.Tidak)
+  - `buc31`: Apakah jumlahnya sama atau berbeda ? — categorical (1.Sama, 3.Berbeda)
+  - `buc32`: Berapa jumlah yang disumbangkan masing-masing guru penerima Tunjangan Khusus set — string
+  - `buc33`: Berapa rata-rata jumlah yang disumbangkan masing-masing guru? — categorical (1.Kurang dari Rp. 50.000, 2.Antara Rp. 50.000 - Rp. 100.000, 3.Antara Rp. 101.000- Rp. 150.000, 4.Antara Rp. 151.000- Rp. 200.000, 5.Antara Rp. 201.000- Rp. 250.000, 6.Lebih dari Rp. 250.000)
+  - `buc34`: Berapa jumlah sumbangan yang diterima oleh guru yang tidak menerima Tunjangan Kh — categorical (1.Kurang dari Rp. 50.000, 2.Antara Rp. 50.000 - Rp. 100.000, 3.Antara Rp. 101.000- Rp. 150.000, 4.Antara Rp. 151.000- Rp. 200.000, 5.Antara Rp. 201.000- Rp. 250.000, 6.Lebih dari Rp. 250.000, 8.Tidak tahu)
+  - `buc35`: Apakah sekolah mulai melakukan inisiatif pendidikan baru sebagai jawaban dari us — categorical (1.Ya, 3.Tidak)
+  - `buc36`: Apa bentuknya? — string
+  - `buc36oth`: Apa bentuknya?#others — string
+  - `buc37`: Apakah evaluasi bulanan dari Kelompok Pengguna Layanan dan perjanjian kerja sama — numeric
+  - `buc38`: apakah evaluasi bulanan dari Kelompok Pengguna Layanan dan perjanjian kerja sama — numeric
+  - `buc39`: apakah evaluasi bulanan dari Kelompok Pengguna Layanan dan perjanjian kerja sama — numeric
+  - `buc40`: Menurut Ibu/Bapak, apakah kinerja kepala sekolah membaik sejak Kelompok Pengguna — categorical (1.Ya, sangat membaik, 2.Ya, sedikit membaik, 3.Tidak, 8.TIDAK TAHU)
+  - `buc41`: Menurut Ibu/Bapak, apakah kinerja guru-guru di sekolah ini membaik sejak Kelompo — categorical (1.Ya, sangat membaik, 2.Ya, sedikit membaik, 3.Tidak)
+  - `buc42`: Menurut Ibu/Bapak, apakah keterlibatan/partisipasi orang tua di sekolah ini memb — categorical (1.Ya, sangat membaik, 2.Ya, sedikit membaik, 3.Tidak)
+  - `buc43`: Menurut Ibu/Bapak, apakah kinerja Komite Sekolah di sekolah ini membaik sejak Ke — categorical (1.Ya, sangat membaik, 2.Ya, sedikit membaik, 3.Tidak)
+  - `buc44`: Apakah Ibu/Bapak pernah mendengar program â€œKIAT GURUâ€_ yang dilaksanakan di — categorical (1.Ya, 3.Tidak)
+  - `buc45`: Apakah sekolah ini sudah memulai melakukan inisiatif pendidikan baru setelah mem — categorical (1.Ya, 3.Tidak)
+  - `buc46_1`: Inisiatif pendidikan baru apa yang mulai dilakukan sekolah ini setelah mempelaja — string
+  - `buc46_2`: Inisiatif pendidikan baru apa yang mulai dilakukan sekolah ini setelah mempelaja — string
+  - `buc46_3`: Inisiatif pendidikan baru apa yang mulai dilakukan sekolah ini setelah mempelaja — string
 
----
 
 ### Module C: Teacher (Buku C)
 
 #### c_cov.dta
 - **Description**: Survey Data: Module C, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2396
+- **Variables**: 46
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ccov01a`: TIPE RESPONDEN — categorical (1.Panel, 3.Baru)
+  - `ccov01b`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.CONTROL)
+  - `ccov02a1`: Kode Pewawancara — string
+  - `ccov02b1`: kode Editor — string
+  - `ccov02c1`: Kode Supervisor — string
+  - `ctk`: Total Kunjungan — numeric
+  - `ccov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `ccov03b_1`: Bulan Kunjungan 1 — numeric
+  - `ccov03c_1`: Tahun Kunjungan 1 — numeric
+  - `ccov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `ccov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `ccov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `ccov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `ccov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ccov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak, 9. Missing)
+  - `ccov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `ccov03b_2`: Bulan Kunjungan 2 — numeric
+  - `ccov03c_2`: Tahun Kunjungan 2 — numeric
+  - `ccov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `ccov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `ccov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `ccov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `ccov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ccov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `ccov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `ccov03b_3`: Bulan Kunjungan 3 — numeric
+  - `ccov03c_3`: Tahun Kunjungan 3 — numeric
+  - `ccov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `ccov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `ccov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `ccov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `ccov05_3`: Hasil kunjungan 3 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ccov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 9. Missing)
+  - `ccov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `ccov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `ccov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `ccov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tanpa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `ccov08_ot`: Lainnya,___ — string
+  - `ccov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tanpa kesalahan, 2. Data dientri dan dikoreksi)
+  - `ccov09_ot`: Lainnya,___ — string
 
 #### c_cov_upd.dta
 - **Description**: Survey Data: Module C, Section Cover (Updated)
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 47
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ccov01a`: TIPE RESPONDEN — categorical (1.Panel, 3.Baru)
+  - `ccov01b`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.CONTROL)
+  - `ccov02a1`: Kode Pewawancara — string
+  - `ccov02b1`: kode Editor — string
+  - `ccov02c1`: Kode Supervisor — string
+  - `ctk`: Total Kunjungan — numeric
+  - `ccov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `ccov03b_1`: Bulan Kunjungan 1 — numeric
+  - `ccov03c_1`: Tahun Kunjungan 1 — numeric
+  - `ccov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `ccov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `ccov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `ccov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `ccov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ccov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `ccov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `ccov03b_2`: Bulan Kunjungan 2 — numeric
+  - `ccov03c_2`: Tahun Kunjungan 2 — numeric
+  - `ccov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `ccov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `ccov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `ccov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `ccov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ccov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `ccov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `ccov03b_3`: Bulan Kunjungan 3 — numeric
+  - `ccov03c_3`: Tahun Kunjungan 3 — numeric
+  - `ccov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `ccov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `ccov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `ccov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `ccov05_3`: Hasil kunjungan 3 — categorical (1. Selesai)
+  - `ccov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (no labels)
+  - `ccov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `ccov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `ccov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `ccov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tanpa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `ccov08_ot`: Lainnya,___ — string
+  - `ccov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tanpa kesalahan, 2. Data dientri dan dikoreksi)
+  - `ccov09_ot`: Lainnya,___ — string
+  - `result_c`: result of teacher endline — categorical (Interviewed)
 
 #### c_cp.dta
 - **Description**: Survey Data: Module C, Section CP part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2396
+- **Variables**: 21
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cnote1`: Interview note — string
+  - `cnote2`: Interview note — string
+  - `cnote3`: Interview note — string
+  - `cnote4`: Interview note — string
+  - `cnote5`: Interview note — string
+  - `cnote6`: Interview note — string
+  - `cnote7`: Interview note — string
+  - `cnote8`: Interview note — string
+  - `cnote9`: Interview note — string
+  - `cnote10`: Interview note — string
+  - `cnote11`: Interview note — string
+  - `cnote12`: Interview note — string
+  - `cnote13`: Interview note — string
+  - `cnote14`: Interview note — string
+  - `cnote15`: Interview note — string
 
 #### c_cp0.dta
 - **Description**: Survey Data: Module C, Section CP part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2396
+- **Variables**: 14
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ccp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (1.Indonesia)
+  - `ccp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#others — string
+  - `ccp02`: Bahasa lain apa yang digunakan? — string
+  - `ccp02oth`: Bahasa lain apa yang digunakan?#others — string
+  - `ccp03`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `ccp03oth`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `ccp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik, 4.Sangat tidak baik)
+  - `ccp05`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
 
 #### c_ig01.dta
 - **Description**: Survey Data: Module C, Section IG part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 32
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cig07`: Apakah ada dukungan fasilitas lainnya baik berupa tunai/non tunai yang Ibu/Bapak — categorical (1.Ada, 3.Tidak ada)
+  - `cig16`: Apakah selain bekerja di sekolah ini sebagai guru, Ibu/Bapak memiliki pekerjaan — categorical (1.Ya, 3.Tidak)
+  - `cig17`: Dimana sajakah Ibu/Bapak mengajar di luar sekolah ini? — string
+  - `cig18x`: Berapa hari/jam yang Ibu/Bapak gunakan untuk mengajar di luar sekolah tersebut?# — string
+  - `cig18ahr`: Berapa hari/jam yang Ibu/Bapak gunakan untuk mengajar di luar sekolah tersebut?# — numeric
+  - `cig18bhr`: Berapa hari/jam yang Ibu/Bapak gunakan untuk mengajar di luar sekolah tersebut?# — numeric
+  - `cig18chr`: Berapa hari/jam yang Ibu/Bapak gunakan untuk mengajar di luar sekolah tersebut?# — numeric
+  - `cig19`: Ibu/Bapak juga menggarap lahan pertanian/perkebunan/peternakan? — categorical (1.Ya, 3.Tidak)
+  - `cig20`: Apakah lahan pertanian/perkebunan/peternakan yang Ibu/Bapak garap tersebut adala — categorical (1.Ya, 3.Tidak)
+  - `cig21`: Apakah lahan/kebun/sawah/kandang tersebut berada di desa tempat sekolah ini bera — categorical (1.Ya, 3.Tidak)
+  - `cig22hr`: Dalam satu bulan terakhir, berapa jam kira-kira Ibu/Bapak menggarap lahan/kebun/ — numeric
+  - `cig23`: Apakah Ibu/Bapak memiliki pekerjaan sampingan lain selain mengajar di luar sekol — categorical (1.Ya, 3.Tidak, 6.Tidak memiliki pekerjaan sampingan)
+  - `cig25hrw`: Total jam kira-kira Ibu/Bapak melakukan pekerjaan sampingan ? — numeric
+  - `cig26aa`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari mengajar di sekolah lain?# — numeric
+  - `cig26ba`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari mengajar di sekolah lain?# — numeric
+  - `cig26ab`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari mengajar di rumah murid / — numeric
+  - `cig26bb`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari mengajar di rumah murid / — numeric
+  - `cig26ac`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari mengajar di tempat lainnya — numeric
+  - `cig26bc`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari mengajar di tempat lainnya — numeric
+  - `cig26ad`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari pekerjaan sampingan sektor — numeric
+  - `cig26bd`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari pekerjaan sampingan sektor — numeric
+  - `cig26ae`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari pekerjaan sampingan sektor — numeric
+  - `cig26be`: Berapa kira-kira rata-rata penghasilan Ibu/Bapak Dari pekerjaan sampingan sektor — numeric
+  - `cig26af`: Total dari pekerjaan sampingan Bulan lalu — numeric
+  - `cig26bf`: Total dari pekerjaan sampingan 12 bulan terakhir — numeric
+  - `cig08row`: Jumlah baris terisi di IG08 — numeric
 
 #### c_ig02.dta
 - **Description**: Survey Data: Module C, Section IG part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 16168
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cig02type`: Jenis pendapatan — string
+  - `cig02ax`: Berapa pendapatan yang didapat Ibu/Bapak dari sekolah ini#Bulan lalu#option — categorical (1.Rp.____, 6.TB, 8.Tidak tahu)
+  - `cig02a`: Berapa pendapatan yang didapat Ibu/Bapak dari sekolah ini#Bulan lalu — numeric
+  - `cig02bx`: Berapa pendapatan yang didapat Ibu/Bapak dari sekolah ini#12 Bulan terakhir#opti — categorical (1.Rp.____, 6.TB, 8.Tidak tahu)
+  - `cig02b`: Berapa pendapatan yang didapat Ibu/Bapak dari sekolah ini#12 Bulan terakhir — numeric
 
 #### c_ig08.dta
-- **Description**: Survey Data: Module C, Section IG part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section IG part 5
+- **Cases**: 1048
+- **Variables**: 12
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cig08type`: Jenis Tunjangan — string
+  - `cig08ax`: Tunjangan apa saja yang diterima oleh Ibu/Bapak?#Bulan lalu#option — categorical (1.Ada, 6.TB, 8.TT)
+  - `cig08a`: Tunjangan apa saja yang diterima oleh Ibu/Bapak?#Bulan lalu — numeric
+  - `cig08bx`: Tunjangan apa saja yang diterima oleh Ibu/Bapak?#12 Bulan terakhir#option — categorical (1.Ada, 8.TT)
+  - `cig08b`: Tunjangan apa saja yang diterima oleh Ibu/Bapak?#12 Bulan terakhir — numeric
+  - `cig08tyoth`: Jenis Tunjangan lainnya — string
 
 #### c_ig09.dta
-- **Description**: Survey Data: Module C, Section IG part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section IG part 6
+- **Cases**: 10423
+- **Variables**: 19
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cig09type`: Jenis gaji dan tunjangan — string
+  - `cig09`: Sumber Gaji dan Tunjangan — categorical (1.Pusat, 2.Provinsi, 3.Kabupaten, 5.Lainnya, 6.Tidak berlaku, 7.Tidak mau menjawab, 8.Tidak tahu, 9.Missing)
+  - `cig09oth`: Sumber Gaji dan Tunjangan#others — string
+  - `cig10mth`: Mulai Menerima Gaji dan Tunjangan#Bulan — numeric
+  - `cig10yr`: Mulai Menerima Gaji dan Tunjangan#Tahun — numeric
+  - `cig11`: Frekuensi Penerimaan — categorical (1.Bulanan, 2.Triwulan, 3.Enam bulanan, 4.Tahunan, 5.Lainnya, 6.Tidak berlaku, 8.Tidak tahu, 9.Missing)
+  - `cig11oth`: Frekuensi Penerimaan #others — string
+  - `cig12`: Apakah tunjangan diterima secara utuh? — categorical (1.Ya, 2.Tidak,dibagi dengan guru lain, 3.Tidak, dibagi dengan kepala sekolah, 4.Tidak, terkena potongan oleh dinas terkait, 5.Lainnya, 6.Tidak berlaku, 8.Tidak tahu, 9.Missing)
+  - `cig12oth`: Apakah tunjangan diterima secara utuh?#others — string
+  - `cig13`: Bagaimana metode penerimaannya? — categorical (1.Transfer rekening, 2.Tunai dari sekolah, 3.Tunai dari kantr di luar sekolah, 5.Lainnya, 6.Tidak berlaku, 8.Tidak tahu, 9.Missing)
+  - `cig13oth`: Bagaimana metode penerimaannya?#others — string
+  - `cig14`: Apakah sering terlambat? — categorical (1.Ya, 2.Tidak pernah terlambat, 6.Tidak berlaku, 8.Tidak tahu, 9.Missing)
+  - `cig09tyoth`: Jenis gaji dan tunjangan lainnya — string
 
 #### c_ig15.dta
-- **Description**: Survey Data: Module C, Section IG part 5
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section IG part 7
+- **Cases**: 6063
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cig15type`: Apakah Ibu/Bapak menerima  [â€¦] — string
+  - `cig15a`: Apakah Ibu/Bapak menerima  [â€¦]#Tahun 2016 — categorical (1.Ya, 2.Ya sebagian, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
+  - `cig15b`: Apakah Ibu/Bapak menerima  [â€¦]#Tahun 2017 — categorical (1.Ya, 2.Ya sebagian, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
+  - `cig15c`: Apakah Ibu/Bapak menerima  [â€¦]#Tahun 2018 — categorical (1.Ya, 2.Ya sebagian, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
 
 #### c_ig24.dta
-- **Description**: Survey Data: Module C, Section IG part 6
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section IG part 8
+- **Cases**: 2052
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cig24type`: Jenis pekerjaan sampingan lainnya — string
+  - `cig24`: Apakah Ibu/Bapak memiliki pekerjaan sampingan lain sebagai [â€¦]? — categorical (1.Ya, 3.Tidak)
+  - `cig25`: Dalam satu bulan terakhir, berapa jam kira-kira Ibu/Bapak melakukan pekerjaan sa — numeric
+  - `cig24tyoth`: Jenis pekerjaan sampingan lainnya#Others — string
 
 #### c_ir.dta
 - **Description**: Survey Data: Module C, Section IR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 97
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cir01a`: APAKAH RESPONDEN ADALAH RESPONDEN PANEL DI SEKOLAH INI? — categorical (1.Ya , Responden Panel, 3.Tidak)
+  - `cir02`: TULISKAN JENIS KELAMIN RESPONDEN — categorical (1.Laki-laki, 3.Perempuan)
+  - `cir03`: Berapa usia Ibu/Bapak? — numeric
+  - `cir04`: Apakah Agama yang Ibu/Bapak anut? — categorical (1.Konghucu, 4.Protestan, 5.Katolik, 6.Islam)
+  - `cir04oth`: Apakah Agama yang Ibu/Bapak anut?#others — string
+  - `cir05`: Apa status perkawinan Ibu/Bapak? — categorical (1.Belum Menikah, 2.Menikah, 3.Cerai Hidup, 4.Cerai mati, 5.Berpisah)
+  - `cir06`: Apa hubungan Ibu/Bapak terhadap Kepala Rumah Tangga? — categorical (1.Kepala rumah tangga, 2.Suami/istri, 3.Anak, 4.Keluarga lain, 5.Menantu, 6.Cucu, 7.Orang tua, 95.Lainnya)
+  - `cir06oth`: Apa hubungan Ibu/Bapak terhadap Kepala Rumah Tangga?#others — string
+  - `cir07`: IR07. Pendidikan tertinggi terakhir yang ditamatkan oleh Ibu/Bapak — categorical (1.SMA/SMK/MA, 2.Diploma I/II, 3.Diploma III/sarjana muda, 4.Diploma IV/S1, 5.Pascasarjana, 6.Doktor, 95.Lainnya)
+  - `cir07oth`: IR07. Pendidikan tertinggi terakhir yang ditamatkan oleh Ibu/Bapak#others — string
+  - `cir07a`: Jenjang pendidikan tertinggi yang ditamatkan Ibu/Bapak saat pertama kali mulai m — categorical (1.SMA/SMK/MA, 2.Diploma I/II, 3.Diploma III/sarjana muda, 4.Diploma IV/S1, 5.Pascasarjana, 6.Doktor, 95.Lainnya)
+  - `cir07aoth`: Jenjang pendidikan tertinggi yang ditamatkan Ibu/Bapak saat pertama kali mulai m — string
+  - `cir07b`: Jenis institusi pendidikan [IR07a] — categorical (01.SMA/SMK/MA, 02.Sekolah Pendidikan Guru(SPG), 03.Sekolah guru olahrag, 04.Pendidikan Guru Agama, 05.Institut Keguruan Negeri, 06.Institut Keguruan Swasta, 07.Universitas negeri, 08.Universitas Swasta, 09.Sekolah Tinggi Negeri, 10.Sekolah tinggi swasta, 95.Lainnya)
+  - `cir07both`: Jenis institusi pendidikan [IR07a]#others — string
+  - `cir07dcd`: Provinsi tempat institusi pendidikan [IR07a]#Kode — numeric
+  - `cir07ecd`: Kabupaten/Kota tempat institusi pendidikan [IR07a]#Kode — numeric
+  - `cir07f`: Apakah pendidikan Ibu/Bapak di [IR07a] merupakan jurusan kependidikan? — categorical (1.Ya, 3.Tidak)
+  - `cir07gmth`: Kapan Ibu/Bapak memulai pendidikan di [IR07a]?#Bulan — numeric
+  - `cir07gyr`: Kapan Ibu/Bapak memulai pendidikan di [IR07a]?#Tahun — numeric
+  - `cir07hmth`: Kapan Ibu/Bapak menyelesaikan pendidikan di [IR07a]?#Bulan — numeric
+  - `cir07hyr`: Kapan Ibu/Bapak menyelesaikan pendidikan di [IR07a]?#Tahun — numeric
+  - `cir07i`: Apakah setelah menamatkan pendidikan di [IR07a], Ibu/Bapak menempuh pendidikan l — categorical (1.Ya, 3.Tidak)
+  - `cir08a`: Jenis institusi pendidikan [IR07] — categorical (01.SMA/SMK/MA, 02.Sekolah Pendidikan Guru(SPG), 03.Sekolah guru olahrag, 04.Pendidikan Guru Agama, 05.Institut Keguruan Negeri, 06.Institut Keguruan Swasta, 07.Universitas negeri, 08.Universitas Swasta, 09.Sekolah Tinggi Negeri, 10.Sekolah tinggi swasta, 95.Lainnya)
+  - `cir08aoth`: Jenis institusi pendidikan [IR07]#Others — string
+  - `cir08ccd`: Provinsi tempat institusi pendidikan [IR07]#Kode — numeric
+  - `cir08dcd`: Kabupaten tempat institusi pendidikan [IR07]#Kode — numeric
+  - `cir08`: Apakah pendidikan tertinggi Ibu/Bapak di [IR07] berasal dari jurusan kependidika — categorical (1.Ya, 3.Tidak)
+  - `cir08emth`: Kapan Ibu/Bapak memulai pendidikan di [IR07]?#Bulan — numeric
+  - `cir08eyr`: Kapan Ibu/Bapak memulai pendidikan di [IR07]?#Tahun — numeric
+  - `cir08fmth`: Kapan Ibu/Bapak menyelesaikan pendidikan di [IR07]?#Bulan — numeric
+  - `cir08fyr`: Kapan Ibu/Bapak menyelesaikan pendidikan di [IR07]?#Tahun — numeric
+  - `cir09mth`: Kapan pertama kali Ibu/Bapak mulai mengajar/menjadi guru?#Bulan — numeric
+  - `cir09yr`: Kapan pertama kali Ibu/Bapak mulai mengajar/menjadi guru?#Tahun — numeric
+  - `cir10mth`: Kapan Ibu/Bapak mulai bertugas/mengajar di sekolah ini?#Bulan — numeric
+  - `cir10yr`: Kapan Ibu/Bapak mulai bertugas/mengajar di sekolah ini?#Tahun — numeric
+  - `cir11`: Siapakah yang menugaskan Ibu/Bapak sebagai Guru di sekolah ini? — categorical (1.Departmen/Dinas pendidikan nasional, 2.Departemen agama, 3.Bupati/walikota, 4.Gubernur, 5.Yayasan, 6.Kepala sekola, 95.Lainnya)
+  - `cir11oth`: Siapakah yang menugaskan Ibu/Bapak sebagai Guru di sekolah ini?#Others — string
+  - `cir12`: Apa status kepegawaian Ibu/Bapak saat ini? — categorical (1.Guru Tetap PNS/CPNS, 2.Guru tetap yayasan, 3.Guru tidak tetap yayasan, 4.Guru kontrak provinsi, 5.Guru kontrak kabupaten, 6.Guru honorer sekolah, 7.Guru honorer masyarakat, 9.Guru Garda depan, 10.Guru Honor perusahaan, 11.Guru Honor program, 95.Lainnya)
+  - `cir12oth`: Apa status kepegawaian Ibu/Bapak saat ini?#others — string
+  - `cir12a`: Di mana Ibu/Bapak pertama kali mengajar sebagai guru? — numeric
+  - `cir12b`: Apa status kepegawaian Ibu/Bapak saat pertama kali mengajar sebagai guru? — categorical (1.Guru Tetap PNS/CPNS, 2.Guru Tetap Yayasan, 3.Guru Tidak Tetap Yayasan, 4.Guru Kontrak Provinsi, 5.Guru Kontrak Kabupaten, 6.Guru Honorer Sekolah, 7.Guru Honorer Masyarakat, 8.Guru Bantu Pusat, 9.Guru Garda Depan, 10.Guru Honor Perusahaan, 11.Guru Honor GSC, 95.Lainnya)
+  - `cir12both`: Apa status kepegawaian Ibu/Bapak saat pertama kali mengajar sebagai guru?#Others — string
+  - `cir12c`: Jalur rekutmen yang digunakan saat pertama kali melamar sebagai guru — categorical (1.Seleksi CPNS, 2.Lamaran kepada pejabat Yayasan, 3.Lamaran kepada kepala sekolah/pejabat sekolah, 4.Lamaran kepada pejabat di lingkungan pemerintah kabupaten, 5.Lamaran kepada pejabat di lingkungan pemerintah provinsi, 6.Lamaran kepada pejabat di tingkat pusat, 95.Lainnya,_____________________________________)
+  - `cir12coth`: Jalur rekutmen yang digunakan saat pertama kali melamar sebagai guru#Others — string
+  - `cir13`: Apakah golongan PNS Ibu/Bapak? — string
+  - `cir13amth`: Kapan Ibu/Bapak diangkat sebagai PNS ?#Bulan — numeric
+  - `cir13ayr`: Kapan Ibu/Bapak diangkat sebagai PNS ?#Tahun — numeric
+  - `cir14mth`: Kapan terakhir Ibu/Bapak mendapat kenaikan golongan?#Bulan — numeric
+  - `cir14yr`: Kapan terakhir Ibu/Bapak mendapat kenaikan golongan?#Tahun — numeric
+  - `cir15`: Berapa sering Ibu/Bapak mendapatkan kenaikan golongan? — categorical (1.Setiap tahun, 2.Setiap 2-3 tahun, 3.Setiap 4-5 tahun, 5.Lainnya, 6.Tidak berlaku, 8.Tidak tahu)
+  - `cir15oth`: Berapa sering Ibu/Bapak mendapatkan kenaikan golongan?#Others — string
+  - `cir16x`: Berapakah nomor NUPTK Ibu/Bapak?#Option — categorical (1.Ya, 6.Belum memiliki NUPTK)
+  - `cir17`: Apakah Ibu/Bapak sudah menerima sertifikasi Guru? — categorical (1.Sudah bersertifikat, 2.Belum bersertifikat, 3.Sudah bersertifikat,Namun masih menunggu SK)
+  - `cir18mth`: Sejak kapan Ibu/Bapak telah mendapatkan sertifikat tersebut?#Bulan — numeric
+  - `cir18yr`: Sejak kapan Ibu/Bapak telah mendapatkan sertifikat tersebut?#Tahun — numeric
+  - `cir18a`: Apakah mengajar/menjadi guru adalah profesi pilihan pertama Ibu/Bapak? — categorical (1.Ya, 3.Tidak)
+  - `cir19`: Dimana tempat kelahiran Ibu/Bapak? — categorical (1.Di desa yang sama dengan lokasi sekolah, 2.Di desa yang berbeda dengan lokasi sekolah, namun masih dalam satu kecamatan, 3.Di kecamatan yang berbeda dengan lokasi sekolah, namun masih dalam satu kabupaten, 4.Di kabupaten yang berbeda dengan lokasi sekolah, namun masih dalam satu propinsi, 5.Propinsi lain)
+  - `cir195`: Dimana tempat kelahiran Ibu/Bapak?#Propinsi lain — string
+  - `cir196`: Dimana tempat kelahiran Ibu/Bapak?#Negara lain — string
+  - `cir24`: PILIH TEMPAT TINGGAL YANG FREKUENSINYA PALING SERING — categorical (1.TEMPAT TINGGAL 1, 2.TEMPAT TINGGAL 2)
+  - `cir25`: Dalam 10 hari terakhir , dimanakah Ibu/Bapak bertempat tinggal? — categorical (1.TEMPAT TINGGAL 1, 2.TEMPAT TINGGAL 2, 3.TEMPAT TINGGAL 3)
+  - `cir26x`: Sejak kapan Ibu/Bapak mulai tinggal di [IR24]?#Option — categorical (1.Tahu, 8.Tidak tahu)
+  - `cir26`: Sejak kapan Ibu/Bapak mulai tinggal di [IR24]? — numeric
+  - `cir27`: Apakah Istri/Suami Ibu/Bapak berada di [IR24]? — categorical (1.Ya, 3.Tidak, 6.Belum memiliki istri)
+  - `cir28x`: Berapa banyak anak Ibu/Bapak yang masih hidup ?#Option — categorical (1.Ada anak, 6.TIDAK ADA)
+  - `cir28`: Berapa banyak anak Ibu/Bapak yang masih hidup ? — numeric
+  - `cir29x`: Berapa banyak anak Ibu/Bapak yang tinggal bersama?#Option — string
+  - `cir29a`: Berapa banyak anak Ibu/Bapak yang tinggal bersama?#0-3 tahun — numeric
+  - `cir29b`: Berapa banyak anak Ibu/Bapak yang tinggal bersama?#4-6 tahun — numeric
+  - `cir29c`: Berapa banyak anak Ibu/Bapak yang tinggal bersama?#7-12 tahun — numeric
+  - `cir29d`: Berapa banyak anak Ibu/Bapak yang tinggal bersama?#13-18 tahun — numeric
+  - `cir29e`: Berapa banyak anak Ibu/Bapak yang tinggal bersama?#>18 tahun — numeric
+  - `cir30`: Berapa banyak orang yang tinggal di [IR24]? — numeric
+  - `cir31`: Apa alat transportasi yang digunakan oleh Ibu/Bapak dari [IR24] menuju ke sekola — string
+  - `cir31oth`: Apa alat transportasi yang digunakan oleh Ibu/Bapak dari [IR24] menuju ke sekola — string
+  - `cir32x`: Kira-kira, berapa jarak dari [IR24] Ibu/Bapak ke sekolah ini?#Option — categorical (1.Tahu, 8.Tidak tahu)
+  - `cir32`: Kira-kira, berapa jarak dari [IR24] Ibu/Bapak ke sekolah ini? — numeric
+  - `cir33x`: Rata-rata, berapa lama perjalanan dari [IR24] Ibu/Bapak ke sekolah ini dalam sek — categorical (1.Tahu)
+  - `cir33hr`: Rata-rata, berapa lama perjalanan dari [IR24] Ibu/Bapak ke sekolah ini dalam sek — numeric
+  - `cir33mnt`: Rata-rata, berapa lama perjalanan dari [IR24] Ibu/Bapak ke sekolah ini dalam sek — numeric
+  - `cir34x`: Rata-rata, berapa biaya transportasi yang dikeluarkan sekali jalan dari [IR24] k — categorical (1.Tahu, 8.Tidak tahu)
+  - `cir34`: Rata-rata, berapa biaya transportasi yang dikeluarkan sekali jalan dari [IR24] k — numeric
+  - `cir35`: Seberapa Ibu/Bapak menguasai bahasa yang dipakai oleh sebagian besar masyarakat — categorical (1.Tidak lancar, 2.Kurang lancar, 3.Cukup lancar, 4.Lancar, 5.Sangat lancar, 8.Tidak tahu)
+  - `cir36`: Apakah saat ini Ibu/Bapak terlibat aktif atau bekerja di organisasi kemasyarakat — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cir39`: Apakah secara umum Ibu/Bapak adalah seorang yang berani mengambil resiko atau se — numeric
+  - `cir40a`: a.Sedang mengemudi — numeric
+  - `cir40b`: b.Masalah keuangan — numeric
+  - `cir40c`: c.Mengisi waktu luang atau berolah raga — numeric
+  - `cir40d`: d.Melakukan pekerjaan — numeric
+  - `cir40e`: e.Masalah kesehatan pribadi — numeric
+  - `cir40f`: f.Kepercayaan terhadap orang lain — numeric
 
 #### c_ir20.dta
 - **Description**: Survey Data: Module C, Section IR part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 3093
+- **Variables**: 16
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cir20type`: Tempat tinggal ke-... — string
+  - `cir20`: Dimana biasanya Ibu/Bapak tinggal dalam setahun terakhir? — categorical (1.Di desa yang sama dengan lokasi sekolah, 2.Di desa yang berbeda dengan lokasi sekolah, namun masih dalam satu kecamatan, 3.Di kecamatan yang berbeda dengan lokasi sekolah, namun masih dalam satu kabupaten, 4.Di kabupaten yang berbeda dengan lokasi sekolah, namun masih dalam satu propinsi, 5.Propinsi lain, 6.Di Negara lain, sebutkan)
+  - `cir205`: CDimana biasanya Ibu/Bapak tinggal dalam setahun terakhir?#propinsi lain — string
+  - `cir206`: Dimana biasanya Ibu/Bapak tinggal dalam setahun terakhir?#negara lain — string
+  - `cir21`: Apa alasan Ibu/Bapak bertempat tinggal  di [IR20]? — string
+  - `cir21oth`: Apa alasan Ibu/Bapak bertempat tinggal  di [IR20]?#others — string
+  - `cir22`: Dalam setahun terakhir, berapa sering Ibu/Bapak tinggal di [IR20]? — numeric
+  - `cir22x`: Dalam setahun terakhir, berapa sering Ibu/Bapak tinggal di [IR20]? #satuan — categorical (1.Hari, 2.Minggu, 3.Dua Minggu, 4.Bulan, 5.3 Bulan, 6.6 Bulan, 7.Tahun)
+  - `cir23`: Dalam setahun terakhir, apakah selain [IR20], Ibu/Bapak tinggal/berkunjung selam — categorical (1.Ya, 3.Tidak)
+  - `cir23num`: Dummy — numeric
 
 #### c_ir37.dta
 - **Description**: Survey Data: Module C, Section IR part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 12720
+- **Variables**: 10
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cir37type`: Jenis lembaga masyarakat — string
+  - `cir37`: Apakah Ibu/Bapak aktif di [...]?: — categorical (1.Ya, 3.Tidak)
+  - `cir38`: Apakah [...] berada di desa/kampung tempat sekolah berada? — categorical (1.Ya, 3.Tidak)
+  - `cir37tyoth`: Jenis lembaga masyarakat lainnya — string
 
 #### c_kb.dta
 - **Description**: Survey Data: Module C, Section KB
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 64
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckb01`: Apakah peran utama Ibu/Bapak di sekolah ini? — categorical (1.Guru kelas/umum, 2.Guru agama/olahraga, 3.Guru mulok, 5.Lainnya)
+  - `ckb01oth`: Apakah peran utama Ibu/Bapak di sekolah ini?#others — string
+  - `ckb02`: Di kelas berapa saja Ibu/Bapak mengajar? — string
+  - `ckb03`: Mata pelajaran apa saja yang Ibu/Bapak ajarkan? — string
+  - `ckb03oth`: Mata pelajaran apa saja yang Ibu/Bapak ajarkan?#others — string
+  - `ckb04`: Kurikulum apa yang Ibu/Bapak gunakan dalam mengajarkan pelajaran di kelas ? — string
+  - `ckb05`: Bahasa utama yang Ibu/Bapak gunakan pada keseluruhan/sebagian besar kegiatan bel — categorical (1.Indonesia, 2.Melayu, 5.Manggarai, 7.Dayak)
+  - `ckb05oth`: Bahasa utama yang Ibu/Bapak gunakan pada keseluruhan/sebagian besar kegiatan bel — string
+  - `ckb06`: Bahasa lain apa yang Ibu/Bapak juga gunakan pada kegiatan belajar mengajar di ke — string
+  - `ckb06oth`: Bahasa lain apa yang Ibu/Bapak juga gunakan pada kegiatan belajar mengajar di ke — string
+  - `ckb07`: Apakah Ibu/Bapak memiliki jabatan/peran/tugas tambahan di sekolah ini? — categorical (1.Ya, 3.Tidak)
+  - `ckb08`: Apa jabatan/peran/tugas tambahan tersebut? — string
+  - `ckb08oth`: Apa jabatan/peran/tugas tambahan tersebut?#others — string
+  - `ckb09a`: Di berapa sekolah Negeri saat ini Ibu/Bapak mengajar (termasuk sekolah ini) ? — numeric
+  - `ckb09b`: Di berapa sekolah Swasta saat ini Ibu/Bapak mengajar (termasuk sekolah ini) ? — numeric
+  - `ckb11x`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#opt — string
+  - `ckb11a`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `ckb11b`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `ckb11c`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `ckb11d`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `ckb11e`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `ckb11f`: Berapa jam pelajaran Ibu/Bapak dijadwalkan mengajar dan di kelas mana saja ?#kel — numeric
+  - `ckb12x`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#option — string
+  - `ckb12a`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 1 — numeric
+  - `ckb12b`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 2 — numeric
+  - `ckb12c`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 3 — numeric
+  - `ckb12d`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 4 — numeric
+  - `ckb12e`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 5 — numeric
+  - `ckb12f`: Berapa jam pelajaran Ibu/Bapak mengajar dan di kelas mana saja ?#kelas 6 — numeric
+  - `ckb15`: Apakah Ibu/Bapak pernah memperoleh penghargaan / tanda jasa selama bertugas seba — categorical (1.Pernah, 3.Tidak pernah)
+  - `ckb16`: Jenis penghargaan / tanda jasa apa saja yang pernah Ibu/Bapak peroleh? — string
+  - `ckb16oth`: Jenis penghargaan / tanda jasa apa saja yang pernah Ibu/Bapak peroleh?#others — string
+  - `ckb17`: Berapa jumlah murid di kelas yang Ibu/Bapak ajar? — numeric
+  - `ckb18`: Berapa rata-rata jumlah murid yang hadir di kelas yang Ibu/Bapak pegang setiap h — numeric
+  - `ckb19`: Apakah ada yang melakukan pengawasan/pemantauan saat Ibu/Bapak sedang mengajar? — categorical (1.Ya, 3.Tidak)
+  - `ckb21`: APAKAH RESPONDEN ADALAH GURU KELAS ? — categorical (1.Ya, 3.Tidak)
+  - `ckb22`: Apakah Ibu/Bapak dapat menyebutkan nama 3 murid paling berprestasi pada kelas ya — categorical (1.Ya, 3.Tidak)
+  - `ckb231id`: Sebutkan nama lengkap 3 murid paling berprestasi pada kelas yang Ibu/Bapak terse — string
+  - `ckb232id`: Sebutkan nama lengkap 3 murid paling berprestasi pada kelas yang Ibu/Bapak terse — string
+  - `ckb233id`: Sebutkan nama lengkap 3 murid paling berprestasi pada kelas yang Ibu/Bapak terse — string
+  - `ckb24`: Apakah Ibu/Bapak dapat menyebutkan nama 3 murid paling tidak berprestasi pada ke — categorical (1.Ya, 3.Tidak)
+  - `ckb251id`: Sebutkan nama lengkap 3 murid paling tidak berprestasi pada kelas yang Ibu/Bapak — string
+  - `ckb252id`: Sebutkan nama lengkap 3 murid paling tidak berprestasi pada kelas yang Ibu/Bapak — string
+  - `ckb253id`: Sebutkan nama lengkap 3 murid paling tidak berprestasi pada kelas yang Ibu/Bapak — string
+  - `ckb26`: Berapa kali ujian yang sudah Ibu/Bapak lakukan selama tahun ajaran 2016/2017? — numeric
+  - `ckb27`: Seberapa sering Ibu/Bapak memberikan pekerjaan rumah atau tugas kepada siswa? — categorical (1.Setiap hari, 2.Setiap pertemuan, 3.2-3 kali seminggu, 4.Sekali seminggu, 5.2-3 kali sebulan, 6.Sekali sebulan, 7.Kurang dari sekali sebulan, 95.Lainnya)
+  - `ckb27oth`: Seberapa sering Ibu/Bapak memberikan pekerjaan rumah atau tugas kepada siswa?#ot — string
+  - `ckb28`: Berapa persen dari keseluruhan pekerjaan rumah atau tugas siswa yang biasanya Ib — numeric
+  - `ckb29`: Apa yang Ibu/Bapak lakukan terhadap siswa yang tidak memahami pelajaran ...? — string
+  - `ckb29oth`: Apa yang Ibu/Bapak lakukan terhadap siswa yang tidak memahami pelajaran ...?#oth — string
+  - `ckb30`: Apa yang Ibu/Bapak biasa lakukan untuk memotivasi peningkatan kemampuan siswa? — string
+  - `ckb30oth`: Apa yang Ibu/Bapak biasa lakukan untuk memotivasi peningkatan kemampuan siswa?#o — string
+  - `ckb31a`: Menurut Ibu/Bapak, kira-kira berapa persen yang akan Berhasil tamat SD? — numeric
+  - `ckb31b`: Menurut Ibu/Bapak, kira-kira berapa persen yang akan Melanjutkan sekolah sampai — numeric
+  - `ckb31c`: Menurut Ibu/Bapak, kira-kira berapa persen yang akan Melanjutkan sekolah sampai — numeric
+  - `ckb31xa`: Menurut Ibu/Bapak, kira-kira berapa persen yang akan berhasil tamat SD?#option — categorical (1.Ada, 8.Tidak tahu)
+  - `ckb31xb`: Menurut Ibu/Bapak, kira-kira berapa persen yang akan Melanjutkan sekolah sampai — categorical (1.Ada, 8.Tidak tahu)
+  - `ckb31xc`: Menurut Ibu/Bapak, kira-kira berapa persen yang akan Melanjutkan sekolah sampai — categorical (1.Ada, 8.Tidak tahu)
 
 #### c_kb13.dta
 - **Description**: Survey Data: Module C, Section KB part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 8084
+- **Variables**: 16
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckb13type`: Berapa rata-rata jam per minggu (saat hari kerja berlangsung) selama tahun ajara — string
+  - `ckb131`: 1.Menyiapkan Materi Pembelajaran (menyiapkan Rencana Pelaksanaan Pembelajaran (R — numeric
+  - `ckb132`: 2.Melaksanakan Pembelajaran — numeric
+  - `ckb133`: 3.Menilai Hasil Pembelajaran (ulangan harian, pr) — numeric
+  - `ckb134`: 4.Membimbing dan Melatih Peserta Didik — numeric
+  - `ckb135`: 5.Membimbing dan Melatih Peserta Didik — numeric
+  - `ckb141`: 1.Menilai Hasil Pembelajaran — numeric
+  - `ckb142`: 2.Pengembangan diri — numeric
+  - `ckb143`: 3.Membuat publikasi ilmiah (karya tulis berupa laporan hasil penelitian) — numeric
+  - `ckb144`: 4.Membuat karya inovatif — numeric
 
 #### c_kg.dta
 - **Description**: Survey Data: Module C, Section KG
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 35
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckg01`: Kapan terakhir kali Ibu/Bapak mengikuti diklat/seminar/lokakarya pengajaran resm — categorical (1.Kurang dari 6 bulan yang lalu, 2.6-12 bulan lalu, 3.1-3 tahun yang lalu, 4.>3 tahun yang lalu, 5.Tidak pernah)
+  - `ckg02`: Berapa hari Ibu/Bapak mengikuti kegiatan di [KG01] ? — numeric
+  - `ckg03`: Pada saat apa kegiatan [KG01]  tersebut dilakukan? — categorical (1.Saat kegiatan belajar mengajar sedang berlangsung di sekolah, 2.Saat liburan kalender pendidikan/hari minggu/tanggal merah/sabtu, 3.Pada hari kerja, namun bukan pada jam belajar mengajar, 8.Tidak tahu)
+  - `ckg04`: Apa yang Ibu/Bapak lakukan terhadap kelas yang Ibu/Bapak ajar ketika Ibu/Bapak/ — string
+  - `ckg04oth`: Apa yang Ibu/Bapak lakukan terhadap kelas yang Ibu/Bapak ajar ketika Ibu/Bapak/ — string
+  - `ckg05`: Biasanya, bagaimana Ibu/Bapak menerima gaji? — categorical (01.Langsung dikirim ke rekening Bank, 02.Secara tunai dari sekolah, 03.Secara tunai dari Kantor Dinas Pendidikan, 04.Secara tunai dari Kantor Pos, 05.Secara tunai dari UPPK, 06.Diambilkan petugas sekolah selain guru, 95.Lainnya, 96.Belum pernah menerima gaji selama bekerja disekolah ini)
+  - `ckg05oth`: Biasanya, bagaimana Ibu/Bapak menerima gaji?#others — string
+  - `ckg06`: Siapakah yang biasa mengambil gaji dari tempat [KG05]? — categorical (01.Diri sendiri, 02.Guru lain, 03.Kepala Sekolah, 04.Anggota Keluarga, 05.Petugas Sekolah (Bendahara, Operator, dll), 95.Lainnya)
+  - `ckg06oth`: Siapakah yang biasa mengambil gaji dari tempat [KG05]?#others — string
+  - `ckg07`: Apakah dalam upaya mengambil gaji tersebut [KG06] harus pergi ke luar desa tempa — categorical (1.Ya, 3.Tidak)
+  - `ckg08`: Seberapa sering [KG06] pergi ke tempat tersebut? — categorical (1.Setiab bulan, 2.Setiap dua bulan, 3.Setiap tiga bulan, 4.Setiap empat bulan, 5.Setiap lima bulan, 95.Lainnya)
+  - `ckg08oth`: Seberapa sering [KG06] pergi ke tempat tersebut?#others — string
+  - `ckg09a`: Berapa jarak tempuh ke tempat tersebut? — numeric
+  - `ckg09bdy`: Berapa waktu tempuh ke tempat tersebut?#hari — numeric
+  - `ckg09bhr`: Berapa waktu tempuh ke tempat tersebut?#jam — numeric
+  - `ckg09bmnt`: Berapa waktu tempuh ke tempat tersebut?#menit — numeric
+  - `ckg10`: Berapa rata-rata besar ongkos yang [KG06] keluarkan untuk mencapai tempat terseb — numeric
+  - `ckg10a`: Apakah ada biaya lain — categorical (1.Ya, 3.Tidak, 6.Selalu mengambil gaji sendiri)
+  - `ckg10b`: Berapa rata-rata biaya lain yang Ibu/Bapak keluarkan untuk orang yang mengambilk — numeric
+  - `ckg11`: Pada saat apa [KG06] mengambil gaji yang terakhir? — categorical (1.Saat kegiatan belajar mengajar sedang berlangsung di sekolah, 2.Saat liburan kalender pendidikan/hari minggu/tanggal merah/sabtu, 3.Pada hari kerja, namun bukan pada jam belajar mengajar, 8.Tidak tahu)
+  - `ckg12`: pakah Ibu/Bapak pernah berhalangan hadir mengajar selain karena mengikuti diklat — categorical (1.Pernah, 3.Tidak Pernah)
+  - `ckg13`: Apa alasan Ibu/Bapak berhalangan hadir mengajar yang terakhir kali tersebut? — string
+  - `ckg13oth`: Apa alasan Ibu/Bapak berhalangan hadir mengajar yang terakhir kali tersebut? #ot — string
+  - `ckg14`: Kapan terakhir kali Ibu/Bapak berhalangan hadir mengajar karena alasan tersebut? — categorical (1.Seminggu terakhir, 2.Sebulan terakhir, 3.Enam bulan terakhir, 4.Setahun terakhir, 5.Lainnya)
+  - `ckg14oth`: Kapan terakhir kali Ibu/Bapak berhalangan hadir mengajar karena alasan tersebut? — string
+  - `ckg15`: Berapa hari Ibu/Bapak berhalangan hadir mengajar yang terakhir kali tersebut? — numeric
+  - `ckg16`: Apa yang Ibu/Bapak lakukan ketika Ibu/Bapak berhalangan hadir mengajar tersebut? — string
+  - `ckg16oth`: Apa yang Ibu/Bapak lakukan ketika Ibu/Bapak berhalangan hadir mengajar tersebut? — string
+  - `ckg17`: Apakah guru pengganti tersebut sesuai dengan mata pelajaran atau kelas Ibu/Bapak — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
 
 #### c_kk01.dta
 - **Description**: Survey Data: Module C, Section KK part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 20
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckk01`: Apakah Ibu/Bapak mengetahui akan adanya Komite Sekolah di sekolah ini? — categorical (1.Ya, 3.Tidak ada komite sekolah, 8.Tidak tahu)
+  - `ckk01a`: Apakah ada perubahan Komite Sekolah sejak Maret 2017 ? — categorical (1.Ya, 3.Tidak)
+  - `ckk02x`: Kapan Komite Sekolah periode ini terbentuk?#others — categorical (1.Ya,ada, 8.Tidak tahu)
+  - `ckk02mth`: Kapan Komite Sekolah periode ini terbentuk?#Bulan — numeric
+  - `ckk02yr`: Kapan Komite Sekolah periode ini terbentuk?#Tahun — numeric
+  - `ckk03`: Apakah Ibu/Bapak adalah anggota Komite Sekolah di sekolah ini? — categorical (1.Ya, 3.Tidak)
+  - `ckk04x`: Apakah Ibu/Bapak mengetahui siapa Ketua Komite Sekolah di sekolah ini ?#option — categorical (1.Ya,nama, 2.Ya,tapi lupa, 3.Tidak mengetahui)
+  - `ckk05`: Apakah Komite Sekolah pernah mengundang para guru ke pertemuan untuk mendiskusik — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `ckk06`: Berapa kali pertemuan tersebut telah diadakan selama tahun ajaran 2017/2018? — numeric
+  - `ckk07`: Apakah pertemuan tersebut juga mengundang Kepala Sekolah? — categorical (1.Ya, 3.Tidak)
+  - `ckk08`: Apakah Komite pernah memberikan usul, pendapat, keluhan tentang perbaikan proses — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `ckk10`: Apakah Komite Sekolah pernah memberikan usul, pendapat, keluhan tentang guru ter — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `ckk12`: Seberapa besar partisipasi Komite Sekolah dalam memberikan usul, pendapat dan ke — categorical (1.Kecil, 2.Biasa saja, 3.Besar, 8.Tidak tahu)
+  - `ckk13`: Bagaimana kerja sama antara Kepala Sekolah dan Ketua Komite untuk kepentingan ku — numeric
 
 #### c_kp.dta
 - **Description**: Survey Data: Module C, Section KP
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 23
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckp01x`: Berapa kali sekolah mengadakan rapat internal selama  tahun ajaran 2017/2018?#op — categorical (1.Ada, 3.Tidak ada rapat internal, 8.Tidak tahu)
+  - `ckp01`: Berapa kali sekolah mengadakan rapat internal selama  tahun ajaran 2017/2018? — numeric
+  - `ckp02`: Apakah selama tahun ajaran 2017/2018, rapat internal tersebut dilakukan secara r — categorical (1.Ya, 3.Tidak)
+  - `ckp03mth`: Kapan terakhir kali sekolah mengadakan rapat internal ?#Bulan — numeric
+  - `ckp03yr`: Kapan terakhir kali sekolah mengadakan rapat internal ?#Tahun — numeric
+  - `ckp04`: Masalah apa saja yang disampaikan/ditanyakan/diusulkan oleh guru dalam rapat int — string
+  - `ckp04oth`: Masalah apa saja yang disampaikan/ditanyakan/diusulkan oleh guru dalam rapat int — string
+  - `ckp05`: Apakah para guru dilibatkan dalam menyusun dan menentukan program sekolah atau R — categorical (1.Ya,seluruhnya, 2.Ya,sebagian saja, 3.Tidak sama sekali, 6.Belum ada, 9.Missing)
+  - `ckp10`: Secara umum, bagaimana tingkat kepuasan Ibu/Bapak terhadap pekerjaan Ibu/Bapak s — categorical (1.Sangat tidak puas, 2.Tidak puas, 3.Puas, 4.Sangat puas)
+  - `ckp13`: Siapa yang biasanya memiliki inisiatif untuk melakukan pertemuan formal di atas? — categorical (1.Selalu Ibu/Bapak/Saudara yang berinisiatif, 2.Bergantian antara Ibu/Bapak/Saudara dengan orang tua siswa, 3.Selalu orang tua siswa, 4.Undangan rapat sekolah, 5.Lainnya)
+  - `ckp13oth`: Siapa yang biasanya memiliki inisiatif untuk melakukan pertemuan formal di atas? — string
+  - `ckp14`: Dalam satu bulan terakhir, berapa jumlah orang tua siswa yang mengajak bertemu? — numeric
+  - `ckp15`: Seberapa besar keterlibatan orang tua dalam pendidikan siswa di sekolah ini saat — categorical (1.Sangat kurang, 2.Kurang, 3.Baik, 4.Sangat baik)
+  - `ckp15a`: Dibandingkan tahun ajaran 2015/2016, bagaimana keterlibatan orang tua dalam pend — categorical (1.Lebih buruk, 2.Sama saja, 3.Lebih baik, 6.Tidak berlaku)
+  - `ckp16`: Seberapa besar keinginan orang tua untuk lebih terlibat dalam pendidikan siswa m — categorical (1.Sangat kurang, 2.Kurang, 3.Baik, 4.Sangat baik)
+  - `ckp16a`: Dibandingkan tahun ajaran lalu(2015/2016), bagaimana keinginan orang tua untuk l — categorical (1.Lebih buruk, 2.Sama saja, 3.Lebih baik, 6.Tidak berlaku)
+  - `ckp17`: Umumnya orang tua siswa di kelas Ibu/Bapak ini mampu membantu siswa menjadi lebi — categorical (1.Ya,sangat membantu, 2.Ya,biasa saja, 3.Tidak)
 
 #### c_kp08.dta
-- **Description**: Survey Data: Module C, Section KP part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section KP part 3
+- **Cases**: 14147
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckp08type`: CKP08TYPE — string
+  - `ckp08`: CKP08 — categorical (1.Ya, 3.Tidak)
+  - `ckp09`: Apa tanggung jawab terbesear [ckp08type] dalam pendidikan anak di desa? — categorical (1.Pendidikan moral dan perilaku, 2.Hal-hal praktis sehari-hari, 3.Pengetahuan umum/pelajaran sekolah, 4.Pendidikan agama, 5.Lainnya, 8.Tidak tahu)
+  - `ckp09oth`: Tanggung jawab lainnya [ckp08type] — string
+  - `ckp08tyoth`: Tipe pihak yang ditanyakan #oth — string
 
 #### c_kp11.dta
-- **Description**: Survey Data: Module C, Section KP part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section KP part 4
+- **Cases**: 4042
+- **Variables**: 9
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckp11type`: Tipe pertemuan — string
+  - `ckp11`: Apakah pernah bertemu pribadi dengan orang tua siswa — categorical (1.Ya, 3.Tidak)
+  - `ckp12`: Berapa kali melaksanakan pertemuan dalam tiga bulan terakhir — numeric
 
 #### c_kpo6.dta
-- **Description**: Survey Data: Module C, Section KPO part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module C, Section KP part 2
+- **Cases**: 38399
+- **Variables**: 9
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `ckp06type`: Tipe kejadian yang ditanyakan di ckp06 — string
+  - `ckp06`: Apakah ibu/bapak mengalami [ckp06type] di sekolah ini? — categorical (1.Ya, 3.Tidak)
+  - `ckp07`: Berapa kali melaksanakan pertemuan dalam tiga bulan terakhir — categorical (1.Tidak berpengaruh, 2.      Sedikit berpengaruh, 3.      Berpengaruh, 4.      Sangat berpengaruh, 6.      Tidak Berlaku)
 
 #### c_lk.dta
 - **Description**: Survey Data: Module C, Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 12
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `clk01cd`: Kode Propinsi — numeric
+  - `clk02cd`: Kode Kabupaten/Kota — numeric
+  - `clk03cd`: Kode Kecamatan — numeric
+  - `clk04cd`: Kode Kel/Desa — numeric
+  - `clk08`: Telepon — categorical (6. Tidak ada)
+  - `clk09`: hp — categorical (1. Handphone, 6. Tidak ada)
 
 #### c_me.dta
 - **Description**: Survey Data: Module C, Section ME
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 29
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cme01`: Apakah Kepala Sekolah/ PJS resmi melakukan evaluasi atas kinerja guru selain SKP — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cme02`: Seberapa penting hasil evaluasi Kepala Sekolah/PJS resmi tersebut bagi karir Ibu — categorical (1.Tidak penting, 2.Kurang penting, 3.Penting, 4.Sangat penting)
+  - `cme03`: Apakah evaluasi tersebut dilakukan secara rutin? — categorical (1.Ya, 3.Tidak)
+  - `cme04`: Setiap berapa bulan sekali evaluasi tersebut dilakukan? — numeric
+  - `cme05`: Apa saja kriteria penilaian evaluasi guru tersebut? — string
+  - `cme05oth`: Apa saja kriteria penilaian evaluasi guru tersebut?#others — string
+  - `cme06`: Apakah Ibu/Bapak pernah menerima hasil evaluasi tersebut? — categorical (1.Ya, 3.Tidak)
+  - `cme07mth`: Kapan terakhir kali Ibu/Bapak mendapatkan hasil evaluasi tersebut dari Kepala Se — numeric
+  - `cme07yr`: Kapan terakhir kali Ibu/Bapak mendapatkan hasil evaluasi tersebut dari Kepala Se — numeric
+  - `cme08`: Apakah Kepala Sekolah/PJS resmi menjelaskan alasan di balik hasil evaluasi terse — categorical (1.Ya, 3.Tidak)
+  - `cme09`: Apakah Ibu/Bapak pernah meminta penjelasan kepada Kepala Sekolah/PJS resmi atas — categorical (1.Ya, 3.Tidak)
+  - `cme10`: Apakah Kepala Sekolah/PJS resmi memberikan tanggapan? — categorical (1.Ya,memuaskan, 2.Ya,tidak memuaskan, 3.Tidak menanggapi)
+  - `cme11`: Menurut Ibu/Bapak, apakah hasil evaluasi tersebut yang Ibu/Bapak terima cukup ad — categorical (1.Ya, 3.Tidak)
+  - `cme12`: Apakah Ibu/Bapak mengetahui hasil hasil evaluasi tersebut atas guru-guru lainnya — categorical (1.Ya, 3.Tidak)
+  - `cme13`: Darimana Ibu/Bapak mengetahui hasil penilaian guru-guru lainnya tersebut? — string
+  - `cme13oth`: Darimana Ibu/Bapak mengetahui hasil penilaian guru-guru lainnya tersebut?#others — string
+  - `cme14`: Apa yang dilakukan oleh Kepala Sekolah/PJS resmi terhadap para guru yang kinerja — string
+  - `cme14oth`: Apa yang dilakukan oleh Kepala Sekolah/PJS resmi terhadap para guru yang kinerja — string
+  - `cme15`: Apa yang dilakukan oleh Kepala Sekolah/PJS resmi terhadap para guru yang kinerja — string
+  - `cme15oth`: Apa yang dilakukan oleh Kepala Sekolah/PJS resmi terhadap para guru yang kinerja — string
+  - `cme16`: Apakah Ibu/Bapak pernah mendapat peringatan dari Kepala Sekolah/PJS resmi? — categorical (1.Ya, 3.Tidak)
+  - `cme18`: Mengapa Ibu/Bapak mendapat peringatan dari Kepala Sekolah/PJS resmi? — string
+  - `cme18oth`: Mengapa Ibu/Bapak mendapat peringatan dari Kepala Sekolah/PJS resmi?#others — string
 
 #### c_pg.dta
 - **Description**: Survey Data: Module C, Section PG
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 13
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cpg01`: Apakah Ibu/Bapak pernah mengikuti Ujian Kompetensi Guru (UKG)? — categorical (1.Ya, 3.Tidak)
+  - `cpg02mth`: Kapan Ibu/Bapak mengikuti Ujian Kompetensi Guru (UKG)?#Bulan — numeric
+  - `cpg02yr`: Kapan Ibu/Bapak mengikuti Ujian Kompetensi Guru (UKG)?#Tahun — numeric
+  - `cpg03x`: Berapa jumlah modul kompetensi yang dinyatakan lulus dalam Ujian Kompetensi Guru — categorical (1.Ya, 6.0, 8.Tidak tahu)
+  - `cpg03`: Berapa jumlah modul kompetensi yang dinyatakan lulus dalam Ujian Kompetensi Guru — numeric
+  - `cpg04`: Modul kompetensi yang dinyatakan lulus dalam Ujian Kompetensi Guru (UKG) — string
+  - `cpg05`: Apakah Ibu/Bapak pernah mengikuti diklat/pelatihan/seminar di bidang pendidikan — categorical (1.Pernah, 3.Tidak pernah)
 
 #### c_pg06.dta
 - **Description**: Survey Data: Module C, Section PG part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 3654
+- **Variables**: 11
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cpg06no`: Jenis Pelatihan — string
+  - `cpg06`: Apakah Ibu/Bapak pernah mengikuti pelatihan khusus dengan topik [â€¦..] ? — categorical (1.Ya, 3.Tidak)
+  - `cpg07x`: Dalam 1 tahun terakhir, berapa kali Ibu/Bapak mengikuti pelatihan [â€¦..] terse — categorical (1.Ya, 8.Tidak tahu)
+  - `cpg07`: Dalam 1 tahun terakhir, berapa kali Ibu/Bapak mengikuti pelatihan [â€¦..] terse — numeric
+  - `cpg06oth`: Jenis Pelatihan Lainnya — string
 
 #### c_pk.dta
 - **Description**: Survey Data: Module C, Section PK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 14
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cpk01`: Seberapa puas Ibu/Bapak dengan penghargaan pemerintah pusat (Kemendikbut) terhad — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk02`: Seberapa puas Ibu/Bapak dengan kinerja pemerintah pusat (Kemendikbut) dalam meng — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk03`: Seberapa puas Ibu/Bapak dengan penghargaan Dinas Pendidikan Kabupaten terhadap p — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk04`: Seberapa puas Ibu/Bapak dengan kinerja Dinas Pendidikan Kabupaten dalam mengorga — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk05`: Seberapa puas Ibu/Bapak dengan penghargaan masyarakat sekitar sekolah terhadap p — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk06`: Seberapa puas Ibu/Bapak dengan kinerja pemerintah dan masyarakat desa dalam memb — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk07`: Seberapa puas Ibu/Bapak dengan besaran gaji/honor yang diperoleh sebagai guru di — categorical (1.Sangat tidak puas, 2., 3, 4., 5., 6., 7.Sangat Puas)
+  - `cpk08`: Besaran gaji/honor yang Ibu/Bapak terima dari bekerja sebagai guru SD seharusnya — categorical (1.Jauh lebih rendah, 2.Lebih rendah, 3.Sama seperti sekarang, 4.Lebih tingi, 5.Jauh lebih tinggi)
 
 #### c_uc.dta
 - **Description**: Survey Data: Module C, Section UC
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2021
+- **Variables**: 60
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `cea`: Village ID — string
+  - `cscid`: school id — string
+  - `cid`: Teacher ID — string
+  - `cuc01`: Apakah Ibu/Bapak menerima Tunjangan Khusus Guru di Daerah Terpencil? — categorical (1.Ya, 3.Tidak)
+  - `cuc02`: Apakah Ibu/Bapak menyumbangkan sebagian dari Tunjangan Khusus tersebut kepada gu — categorical (1.Ya, 3.Tidak)
+  - `cuc03`: Apakah pembagian sebagian Tunjangan Khusus tersebut, jumlahnya ditentukan? — categorical (1.Ya, 3.Tidak)
+  - `cuc04`: Apakah jumlahnya sama atau berbeda ? — categorical (1.Sama, 3.Berbeda)
+  - `cuc05`: Berapa jumlah yang disumbangkan masing-masing guru penerima Tunjangan Khusus set — string
+  - `cuc06`: Berapa rata-rata jumlah yang disumbangkan masing-masing guru? — categorical (1.Kurang dari Rp. 50.000, 2.Antara Rp. 50.000 - Rp. 100.000, 3.Antara Rp. 101.000 - Rp. 150.000, 4.Antara Rp. 151.000 - Rp. 200.000, 5.Antara Rp. 201.000 - Rp. 250.000, 6.Lebih dari Rp. 250.000)
+  - `cuc07`: Berapa jumlah sumbangan yang diterima oleh guru yang tidak menerima Tunjangan Kh — categorical (1.Kurang dari Rp. 50.000, 2.Antara Rp. 50.000 - Rp. 100.000, 3.Antara Rp. 101.000 - Rp. 150.000, 4.Antara Rp. 151.000 - Rp. 200.000, 5.Antara Rp. 201.000 - Rp. 250.000, 6.Lebih dari Rp. 250.000, 8.Tidak tahu)
+  - `cuc08`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `cuc09mth`: Sejak kapan Kelompok Pengguna Layanan di sekolah ini aktif bekerja sama dengan I — numeric
+  - `cuc09yr`: Sejak kapan Kelompok Pengguna Layanan di sekolah ini aktif bekerja sama dengan I — numeric
+  - `cuc10`: Apakah Ibu/Bapak pernah mengikuti pertemuan dengan Kelompok Pengguna Layanan? — categorical (1.Ya, 3.Tidak)
+  - `cuc11`: Berapa banyak pertemuan dengan Kelompok Pengguna Layanan yang Ibu/Bapak ikuti da — numeric
+  - `cuc12`: Apakah Ibu/Bapak tahu indikator-indikator apa saja yang masuk dalam evaluasi bul — categorical (1.Ya, 3.Tidak)
+  - `cuc13_1`: Apakah Ibu/Bapak dapat menyebutkan minimal 5 indikator yang digunakan dalam eval — string
+  - `cuc13_2`: Apakah Ibu/Bapak dapat menyebutkan minimal 5 indikator yang digunakan dalam eval — string
+  - `cuc13_3`: Apakah Ibu/Bapak dapat menyebutkan minimal 5 indikator yang digunakan dalam eval — string
+  - `cuc13_4`: Apakah Ibu/Bapak dapat menyebutkan minimal 5 indikator yang digunakan dalam eval — string
+  - `cuc13_5`: Apakah Ibu/Bapak dapat menyebutkan minimal 5 indikator yang digunakan dalam eval — string
+  - `cuc14`: Apakah Ibu/Bapak tahu bahwa Ibu/Bapak mendapatkan penilaian dari Kelompok Penggu — categorical (1.Ya, 3.Tidak)
+  - `cuc15`: Apakah Ibu/Bapak pernah menerima hasil penilaian kehadiran.. — categorical (1.Ya, 3.Tidak)
+  - `cuc16`: Apakah Ibu/Bapak tahu nilai yang Ibu/Bapak peroleh dari evaluasi yang dilakukan — categorical (1.Ya, 3.Tidak)
+  - `cuc17`: Secara keseluruhan, berapa nilai yang Ibu/Bapak terima dari evaluasi yang dilaku — numeric
+  - `cuc18`: Apakah Ibu/Bapak pernah menerima hasil penilaian yang sangat memuaskan dari Kelo — categorical (1.Ya, 3.Tidak)
+  - `cuc19`: Sepengetahuan Ibu/Bapak, apakah ada guru yang pernah menerima hasil penilaian ya — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cuc20`: Apakah sekolah memberikan insentif atau bonus tambahan.. — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cuc21`: Apakah Ibu/Bapak pernah menerima hasil penilaian yang kurang memuaskan dari Kelo — categorical (1.Ya, 3.Tidak, 6.Tidak Pernah menerima hasil penilaian dari KPL)
+  - `cuc22`: apakah ada guru yang pernah menerima hasil penilaian yang kurang memuaskan dari — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cuc23`: Apakah hasil penilaian yang kurang memuaskan ini memicu suatu tindakan dari Seko — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cuc24`: Apa bentuk tindakan tersebut? — string
+  - `cuc24oth`: Apa bentuk tindakan tersebut?#Others — string
+  - `cuc25`: Apakah Ibu/Bapak pernah menerima pemotongan Tunjangan Khusus sebagai akibat dari — categorical (1.Ya, 3.Tidak pernah menerima pemotongan TK, 6.Tidak pernah menerima hasil penilaian yan gkurang)
+  - `cuc26`: Apakah sekolah kemudian memberikan kompensasi berupa uang jika Ibu/Bapak mengala — categorical (1.Ya, 3.Tidak)
+  - `cuc27`: Menurut Ibu/Bapak, apakah adil bagi guru jika besaran Tunjangan Khusus ditentuka — numeric
+  - `cuc28`: Menurut Ibu/Bapak, apakah adil bagi guru jika besaran Tunjangan Khusus ditentuka — numeric
+  - `cuc29`: Menurut Ibu/Bapak, seberapa baik Kelompok Pengguna Layanan menentukan target-tar — numeric
+  - `cuc30`: Menurut Ibu/Bapak, apakah Kelompok Pengguna Layanan sudah melakukan evaluasi bul — numeric
+  - `cuc31`: Menurut Ibu/Bapak, apakah sekolah (Kepala sekolah dan para guru) sudah berlaku a — numeric
+  - `cuc32`: Apakah kerja sama antara kepala sekolah dengan Kelompok Pengguna Layanan... — numeric
+  - `cuc33`: Apakah kerja sama antara guru-guru dengan Kelompok Pengguna Layanan ... — numeric
+  - `cuc34`: Bagaimana kondisi pembelajaran dan pengelolaan sekolah sejak terbentuknya Kelomp — numeric
+  - `cuc35`: Apakah sekolah sudah mulai melakukan inisiatif pendidikan baru sebagai jawaban d — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `cuc36`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (1.Sangat Memburuk, 2.Agak Memburuk, 3.Tidak ada perubahan, 4.Agak Membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `cuc37`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (1.Sangat Memburuk, 2.Agak Memburuk, 3.Tidak ada perubahan, 4.Agak Membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `cuc38`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (1.Sangat Memburuk, 2.Agak Memburuk, 3.Tidak ada perubahan, 4.Agak Membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `cuc39`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (1.Sangat Memburuk, 2.Agak Memburuk, 3.Tidak ada perubahan, 4.Agak Membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `cuc40`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (2.Agak Memburuk, 3.Tidak ada perubahan, 4.Agak Membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `cuc41`: Bagaimana terbentuknya Kelompok Pengguna Layanan berpengaruh terhadap hubungan a — categorical (1.Sangat Memburuk, 2.Agak Memburuk, 3.Tidak ada perubahan, 4.Agak Membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `cuc42`: Apakah Ibu/Bapak pernah mendiskusikan permasalahan yang Ibu/Bapak hadapi dengan — categorical (1.Ya, 3.Tidak)
+  - `cuc43`: Apakah Kepala Sekolah memahami dan memberikan dukungan atas keluhan/komplain Ibu — categorical (1.Ya, 3.Tidak)
+  - `cuc44`: Guru-guru di sekolah ini menganggap KIAT Guru sebagai program yang membawa banya — numeric
+  - `cuc45`: Apakah Ibu/Bapak pernah mendengar program KIAT GURU yang dilaksanakan di beberap — categorical (1.Ya, 3.Tidak)
+  - `cuc46`: Apakah sekolah ini sudah memulai melakukan inisiatif pendidikan baru setelah mem — categorical (1.Ya, 3.Tidak)
+  - `cuc47_1`: Inisiatif pendidikan baru apa yang mulai dilakukan sekolah ini setelah mempelaja — string
+  - `cuc47_2`: Inisiatif pendidikan baru apa yang mulai dilakukan sekolah ini setelah mempelaja — string
 
----
 
 ### Module D: Parents/Guardians (Buku D)
 
 #### d_cov.dta
 - **Description**: Survey Data: Module D, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5562
+- **Variables**: 56
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dcov01id`: ID RESPONDEN — numeric
+  - `dcov01aid`: ID ANAK — string
+  - `dcov01b`: Hubungan Responden dengan Anak Sampel — categorical (1.Bapak kandung, 2.Ibu kandung, 3.Bapak tiri, 4.Ibu tiri, 5.Wali murid, 6.Suami istri dari wali murid, 95.Lainnya)
+  - `dcov01both`: Hubungan Responden dengan Anak Sampel#Others — string
+  - `dcov01c`: Apakah Anak Sampel tinggal di rumah ini? — categorical (1.Ya, 3.Tidak)
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dcov01e`: TIPE RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `dcov01f`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.iNTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `dcov02a1`: Kode Pewawancara — string
+  - `dcov02b1`: Kode Editor — string
+  - `dcov02c1`: Kode Supervisor — string
+  - `dtk`: Total Kunjungan — numeric
+  - `dcov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `dcov03b_1`: Bulan Kunjungan 1 — numeric
+  - `dcov03c_1`: Tahun Kunjungan 1 — numeric
+  - `dcov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `dcov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `dcov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `dcov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `dcov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `dcov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak, 9. Missing)
+  - `dcov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `dcov03b_2`: Bulan Kunjungan 2 — numeric
+  - `dcov03c_2`: Tahun Kunjungan 2 — numeric
+  - `dcov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `dcov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `dcov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `dcov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `dcov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `dcov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak)
+  - `dcov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `dcov03b_3`: Bulan Kunjungan 3 — numeric
+  - `dcov03c_3`: Tahun Kunjungan 3 — numeric
+  - `dcov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `dcov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `dcov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `dcov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `dcov05_3`: Hasil kunjungan 3 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `dcov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak)
+  - `dcov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `dcov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `dcov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `dcov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tampa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `dcov08_ot`: Lainnya,___ — string
+  - `dcov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tampa kesalahan, 2. Data dientri dan dikoreksi)
+  - `dcov09_ot`: Lainnya,___ — string
+  - `dchildid_pnl`: ID Anak panel — string
 
 #### d_cov_upd.dta
 - **Description**: Survey Data: Module D, Section Cover (Updated)
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 57
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dcov01id`: ID RESPONDEN — numeric
+  - `dcov01aid`: ID ANAK — string
+  - `dcov01b`: Hubungan Responden dengan Anak Sampel — categorical (1.Bapak kandung, 2.Ibu kandung, 3.Bapak tiri, 4.Ibu tiri, 5.Wali murid, 6.Suami istri dari wali murid, 95.Lainnya)
+  - `dcov01both`: Hubungan Responden dengan Anak Sampel#Others — string
+  - `dcov01c`: Apakah Anak Sampel tinggal di rumah ini? — categorical (1.Ya, 3.Tidak)
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dcov01e`: TIPE RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `dcov01f`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.iNTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `dcov02a1`: Kode Pewawancara — string
+  - `dcov02b1`: Kode Editor — string
+  - `dcov02c1`: Kode Supervisor — string
+  - `dtk`: Total Kunjungan — numeric
+  - `dcov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `dcov03b_1`: Bulan Kunjungan 1 — numeric
+  - `dcov03c_1`: Tahun Kunjungan 1 — numeric
+  - `dcov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `dcov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `dcov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `dcov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `dcov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `dcov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `dcov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `dcov03b_2`: Bulan Kunjungan 2 — numeric
+  - `dcov03c_2`: Tahun Kunjungan 2 — numeric
+  - `dcov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `dcov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `dcov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `dcov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `dcov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `dcov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (1. Tidak ada di tempat / Tidak ditemukan)
+  - `dcov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `dcov03b_3`: Bulan Kunjungan 3 — numeric
+  - `dcov03c_3`: Tahun Kunjungan 3 — numeric
+  - `dcov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `dcov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `dcov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `dcov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `dcov05_3`: Hasil kunjungan 3 — categorical (1. Selesai)
+  - `dcov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (no labels)
+  - `dcov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `dcov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `dcov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `dcov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tampa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `dcov08_ot`: Lainnya,___ — string
+  - `dcov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tampa kesalahan, 2. Data dientri dan dikoreksi)
+  - `dcov09_ot`: Lainnya,___ — string
+  - `dchildid_pnl`: ID Anak panel — string
+  - `result_d`: result of parent/household baseline — categorical (Interviewed)
 
 #### d_cp.dta
 - **Description**: Survey Data: Module D, Section CP part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5562
+- **Variables**: 26
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dnote1`: Interview note — string
+  - `dnote2`: Interview note — string
+  - `dnote3`: Interview note — string
+  - `dnote4`: Interview note — string
+  - `dnote5`: Interview note — string
+  - `dnote6`: Interview note — string
+  - `dnote7`: Interview note — string
+  - `dnote8`: Interview note — string
+  - `dnote9`: Interview note — string
+  - `dnote10`: Interview note — string
+  - `dnote11`: Interview note — string
+  - `dnote12`: Interview note — string
+  - `dnote13`: Interview note — string
+  - `dnote14`: Interview note — string
+  - `dnote15`: Interview note — string
 
 #### d_cp0.dta
 - **Description**: Survey Data: Module D, Section CP part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5562
+- **Variables**: 19
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dcp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (1.Indonesia, 2.Melayu, 4.Dayak, 6.Manggarai, 95.Lainnya)
+  - `dcp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#others — string
+  - `dcp02`: Bahasa lain apa yang digunakan? — string
+  - `dcp02oth`: Bahasa lain apa yang digunakan?#others — string
+  - `dcp03`: Siapa saja (orang lain selain responden) yang hadir pada saat wawancara berlangs — string
+  - `dcp03oth`: Siapa saja (orang lain selain responden) yang hadir pada saat wawancara berlangs — string
+  - `dcp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik, 4.Sangat tidak baik)
+  - `dcp05`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
 
 #### d_eo.dta
 - **Description**: Survey Data: Module D, Section EO
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 16
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `deo04`: Menurut Ibu/Bapak apa saja masalah yang terkait dengan pendidikan di desa/lingku — string
+  - `deo04oth`: Menurut Ibu/Bapak apa saja masalah yang terkait dengan pendidikan di desa/lingku — string
+  - `deo05`: Bagaimana cara meningkatkan mutu pendidikan di desa/lingkungan ini? — string
+  - `deo05oth`: Bagaimana cara meningkatkan mutu pendidikan di desa/lingkungan ini? #others — string
+  - `deo17`: Apa yang Ibu/Bapak inginkan/tekankan sebaiknya dicapai oleh [NAMA ANAK SAMPEL] I — string
+  - `deo17oth`: Apa yang Ibu/Bapak inginkan/tekankan sebaiknya dicapai oleh [NAMA ANAK SAMPEL] I — string
+  - `deo21`: Sampai sejauh mana/pada tingkat apa Ibu/Bapak akan menyekolahkan [NAMA ANAK SAMP — categorical (1.Tamat SD, 2.SMP sderajat, 3.SMA sederajat, 4.Perguruan tinggi, 5.Terserah anak, 6.Setinggi-tingginya)
 
 #### d_eo01.dta
 - **Description**: Survey Data: Module D, Section EO part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 37807
+- **Variables**: 16
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `deo01type`: Pihak-pihak yang bertanggung jawab pada pendidikan — string
+  - `deo01`: Menurut Ibu/Bapak, apakah [...] bertanggung jawab untuk mendidik [NAMA ANAK SAMP — categorical (1.Ya, 3.Tidak)
+  - `deo02`: Apa tanggung jawab terbesar [â€¦] dalam mendidik [NAMA ANAK SAMPEL] ? — categorical (1.Pendidikan moral dan perilaku, 2.Hal-hal praktis sehari-hari, 3.Pengetahuan umum, 4.Pendidikan agama, 5.Lainnya, 8.Tidak tahu)
+  - `deo02oth`: Apa tanggung jawab terbesar [â€¦] dalam mendidik [NAMA ANAK SAMPEL] ?#others — string
+  - `deo01tyoth`: Pihak-pihak lain yang bertanggung jawab pada pendidikan — string
 
 #### d_eo03.dta
 - **Description**: Survey Data: Module D, Section EO part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 32406
+- **Variables**: 14
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `deo03type`: Hal-hal yang diukur terhadap hasil pendidikan — string
+  - `deo03`: Bagaimana tingkat kepuasan Ibu/Bapak terhadap [....] ? — categorical (1, 2, 3, 4, 5, 6, 7, 97.Menolak menjawab, 98.Tidak tahu)
+  - `deo03tyoth`: Hal-hal lain yang diukur terhadap hasil pendidikan — string
 
 #### d_eo07.dta
 - **Description**: Survey Data: Module D, Section EO part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 32406
+- **Variables**: 17
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `deo07type`: Pihak-pihak yang diajak diskusi dengan kepala sekolah — string
+  - `deo07`: Selama tahun ajaran 2017/2018, apakah Ibu/Bapak pernah melakukan diskusi mengena — categorical (1.Ya, 3.Tidak)
+  - `deo08`: Berapa kali Ibu/Bapak melakukan diskusi mengenai [...] dengan Kepala Sekolah [NA — numeric
+  - `deo09`: Dalam rangka apa Ibu/Bapak melakukan diskusi mengenai [â€¦] dengan Kepala Sekol — string
+  - `deo09oth`: Dalam rangka apa Ibu/Bapak melakukan diskusi mengenai [â€¦] dengan Kepala Sekol — string
+  - `deo07tyoth`: Pihak-pihak lain yang diajak diskusi dengan kepala sekolah — string
 
 #### d_eo10.dta
 - **Description**: Survey Data: Module D, Section EO part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 32406
+- **Variables**: 17
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `deo10type`: Pihak-pihak yang diajak diskusi dengan wali kelas — string
+  - `deo10`: Apakah Ibu/Bapak pernah melakukan diskusi mengenai [...] dengan Wali Kelas [NAMA — categorical (1.Ya, 3.Tidak)
+  - `deo11`: Berapa kali Ibu/Bapak melakukan diskusi mengenai [...] dengan Wali Kelas [NAMA A — numeric
+  - `deo12`: Dalam rangka apa Ibu/Bapak melakukan diskusi mengenai [â€¦] dengan Wali Kelas [ — string
+  - `deo12oth`: Dalam rangka apa Ibu/Bapak melakukan diskusi mengenai [â€¦] dengan Wali Kelas [ — string
+  - `deo10tyoth`: Pihak-pihak lain yang diajak diskusi dengan wali kelas — string
 
 #### d_eo13.dta
 - **Description**: Survey Data: Module D, Section EO part 5
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 32406
+- **Variables**: 17
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `deo13type`: Pihak-pihak yang diajak diskusi dengan guru lain di sekolah — string
+  - `deo13`: Apakah Ibu/Bapak pernah melakukan diskusi mengenai [...] dengan Guru Lain di sek — categorical (1.Ya, 3.Tidak)
+  - `deo14`: Berapa kali Ibu/Bapak melakukan diskusi mengenai [...] dengan Guru Lain di sekol — numeric
+  - `deo15`: Dalam rangka apa Ibu/Bapak melakukan diskusi mengenai [â€¦] dengan Guru Lain di — string
+  - `deo15oth`: Dalam rangka apa Ibu/Bapak melakukan diskusi mengenai [â€¦] dengan Guru Lain di — string
+  - `deo13tyoth`: Pihak-pihak lain yang diajak diskusi dengan guru lain di sekolah — string
 
 #### d_hr.dta
 - **Description**: Survey Data: Module D, Section HR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 6942
+- **Variables**: 15
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dhr01type`: JENIS HARTA/ASET — string
+  - `dhr01`: Apakah rumah tangga ini memiliki [...] saat ini? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `dhr02`: Berapa [...] yang dimiliki RT ini? — numeric
+  - `dhr01tyoth`: JENIS HARTA/ASET Lainnya — string
 
 #### d_ir1.dta
 - **Description**: Survey Data: Module D, Section IR part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 11507
+- **Variables**: 26
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dir01type`: Status responden — numeric
+  - `dir02`: Apakah [â€¦] tinggal di rumah ini? — categorical (1.Tidak,Masih hidup,rumah beda, 2.Tidak,Masih hidup diluar desa, 3.Tidak sudah meninggal, 4.Ya Tinggal dirumah ini, 8.Tidak tahu)
+  - `xdir03`: Usia #Option — categorical (1.Data umur sama dengan baseline, 5.Update data baseline, 6.Anggota rumah tangga baru)
+  - `ydir03`: Usia saat baseline — numeric
+  - `dir03`: Usia saat endline [â€¦] — numeric
+  - `xdir04`: Pendidikan saat baseline#Option — categorical (1.Data pendidikan sama dengan baseline, 5.Update data baseline, 6.Anggota rumah tangga baru)
+  - `ydir04`: Pendidikan yang tertinggi yang pernah/sedang diikuti baseline — numeric
+  - `dir04`: Pendidikan yang tertinggi yang pernah/sedang diikuti [â€¦] endline — categorical (0.Tidak sekolah, 1.SD/MI, 2.SMP/MTS, 3.SMA/SMK/MA, 4.Diploma I/II/III, 5.Diploma IV/S1, 6.S2/S3, 95.Lainnya, 98.Tidak tahu)
+  - `dir04oth`: Pendidikan yang tertinggi yang pernah/sedang diikuti [â€¦]#others — string
+  - `dir05`: Tingkat/kelas yang ditamatkan [â€¦] — categorical (1.Kelas 1, 2.Kelas 2, 3.Kelas 3, 4.Kelas 4, 5.Kelas 5, 6.Kelas 6, 7.Kelas 7, 8.Kelas 8, 9.Kelas 9, 10.Kelas 10, 11.Kelas 11, 12.Kelas 12, 13. D1/D2/D3, 14.D4/S1, 15.S2/S3, 96.Tidak berlaku, 98.Tidak tahu)
+  - `dir06`: Kemampuan baca-tulis [â€¦] — categorical (1.Membaca huruf latin, 2.Membaca huruf lain, 3.Membaca huruf latin dan huruf lain, 4.Membaca dan Menulis huruf latin, 5.Membaca dan Menulis huruf lain, 6.Membaca dan Menulis huruf latin dan huruf lain, 7.Tidak bisa baca dan tulis, 98.Tidak tahu)
+  - `dir07`: Status pekerjaan [â€¦] selama satu bulan terakhir — categorical (1.Bekerja, 3.Tidak bekerja, 8.Tidak tahu)
+  - `dir08`: Apa jenis pekerjaan utama [â€¦] selama satu bulan terakhir? — categorical (1.Pertanian tanaman padi dan palawija, 2.Hortikultura, 3.Perkebunan, 4.Perikanan, 5.Peternakan, 6.Kehutanan & pertanian lainnya, 7.Pertambangan & penggalian, 8.Industri pengolahan, 9.Listrik & gas, 10.Konstruksi/ bangunan, 11.Perdagangan, 12.Hotel dan rumah makan, 13.Transportasi dan pergudangan, 14.Informasi dan komunikasi, 15.Keuangan dan asuransi, 16.Jasa pendidikan, 17.Jasa kesehatan, 18.Jasa kemasyarakatan, 95.Lainnya, (sebutkan), 98.Tidak tahu)
+  - `dir08oth`: Apa jenis pekerjaan utama [â€¦] selama satu bulan terakhir?#others — string
+  - `dir09`: Apa status/kedudukan dalam pekerjaan utama [â€¦] selama satu bulan terakhir? — categorical (1.Berusaha senidiri, 2.Berusaha dibantu buruh tidak tetap/buruh tidak dibayar, 3.Berusaha dibantu buruh tetap/buruh dibayar, 4.Buruh/ karyawan/ pegawai, 5.Pekerja bebas, 6.Pekerja keluarga atau tidak dibayar, 96.PNS/TNI/POLRI, 98.Tidak tahu)
 
 #### d_ir15.dta
 - **Description**: Survey Data: Module D, Section IR part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 603
+- **Variables**: 13
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dir15type`: Tingkat pendidikan — string
+  - `dir15`: Dari seluruh anggota rumah tangga Ibu/Bapak tersebut, berapa orang yang masih du — numeric
 
 #### d_ir16.dta
 - **Description**: Survey Data: Module D, Section IR part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 804
+- **Variables**: 18
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dir16type`: Hubungan dalam rumah tangga — string
+  - `dir16`: Di mana tempat lahir [â€¦] ? — numeric
+  - `dir165`: Di mana tempat lahir [â€¦] ?#Propinsi lain — string
+  - `dir166`: Di mana tempat lahir [â€¦] ?#Negara lain — string
+  - `dir17x`: Sejak kapan [â€¦] tinggal di desa ini?#option — categorical (1.Tahu, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dir17mth`: Sejak kapan [â€¦] tinggal di desa ini?#Bulan — numeric
+  - `dir17yr`: Sejak kapan [â€¦] tinggal di desa ini?#Tahun — numeric
 
 #### d_ir2.dta
 - **Description**: Survey Data: Module D, Section IR part 4
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 26
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (0, 1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dir10`: Dengan siapa saja [NAMA ANAK SAMPEL] tinggal pada saat ini? — string
+  - `dir10k`: Dengan siapa saja [NAMA ANAK SAMPEL] tinggal pada saat ini?#Keluarga lainnya — string
+  - `dir10v`: Dengan siapa saja [NAMA ANAK SAMPEL] tinggal pada saat ini?#Lainnya — string
+  - `dir11`: APAKAH [NAMA ANAK SAMPEL] TINGGAL BERSAMA WALI MURID (IR10 DILINGKARI JAWABAN Ã — categorical (1.Ya, 3.Tidak)
+  - `dir12`: Hubungan wali murid dengan [NAMA ANAK SAMPEL]? — categorical (1.Nenek, 2.Kakek, 3.Paman, 4.Bibi, 5.Saudara laki-laki, 6.Saudara perempuan, 7.Keluarga lainnya, 95.laiannya)
+  - `dir127`: Hubungan wali murid dengan [NAMA ANAK SAMPEL]? #Keluarga lainya — string
+  - `dir12oth`: Hubungan wali murid dengan [NAMA ANAK SAMPEL]? #Others — string
+  - `dir13`: Berapa jumlah total seluruh anggota rumah tangga Ibu/Bapak? — numeric
+  - `dir13x`: TIPE RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `dir18`: Apakah Agama yang Ibu/Bapak anut? — categorical (1.Islam, 2.Protestan, 3.Katolik)
+  - `dir18oth`: Apakah Agama yang Ibu/Bapak anut?#others — string
+  - `dir19`: Apa bahasa utama yang digunakan untuk berkomunikasi dengan [NAMA ANAK SAMPEL] se — categorical (1.Indonesia, 2.Melayu, 4.Dayak, 6.Manggarai, 95.Lainnya)
+  - `dir19oth`: Apa bahasa utama yang digunakan untuk berkomunikasi dengan [NAMA ANAK SAMPEL] se — string
+  - `dir20`: Apakah bahasa lain (non-utama) yang digunakan untuk berkomunikasi dengan [NAMA A — string
+  - `dir20oth`: Apakah bahasa lain (non-utama) yang digunakan untuk berkomunikasi dengan [NAMA A — string
 
 #### d_ir3.dta
 - **Description**: Survey Data: Module D, Section IR part 5
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 804
+- **Variables**: 13
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dir14type`: Tipe keluarga — string
+  - `dir14`: Dari seluruh anggota rumah tangga Ibu/Bapak tersebut, berapa orang ? — numeric
 
 #### d_kk.dta
 - **Description**: Survey Data: Module D, Section KK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 24
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dkk01`: Apakah Ibu/Bapak mengetahui akan adanya Komite Sekolah di sekolah tempat [NAMA A — categorical (1.Ya, 3.Tidak ada komite sekolah, 8.Tidak tahu)
+  - `dkk02x`: Kapan Komite Sekolah di sekolah tempat [NAMA ANAK SAMPEL] bersekolah ini terbent — categorical (1.Ya, 8.Tidak tahu)
+  - `dkk02mth`: Kapan Komite Sekolah di sekolah tempat [NAMA ANAK SAMPEL] bersekolah ini terbent — numeric
+  - `dkk02yr`: Kapan Komite Sekolah di sekolah tempat [NAMA ANAK SAMPEL] bersekolah ini terbent — numeric
+  - `dkk03`: Apakah Ibu/Bapak adalah anggota Komite Sekolah di sekolah tempat [NAMA ANAK SAMP — categorical (1.yA, 3.Tidak, 8.Tidak tahu)
+  - `dkk04x`: Berapa kali pertemuan dengan komite sekolah telah diadakan selama tahun ajaran 2 — categorical (1.Ya, 8.Tidak tahu)
+  - `dkk04`: Berapa kali pertemuan dengan komite sekolah telah diadakan selama tahun ajaran 2 — numeric
+  - `dkk05`: Selama tahun ajaran 2017/2018, apakah guru-guru hadir dalam pertemuan tersebut? — categorical (1.Ya,selalu, 2.Ya,kadang-kadang, 3.Tidak pernah, 8.Tidak tahu)
+  - `dkk06`: Selama tahun ajaran 2017/2018, apakah Komite pernah memberikan usul, pendapat, k — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `dkk07`: Apa usul, pendapat dan keluhan yang pernah diberikan Komite Sekolah? — string
+  - `dkk07oth`: Apa usul, pendapat dan keluhan yang pernah diberikan Komite Sekolah?#others — string
+  - `dkk08`: Seberapa besar partisipasi Komite Sekolah dalam memberikan usul, pendapat dan ke — categorical (1.kECIL, 2.Biasa saja, 3.Besar)
+  - `dkk09`: Bagaimana kerja sama antara Kepala Sekolah dan Ketua Komite untuk kepentingan ku — numeric
 
 #### d_kt.dta
 - **Description**: Survey Data: Module D, Section KT
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 31
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dkt00`: PEWAWANCARA PERIKSA LK12: — categorical (1.ALAMAT RUMAH TANGGA ANAK PANEL SAAT ENDLINE SAMA, 3.ALAMAT RUMAH TANGGA ANAK PANEL SAAT ENDLINE BERBEDA, 5.ANAK PENGGANTI SAAT ENDLINE, 7.Anak pengganti dari RT PANEL,tinggal sama saat baseline, 8.Anak pengganti dari RT PANEL,tinggal berbeda saat baseline)
+  - `dkt01`: Apa jenis materi/bahan bangunan yang paling banyak digunakan untuk atap rumah ta — categorical (1.Beton, 2.Genteng, 3.Sirap, 4.Seng, 5.Asbes, 6.Ijuk/rumbia/alang-alang, 7.Bambu/kayu)
+  - `dkt01oth`: Apa jenis materi/bahan bangunan yang paling banyak digunakan untuk atap rumah ta — string
+  - `dkt02`: Apa jenis materi/bahan bangunan yang paling banyak digunakan untuk dinding rumah — categorical (1.Tembok berplester, 2.Tembok tanpa plester, 3.Kayu berkualitas tinggi, 4.Kayu berkualitas rendah, 5.Bambu/rumbia, 6.Seng, 95.Lainnya)
+  - `dkt02oth`: Apa jenis materi/bahan bangunan yang paling banyak digunakan untuk dinding rumah — string
+  - `dkt03`: Apa jenis materi/bahan bangunan yang paling banyak digunakan untuk lantai rumah — categorical (1.Marmer/keramik/teraso, 2.Ubin/tegel, 3.Plester/semen bata, 4.Kayu berkualitas tinggi, 5.Kayu berkualitas rendah, 6.Bambu/rumbia, 7.Tanah, 95.Lainnya)
+  - `dkt03oth`: Apa jenis materi/bahan bangunan yang paling banyak digunakan untuk lantai rumah — string
+  - `dkt04`: Dari manakah sumber air utama untuk minum yang digunakan oleh rumah tangga ini? — categorical (1.Air ledeng (PAM), 2.Sumur pompa, 3.Sumur, 4.Air hujan, 6.Sumber mata air, 7.Air sungai/kali, 8.Air mineral/aqua, 95.Lainnya)
+  - `dkt04oth`: Dari manakah sumber air utama untuk minum yang digunakan oleh rumah tangga ini?# — string
+  - `dkt05`: Dimana tempat buang air besar yang paling sering digunakan oleh rumah tangga ini — categorical (1.Jamban sendiri, 2.Jamban bersama, 3.Jamban umum, 6.Tidak punya jamban)
+  - `dkt06`: Apa jenis jamban/kloset yang digunakan oleh rumah tangga ini? — categorical (1.Leher angsa, 2.Plengsengan, 3.Cemplung/cubluk)
+  - `dkt07`: Kemana tempat pembuangan akhir tinja dari rumah tangga ini? — categorical (1.Septik tank/SPAL, 2.Lubang tanah tertutup, 3.Lubang tanah terbuka, 5.Sungai/kali/danau/laut, 6.Petani/tanah lapang/kebun, 95.Lainnya)
+  - `dkt07oth`: Kemana tempat pembuangan akhir tinja dari rumah tangga ini?#others — string
+  - `dkt08`: Apakah rumah tangga ini menggunakan listrik? — categorical (1.Ya, 3.Tidak)
+  - `dkt09`: Darimana sumber penerangan listrik rumah tangga ini? — categorical (1.Listrik PLN, 3.Listrik non PLN)
+  - `dkt10`: Apa jenis bahan bakar utama untuk memasak sehari-hari di rumah tangga ini? — categorical (1.Kayu/arang, 2.Minyak tanah, 3.Gas/listrik)
+  - `dkt10oth`: Apa jenis bahan bakar utama untuk memasak sehari-hari di rumah tangga ini?#other — string
+  - `dkt11`: Apa jenis bahan bakar lainnya yang digunakan untuk memasak sehari-hari di rumah — string
+  - `dkt11oth`: Apa jenis bahan bakar lainnya yang digunakan untuk memasak sehari-hari di rumah — string
+  - `dhr00`: PEWAWANCARA PERIKSA LK12: — categorical (1.ALAMAT RUMAH TANGGA ANAK PANEL SAAT ENDLINE SAMA, 3.ALAMAT RUMAH TANGGA ANAK PANEL SAAT ENDLINE BERBEDA, 5.ANAK PENGGANTI SAAT ENDLINE, 7.Anak pengganti dari RT PANEL,tinggal sama saat baseline, 8.Anak pengganti dari RT PANEL,tinggal berbeda saat baseline)
 
 #### d_ku.dta
 - **Description**: Survey Data: Module D, Section KU
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 19
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dku1hpxa`: Telepon/HP informan 1#option — categorical (1.Ada, 6.Tidak ada, 8.Tidak tahu, 9.Missing)
+  - `dku1hpxb`: Telepon/HP informan 2#option — categorical (1.Ada, 6.Tidak ada, 8.Tidak tahu)
+  - `dku2`: Apakah I/B bermaksud untuk pindah dalam waktu dekat  (kira-kira 12 bulan ke depa — numeric
+  - `dku3ax`: Seandainya pindah, kemana tujuan I/B dan rumah tangga?#Desa#option — categorical (1.Nama, 3.Sama dengan lokasi sekarang, 8.Tidak tahu)
+  - `dku3bx`: Seandainya pindah, kemana tujuan I/B dan rumah tangga?#Kecamatan#option — categorical (1.Nama, 3.Sama dengan lokasi sekarang, 8.Tidak tahu)
+  - `dku3cx`: Seandainya pindah, kemana tujuan I/B dan rumah tangga?#Kabupaten#option — categorical (1.Nama, 3.Sama dengan lokasi sekarang, 8.Tidak tahu)
+  - `dku3dx`: Seandainya pindah, kemana tujuan I/B dan rumah tangga?#Provinsi#option — categorical (1.Nama, 3.Sama dengan lokasi sekarang, 8.Tidak tahu)
+  - `dku3ex`: Seandainya pindah, kemana tujuan I/B dan rumah tangga?#Negara#option — categorical (1.Nama, 3.Sama dengan lokasi sekarang, 8.Tidak tahu)
 
 #### d_lk.dta
 - **Description**: Survey Data: Module D, Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 20
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dlk01cd`: Kode Propinsi — numeric
+  - `dlk02cd`: Kode Kabupaten/Kota — numeric
+  - `dlk03cd`: Kode Kecamatan — numeric
+  - `dlk04cd`: Kode Kel/Desa — numeric
+  - `dlk09x`: Telepon — categorical (1. Telepon, 6. Tidak ada)
+  - `dlk10x`: hp — categorical (1. Handphone, 6. Tidak ada)
+  - `dlk11`: PEWAWANCARA PERIKSA ALAMAT TEMPAT TINGGAL RESPONDEN — categorical (1.Berada di desa yang sama, 3.Berada di desa yang berbeda)
+  - `dlk12`: PEWAWANCARA PERIKSA ALAMAT TEMPAT TINGGAL ANAK PANEL DI SEKSI LK DENGAN DI PREPR — categorical (1.ALAMAT RUMAH TANGGA ANAK PANEL SAAT ENDLINE SAMA, 3.ALAMAT RUMAH TANGGA ANAK PANEL SAAT ENDLINE BERBEDA, 5.ANAK PENGGANTI SAAT ENDLINE, 7.Anak pengganti dari RT PANEL,tinggal sama saat baseline, 8.Anak pengganti dari RT PANEL,tinggal berbeda saat baseline)
+  - `dir0`: Jumlah baris terisi di IR — numeric
 
 #### d_ms.dta
 - **Description**: Survey Data: Module D, Section MS
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 23
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dms01`: Apakah I/B percaya bahwa keputusan/kebijakan pemerintah selalu bertujuan untuk k — categorical (1.Sangat percaya, 2.Percaya, 3.Kurang percaya, 4.Tidak percaya/sangat tidak percaya, 6.Tidak peduli, 8.Tidak tahu)
+  - `dms02`: Apakah I/B percaya untuk menitipkan anak (usia 0-12 tahun) kepada tetangga jika — categorical (1.Sangat percaya, 2.Percaya, 3.Kurang percaya, 4.Tidak percaya/sangat tidak percaya, 8.Tidak tahu)
+  - `dms03`: Apakah I/B percaya untuk menitipkan rumah pada tetangga jika harus bepergian/men — categorical (1.Sangat percaya, 2.Percaya, 3.Kurang percaya, 4.Tidak percaya/sangat tidak percaya, 8.Tidak tahu)
+  - `dms04a`: Apakah I/B percaya kepada pengelolaan keuangan [...]:Aparat RT/dusun — categorical (1.Sangat percaya, 2.Percaya, 3.Kurang percaya, 4.Tidak percaya/sangat tidak percaya, 6.Tidak peduli, 8.Tidak tahu)
+  - `dms04b`: Apakah I/B percaya kepada pengelolaan keuangan [...]:Pengurus kelompok masyaraka — categorical (1.Sangat percaya, 2.Percaya, 3.Kurang percaya, 4.Tidak percaya/sangat tidak percaya, 6.Tidak peduli, 8.Tidak tahu)
+  - `dms04c`: Apakah I/B percaya kepada pengelolaan keuangan [...]:Aparat kampung — categorical (1.Sangat percaya, 2.Percaya, 3.Kurang percaya, 4.Tidak percaya/sangat tidak percaya, 6.Tidak peduli, 8.Tidak tahu)
+  - `dms05`: Bagaimana perasaan Ibu/Bapak jika bertetangga dengan orang lain dari suku bangsa — categorical (1.Sangat senang, 2.Senang, 3.Biasa saja, 4.Kurang senang, 5.Tidak senang, 7.Menolak menjawab, 8.Tidak tahu)
+  - `dms06`: Bagaimana perasaan Ibu/Bapak jika bertetangga dengan orang lain dari agama lain? — categorical (1.Sangat senang, 2.Senang, 3.Biasa saja, 4.Kurang senang, 5.Tidak senang, 7.Menolak menjawab, 8.Tidak tahu)
+  - `dms07`: Bagaimana tanggapan Ibu/Bapak jika di desa ini akan didirikan tempat ibadah agam — categorical (1.Sangat senang, 2.Senang, 3.Biasa saja, 4.Kurang senang, 5.Tidak senang, 7.Menolak menjawab, 8.Tidak tahu)
+  - `dms08`: apakah mudah memperoleh/mendapat pinjaman uang dari tetangga untuk kebutuhan men — categorical (1.Sangat mudah, 2.Mudah, 3.Biasa saja, 4.Sulit, 5.Sangat sulit, 8.Tidak tahu)
+  - `dms09`: Apakah Ibu/Bapak membantu apabila ada rumah tangga lain meminjam uang untuk kebu — categorical (1.Sangat siap membantu, 2.Siap membantu, 3.Terpaksa, 4.Ragu, 5.Tida mau, 8.Tidak tahu)
+  - `dms10`: Seberapa sering Ibu/Bapak bersilaturahim dengan anggota sebatas RW/Dusun/Kampung — categorical (1.Sangat sering, 2.Sering, 3.Kadang-kadang, 4.Jarang, 5.Tidak pernah)
 
 #### d_pa.dta
 - **Description**: Survey Data: Module D, Section PA
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 45
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpa00`: TIPE ANAK SAMPEL — categorical (1. PANEL, 3. BARU, 5. Baru dari Rumah tangga panel penggant)
+  - `dpa01x`: Kapan tanggal, bulan, dan tahun lahir  [NAMA ANAK SAMPEL]? — categorical (1.Ada, 2.Tahun)
+  - `dpa011dy`: Kapan tanggal, bulan, dan tahun lahir  [NAMA ANAK SAMPEL]?#Tanggal — numeric
+  - `dpa011mth`: Kapan tanggal, bulan, dan tahun lahir  [NAMA ANAK SAMPEL]?#Bulan — numeric
+  - `dpa011yr`: Kapan tanggal, bulan, dan tahun lahir  [NAMA ANAK SAMPEL]?#Tahun — numeric
+  - `dpa012age`: Kapan tanggal, bulan, dan tahun lahir  [NAMA ANAK SAMPEL]?#Usia — numeric
+  - `dpa02x`: Anak ke berapa dari berapa bersaudarakah [NAMA ANAK SAMPEL]? #option — categorical (1.Ada)
+  - `dpa02a`: Anak ke berapa dari berapa bersaudarakah [NAMA ANAK SAMPEL]? #anak ke__ — numeric
+  - `dpa02b`: Anak ke berapa dari berapa bersaudarakah [NAMA ANAK SAMPEL]?#dari__ — numeric
+  - `dpa03`: Pendidikan Anak Usia Dini (PAUD) apakah yang pernah diikuti oleh  [NAMA ANAK SAM — string
+  - `dpa04`: Saat ini, [NAMA ANAK SAMPEL] duduk di kelas berapa? — categorical (1.Kelas 1, 2.Kelas 2, 3.Kelas 3, 4.Kelas 4, 5.Kelas 5, 6.Kelas 6)
+  - `dpa05x`: Pada kelas berapa [NAMA ANAK SAMPEL] pernah tinggal kelas dan berapa kali mengul — string
+  - `dpa05a`: Pada kelas berapa [NAMA ANAK SAMPEL] pernah tinggal kelas dan berapa kali mengul — numeric
+  - `dpa05b`: Pada kelas berapa [NAMA ANAK SAMPEL] pernah tinggal kelas dan berapa kali mengul — numeric
+  - `dpa05c`: Pada kelas berapa [NAMA ANAK SAMPEL] pernah tinggal kelas dan berapa kali mengul — numeric
+  - `dpa05d`: Pada kelas berapa [NAMA ANAK SAMPEL] pernah tinggal kelas dan berapa kali mengul — numeric
+  - `dpa05e`: Pada kelas berapa [NAMA ANAK SAMPEL] pernah tinggal kelas dan berapa kali mengul — numeric
+  - `dpa06x`: Berapa hari sekolah [NAMA ANAK SAMPEL] melakukan kegiatan belajar mengajar?#opti — categorical (1.Ada, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dpa06`: Berapa hari sekolah [NAMA ANAK SAMPEL] melakukan kegiatan belajar mengajar? — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0)
+  - `dpa07x`: Dalam satu minggu yang lalu, berapa hari [NAMA ANAK SAMPEL] masuk sekolah?#optio — categorical (1.Ada, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dpa07`: Dalam satu minggu yang lalu, berapa hari [NAMA ANAK SAMPEL] masuk sekolah? — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0)
+  - `dpa08x`: Berapa jarak tempuh ke Sekolah Dasar tempat [NAMA ANAK SAMPEL] bersekolah?#optio — categorical (1.Ada, 8.Tidak tahu)
+  - `dpa08`: Berapa jarak tempuh ke Sekolah Dasar tempat [NAMA ANAK SAMPEL] bersekolah? — numeric
+  - `dpa09`: Transportasi apa yang biasa digunakan [NAMA ANAK SAMPEL] untuk pergi ke sekolah? — string
+  - `dpa09oth`: Transportasi apa yang biasa digunakan [NAMA ANAK SAMPEL] untuk pergi ke sekolah? — string
+  - `dpa10x`: Berapa waktu tempuh ke sekolah dengan alat transportasi yang biasa digunakan sek — categorical (1.Ada, 8.Tidak tahu)
+  - `dpa10hr`: Berapa waktu tempuh ke sekolah dengan alat transportasi yang biasa digunakan sek — numeric
+  - `dpa10mnt`: Berapa waktu tempuh ke sekolah dengan alat transportasi yang biasa digunakan sek — numeric
+  - `dpa11x`: Berapa biaya untuk pergi ke sekolah dalam satu kali jalan (termasuk biaya bensin — categorical (1.Ada)
+  - `dpa11`: Berapa biaya untuk pergi ke sekolah dalam satu kali jalan (termasuk biaya bensin — numeric
+  - `dpa12`: Apa yang menjadi pertimbangan Ibu/Bapak untuk memilih sekolah bagi [NAMA ANAK SA — string
+  - `dpa12oth`: Apa yang menjadi pertimbangan Ibu/Bapak untuk memilih sekolah bagi [NAMA ANAK SA — string
+  - `dpa13`: Bagaimana pelayanan pendidikan di sekolah tempat [NAMA ANAK SAMPEL] bersekolah p — categorical (1.Sangat baik, 2.Baik, 3.Tidka baik, 4.Sangat tidak baik, 6.TB, 8.Tidak  tahu)
+  - `dpa14`: Bagaimana pelayanan pendidikan di sekolah tempat [NAMA ANAK SAMPEL] bersekolah d — categorical (1.Lebih baik, 2.Sama saja, 3.Lebih buruk, 6.TB, 8.Tidak  tahu)
 
 #### d_pk.dta
 - **Description**: Survey Data: Module D, Section PK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 15
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpk01`: Kira-kira keadaan Ibu/Bapak sekarang ini berada di jenjang/tingkat ke berapa? — numeric
+  - `dpk02`: Pada jenjang/tingkat kesejahteraan ke berapa keadaan kesejahteraan Ibu/Bapak lim — numeric
+  - `dpk03`: Menurut Ibu/Bapak pada jenjang/tingkat kesejahteraan ke berapa kira-kira keadaan — numeric
+  - `dpk04`: Apakah Ibu/Bapak merasa sangat bahagia, bahagia, tidak bahagia, atau sangat tida — categorical (1.Sangat bahagia, 2.Bahagia, 3.Tidak bahagia, 4.Sangat tidak bahagia)
 
 #### d_pm.dta
 - **Description**: Survey Data: Module D, Section PM
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 59411
+- **Variables**: 14
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpm01type`: JENIS KELOMPOK / LEMBAGA / PERKUMPULAN / ORGANISASI / KEGIATAN — string
+  - `dpm01`: Apakah ada Anggota Rumah Tangga (ART) yang berpartisipasi dalam [...]? — categorical (1.Ya., 3.Tidak)
+  - `dpm01tyoth`: JENIS KELOMPOK / LEMBAGA / PERKUMPULAN / ORGANISASI / KEGIATAN lainnya — string
 
 #### d_pm0.dta
 - **Description**: Survey Data: Module D, Section PM part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 3090
+- **Variables**: 12
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpm0`: Jumlah baris terisi di PM03 — numeric
 
 #### d_pm2.dta
 - **Description**: Survey Data: Module D, Section PM part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5769
+- **Variables**: 21
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpm02`: No urut — numeric
+  - `dpm04`: kode — categorical (1.Pelayanan sosial, 2.Produksi, 3.Kerja buruh, 4.Manajemen sumber daya alam, 5.Kredit keuangan, 6.Pemerintah, 7.Agama, 8.Adat, 9.Olahraga/kesenian, 10.Massa/politik, 95.Lainnya)
+  - `dpm04oth`: Keterangan KODE Lainnya — string
+  - `dpm05`: Berapa jumlah ART yang mengikuti kelompok [...]? — numeric
+  - `dpm06`: Apakah Ibu/Bapak mengikuti kelompok [...]? — numeric
+  - `dpm07`: Berapa kali Ibu/Bapak mengikuti kegiatan kelompok [...] dalam 3 bulan terakhir? — numeric
+  - `dpm08a`: Biasanya berapa orang yang hadir pada kegiatan kelompok [...] dalam 3 bulan tera — numeric
+  - `dpm08b`: Biasanya berapa perempuan yang hadir pada kegiatan kelompok [...] dalam 3 bulan — numeric
+  - `dpm09`: Apakah semua anggota kelompok [...] tinggal di satu wilayah yang sama? — categorical (1.Ya,semua tinggal di satu RT yang sama, 2.Ya,semua tinggal di satu RW/dusun yang sama, 3.Ya,semua tinggal di satu Desa/kelurahan yang sama, 4.Tidak ada anggota yang tinggal di luar desa, 8.Tidak tahu)
+  - `dpm10`: Dimanakah pertemuan kelompok [...] dilaksanakan? — categorical (1.Di RT tempat rumah tangga tempat responden tinggal bersama anak sampel, 2.Di RW/dusun tempat rumah tangga tempat responden tinggal bersama anak sampel, 3.Di desa tempat rumah tanggal tempat responden tinggal bersama anak sampel, 4.Di luar desa tempat rumah tangga tempat responden tinggal bersama anak sampel, 8.Tidak tahu)
 
 #### d_po.dta
 - **Description**: Survey Data: Module D, Section PO
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 26
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpo01`: Bagi Ibu/Bapak, anak Ibu/Bapak sebaiknya menyelesaikan pendidikan SD — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo02`: Bagi Ibu/Bapak, lebih penting anak Ibu/Bapak melanjutkan pendidikan ke tingkat S — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo03`: Bagi Ibu/Bapak, lebih penting anak Ibu/Bapak melanjutkan pendidikan ke tingkat S — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo04`: Bagi Ibu/Bapak, lebih penting anak Ibu/Bapak melanjutkan pendidikan ke perguruan — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo05`: ANAK akan berhasil menyelesaikan pendidikan setinggi-tingginya hingga tingkat pe — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo06`: Kepala sekolah cukup aktif dalam mencari  masukan, usulan dan pendapat dari oran — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo07`: Guru kelas terbuka terhadap kritik dan saran orang tua tentang proses belajar di — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo08`: Ibu/Bapak sungkan meminta penjelasan atau menyampaikan pendapat ke Kepala Sekola — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo09`: Komite sekolah memperjuangkan kebijakan-kebijakan sekolah yang sesuai kepentinga — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 6.Belum ada KS/KPL, 8.Tidak tahu)
+  - `dpo10`: Komite sekolah memperjuangkan kebijakan-kebijakan sekolah yang sesuai kepentinga — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 6.Belum ada KS/KPL, 8.Tidak tahu)
+  - `dpo10a`: KPL di sekolah [NAMA ANAK SAMPEL] memperjuangkan kebijakan-kebijakan sekolah yan — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 6.Belum ada KS/KPL, 8.Tidak tahu)
+  - `dpo10b`: KPL di sekolah [NAMA ANAK SAMPEL] memperjuangkan kebijakan-kebijakan sekolah yan — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 6.Belum ada KS/KPL, 8.Tidak tahu)
+  - `dpo11`: Pendidikan [NAMA ANAK SAMPEL] di sekolah adalah sepenuhnya wewenang guru dan Kep — categorical (1.Sangat tidak setuju, 2.Tidak setuju, 3.Setuju, 4.Sangat setuju, 8.Tidak tahu)
+  - `dpo12`: Menurut Ibu/Bapak, pekerjaan apa yang Ibu/Bapak harapkan akan dilakukan oleh di — categorical (1.Pejabat lembaga legislative / manajer, 2.Manajer, 3.Tenaga professional (guru, dokter, bidan), 4.Teknisi atau asisten tenaga professional, 5.Tenaga usaha jasa dan usaha penjualan, 6.Operator, 7.Pekerja kasar, 8.PNS, 9.TNI atau kepolisian, 10.Fasilitator / staf program lain di desa, 95.Lainnya)
+  - `dpo12oth`: Menurut Ibu/Bapak, pekerjaan apa yang Ibu/Bapak harapkan akan dilakukan oleh di — string
 
 #### d_pr.dta
 - **Description**: Survey Data: Module D, Section PR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 34
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpr01`: Apakah [NAMA ANAK SAMPEL] belajar di rumah setiap hari? — categorical (1.Ya, 3.Tidak, 6.Tidak pernah belajar, 8.Tidak tahu)
+  - `dpr02`: Apakah Ibu/Bapak pernah membantu [NAMA ANAK SAMPEL] belajar? — categorical (1.Ya, 3.Tidak)
+  - `dpr03`: Mengapa Ibu/Bapak tidak mendampingi [NAMA ANAK SAMPEL] saat belajar di rumah? — string
+  - `dpr03oth`: Mengapa Ibu/Bapak tidak mendampingi [NAMA ANAK SAMPEL] saat belajar di rumah?#ot — string
+  - `dpr08`: Mata pelajaran apa yang tidak dikuasai oleh [NAMA ANAK SAMPEL]? — string
+  - `dpr08oth`: Mata pelajaran apa yang tidak dikuasai oleh [NAMA ANAK SAMPEL]?#others — string
+  - `dpr09`: Seberapa sering Ibu/Bapak membaca buku pelajaran/buku yang berkaitan dengan pela — categorical (1.Tidak pernah/hampir tidak pernah, 2.Jarang, 3.Kadang-kadang, 4.Sering, 5.Tidak memiliki buku, 96.Tidak dapat membaca)
+  - `dpr10`: Apa kira-kira yang menjadi hambatan/kesulitan Ibu/Bapak/Saudara ketika membantu — string
+  - `dpr10oth`: Apa kira-kira yang menjadi hambatan/kesulitan Ibu/Bapak/Saudara ketika membantu — string
+  - `dpr11`: Apa yang dilakukan untuk mengatasi kesulitan tersebut? — string
+  - `dpr11oth`: Apa yang dilakukan untuk mengatasi kesulitan tersebut? #others — string
+  - `dpr12x`: Rata-rata, berapa hari biasanya Ibu/Bapak menyuruh untuk belajar dalam satu ming — categorical (1.Ya, 6.Tidak punya buku bacaan, 8.Tidak tahu)
+  - `dpr12`: Rata-rata, berapa hari biasanya Ibu/Bapak menyuruh untuk belajar dalam satu ming — numeric
+  - `dpr13`: Menurut Ibu/Bapak, seberapa besar keterlibatan Ibu/Bapak/Saudara telah membantu — categorical (1.Tidak membantu, 2.Sedikit membantu, 3.Memantu, 4.Sangat membantu)
+  - `dpr14`: Selain IBS,Dalam seminggu terakhir, siapa yang paling sering mendampingi [NAMA A — categorical (1.Anak IBS lain, 2.Kerabat yang tinggal serumah, 3.Kerabat yang tidak tinggal serumah, 4.Orang bukan kerabat yang tinggal serumah, 5.Orang bukan kerabat yang tidak serumah, 6.Anak belajar sendiri, 96.Anak belajar sendiri)
+  - `dpr15x`: Dalam seminggu terakhir, berapa hari [PR14] mendampingi [NAMA ANAK SAMPEL]?#opti — categorical (1.Ya, 8.Tidak tahu)
+  - `dpr15`: Dalam seminggu terakhir, berapa hari [PR14] mendampingi [NAMA ANAK SAMPEL]? — numeric
+  - `dpr16x`: Rata-rata, berapa jam sehari [PR14] mendampingi [NAMA ANAK SAMPEL]? #option — categorical (1.Ya, 8.Tidak tahu)
+  - `dpr16`: Rata-rata, berapa jam sehari [PR14] mendampingi [NAMA ANAK SAMPEL]? — numeric
+  - `dpr17`: Apakah Ibu/Bapak menanyakan pada [PR14] atau [NAMA ANAK SAMPEL] tentang perkemba — categorical (1.Ya, 3.Tidak)
+  - `dpr18`: Apakah [PR14] dibayar untuk mendampingi [NAMA ANAK SAMPEL]? — categorical (1.Ya, 3.Tidak)
+  - `dpr19x`: Berapa rupiah yang dibayar setiap kali [PR14] datang?#option — categorical (1.Ya, 8.Tidak tahu)
+  - `dpr19`: Berapa rupiah yang dibayar setiap kali [PR14] datang? — string
 
 #### d_pr2.dta
 - **Description**: Survey Data: Module D, Section PR part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 17648
+- **Variables**: 17
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dpr04type`: Hubungan dengan anak sample — string
+  - `dpr04`: Apakah [...] mendampingi [NAMA ANAK SAMPEL] belajar di rumah? — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dpr05`: Berapa hari [...] mendampingi [NAMA ANAK SAMPEL] belajar di rumah? — numeric
+  - `dpr06`: Berapa jam sehari [...] mendampingi [NAMA ANAK SAMPEL] belajar di rumah? — numeric
+  - `dpr07`: Bagaimana bentuk keterlibatan [â€¦] dalam mendampingi [NAMA ANAK SAMPEL] belaja — string
+  - `dpr07oth`: Bagaimana bentuk keterlibatan [â€¦] dalam mendampingi [NAMA ANAK SAMPEL] belaja — string
 
 #### d_ps.dta
 - **Description**: Survey Data: Module D, Section PS
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 75614
+- **Variables**: 16
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dps01type`: JENIS PENGELUARAN — string
+  - `dps01x`: Berapa besar biaya sekolah [NAMA ANAK SAMPEL] yang dikeluarkan untuk [â€¦] pada — categorical (1.Ya, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dps01`: Berapa besar biaya sekolah [NAMA ANAK SAMPEL] yang dikeluarkan untuk [â€¦] pada — numeric
+  - `dps02`: Frekuensi membayar — categorical (1.Per hari, 2.Per Minggu, 3.Per Bulan, 4.Per semester, 5.Per tahun, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dps01tyoth`: JENIS PENGELUARAN lainnya — string
 
 #### d_tka.dta
 - **Description**: Survey Data: Module D, Section TKA
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 43
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `dtka01`: Selama satu bulan terakhir, pernahkah [NAMA ANAK SAMPEL] bekerja untuk mendapatk — categorical (1.Ya, 3.Tidak)
+  - `dtka02x`: Berapa minggu [NAMA ANAK SAMPEL] bekerja untuk mendapatkan upah?#option — categorical (1.Tahu)
+  - `dtka02`: Berapa minggu [NAMA ANAK SAMPEL] bekerja untuk mendapatkan upah? — numeric
+  - `dtka03x`: Berapa jam rata-rata per minggu [NAMA ANAK SAMPEL] bekerja untuk mendapatkan upa — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka03`: Berapa jam rata-rata per minggu [NAMA ANAK SAMPEL] bekerja untuk mendapatkan upa — numeric
+  - `dtka04x`: Selama satu bulan terakhir, kira-kira berapa gaji/upah [NAMA ANAK SAMPEL] dari b — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka04`: Selama satu bulan terakhir, kira-kira berapa gaji/upah [NAMA ANAK SAMPEL] dari b — string
+  - `dtka05x`: Selama satu minggu terakhir, berapa jam [NAMA ANAK SAMPEL] bekerja untuk mendapa — categorical (1.Tahu, 3.Tidak bekerja selama satu minggu, 8.Tidak tahu)
+  - `dtka05hr`: Selama satu minggu terakhir, berapa jam [NAMA ANAK SAMPEL] bekerja untuk mendapa — numeric
+  - `dtka06x`: Berapa jarak tempuh dari tempat tinggal [NAMA ANAK SAMPEL] ke tempat [NAMA ANAK — categorical (1.Tahu, 6.Tidak berlaku, 8.Tidak tahu)
+  - `dtka06`: Berapa jarak tempuh dari tempat tinggal [NAMA ANAK SAMPEL] ke tempat [NAMA ANAK — numeric
+  - `dtka07x`: Waktu tempuh bekerja untuk mendapatkan upah sekali jalan dengan alat transportas — categorical (1.Tahu, 8.Tidak tahu)
+  - `dtka07hr`: Waktu tempuh bekerja untuk mendapatkan upah sekali jalan dengan alat transportas — numeric
+  - `dtka07mnt`: Waktu tempuh bekerja untuk mendapatkan upah sekali jalan dengan alat transportas — numeric
+  - `dtka08x`: Pada umur berapa [NAMA ANAK SAMPEL] mulai bekerja untuk mendapatkan upah?#option — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka08`: Pada umur berapa [NAMA ANAK SAMPEL] mulai bekerja untuk mendapatkan upah? — numeric
+  - `dtka09`: Pernahkah [NAMA ANAK SAMPEL] bekerja untuk membantu usaha keluarga tanpa dibayar — categorical (1.Ya, 3.Tidak)
+  - `dtka10x`: Kira-kira berapa hari [NAMA ANAK SAMPEL] bekerja untuk membantu usaha keluarga t — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka10`: Kira-kira berapa hari [NAMA ANAK SAMPEL] bekerja untuk membantu usaha keluarga t — numeric
+  - `dtka11x`: Berapa jam rata-rata per minggu [NAMA ANAK SAMPEL] bekerja untuk membantu usaha — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka11`: Berapa jam rata-rata per minggu [NAMA ANAK SAMPEL] bekerja untuk membantu usaha — numeric
+  - `dtka12x`: Berapa jam [NAMA ANAK SAMPEL] bekerja untuk membantu usaha keluarga tanpa dibaya — categorical (1.Tahu, 3.Tidak bekerja selama satu minggu terakhir, 8.Tidak tahu)
+  - `dtka12hr`: Berapa jam [NAMA ANAK SAMPEL] bekerja untuk membantu usaha keluarga tanpa dibaya — numeric
+  - `dtka13`: Berapa jarak tempuh  bekerja untuk membantu usaha keluarga tanpa dibayar? — numeric
+  - `dtka14x`: Berapa waktu tempuh bekerja untuk membantu usaha keluarga tanpa dibayar sekali j — categorical (1.Tahu, 8.Tidak tahu)
+  - `dtka14hr`: Berapa waktu tempuh bekerja untuk membantu usaha keluarga tanpa dibayar sekali j — numeric
+  - `dtka14mnt`: Berapa waktu tempuh bekerja untuk membantu usaha keluarga tanpa dibayar sekali j — numeric
+  - `dtka15x`: Sejak umur berapa [NAMA ANAK SAMPEL] mulai bekerja untuk membantu usaha keluarga — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka15`: Sejak umur berapa [NAMA ANAK SAMPEL] mulai bekerja untuk membantu usaha keluarga — numeric
+  - `dtka16`: Apakah [NAMA ANAK SAMPEL] biasa membantu pekerjaan di rumah seperti membersihkan — categorical (1.Ya, 3.Tidak)
+  - `dtka17x`: Berapa jam per minggu biasanya [NAMA ANAK SAMPEL] membantu pekerjaan di rumah te — categorical (1.Ada, 8.Tidak tahu)
+  - `dtka17`: Berapa jam per minggu biasanya [NAMA ANAK SAMPEL] membantu pekerjaan di rumah te — numeric
 
 #### d_uc.dta
 - **Description**: Survey Data: Module D, Section UC
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 5401
+- **Variables**: 44
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `parentid_new`: Parent ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel)
+  - `dea`: Village ID — string
+  - `dscid`: ID Sekolah — string
+  - `dchildid`: ID ANAK — string
+  - `dno`: NO URUT RESPONDEN — string
+  - `duc00`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.iNTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
+  - `duc01`: Apakah Ibu/Bapak pernah mendengar program KIAT Guru di sekolah tempat [NAMA ANAK — categorical (1.Ya, 3.Tidak, 8.Tidak tahu, 9.Missing)
+  - `duc02`: Apakah Ibu/Bapak mengetahui tentang (KPL) di sekolah tempat [NAMA ANAK SAMPEL] b — categorical (1.Ya, 3.Tidak, 8.Tidak tahu, 9.Missing)
+  - `duc03x`: Kapan KPL di sekolah tempat [NAMA ANAK SAMPEL] bersekolah ini terbentuk?#Option — categorical (1.Ya, 8.Tidak tahu)
+  - `duc03mth`: Kapan KPL di sekolah tempat [NAMA ANAK SAMPEL] bersekolah ini terbentuk?#Bulan — numeric
+  - `duc03yr`: Kapan KPL di sekolah tempat [NAMA ANAK SAMPEL] bersekolah ini terbentuk?#Tahun — numeric
+  - `duc04`: Apakah Ibu/Bapak adalah anggota KPL di sekolah tempat [NAMA ANAK SAMPEL] berseko — categorical (1.Ya, 3.Tidak)
+  - `duc05x`: Berapa kali pertemuan antara sekolah dengan KPL telah diadakan selama Tahun Pela — categorical (1.Ya, 8.Tidak Tahu)
+  - `duc05`: Berapa kali pertemuan antara sekolah dengan KPL telah diadakan selama Tahun Pela — numeric
+  - `duc06`: Apakah Ibu/Bapak pernah hadir pada pertemuan antara sekolah dengan KPL selama Ta — categorical (1.Ya, 3.Tidak)
+  - `duc07x`: Berapa kali Ibu/Bapak hadir pada pertemuan antara sekolah dengan KPL selama Tahu — categorical (1.Ya, 8.Tidak Tahu)
+  - `duc07`: Berapa kali Ibu/Bapak hadir pada pertemuan antara sekolah dengan KPL selama Tahu — numeric
+  - `duc08`: Apakah KPL pernah mengajukan pertanyaan-pertanyaan kepada Ibu/Bapak sebelum meng — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku)
+  - `duc09`: Seberapa sering pertanyaan-pertanyaan tersebut diajukan kepada Ibu/Bapak sebelum — categorical (1.Hanya satu kali, 2.Setiap minggu, 3.Setiap dua minggu, 4.Setiap bulan, 5.Setiap dua bulan, 6.Setiap tiga bulan)
+  - `duc10`: Apakah pada Tahun Pelajaran 2017/2018 Kelompok Pengguna Layanan pernah memberi s — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `duc11`: Menurut Ibu/Bapak, seberapa besar partisipasi Kelompok Pengguna Layanan dalam me — categorical (1.Kecil, 2.Biasa saja, 3.Besar, 8.Tidak tahu)
+  - `duc12`: Menurut Ibu/Bapak, seberapa baik KPL memilih indikator pendidikan yang penting d — numeric
+  - `duc13`: Apakah Ibu/Bapak mengetahui hasil evaluasi guru yang dilaksanakan oleh Kelompok — categorical (1.Ya, 3.Tidak)
+  - `duc14`: Bagaimana Ibu/Bapak mengetahui hasil evaluasi guru yang dilaksanakan oleh Kelomp — string
+  - `duc14oth`: Bagaimana Ibu/Bapak mengetahui hasil evaluasi guru yang dilaksanakan oleh Kelomp — string
+  - `duc15`: Menurut Ibu/Bapak, Kelompok Pengguna Layanan melakukan evaluasi bulanan terhadap — numeric
+  - `duc16`: Menurut Ibu/Bapak, pihak sekolah (guru dan kepala sekolah) telah memperlakukan K — numeric
+  - `duc17`: Kerjasama antara Kepala Sekolah dan KPL telah meningkatkan kualitas pendidikan d — numeric
+  - `duc18`: Kerjasama antara Guru dan KPL telah meningkatkan kualitas pendidikan di sekolah — numeric
+  - `duc19`: Pengelolaan sekolah dilakukan dengan lebih baik setelah dibentuknya Kelompok Pen — numeric
+  - `duc20`: Tingkat kedisiplinan guru di sekolah ini meningkat setelah dibentuknya Kelompok — numeric
+  - `duc21`: Sikap guru terhadap siswa di sekolah ini menjadi lebih baik setelah dibentuknya — numeric
+  - `duc22`: Bagaimana pengaruh dibentuknya KPL di sekolah terhadap hubungan kerjasama antara — categorical (1.Sangat memburuk, 2.Agak memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat membaik, 8.Tidak tahu)
+  - `duc23`: Bagaimana pengaruh dibentuknya KPL di sekolah terhadap hubungan kerjasama antara — categorical (1.Sangat memburuk, 2.Agak memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat membaik, 8.Tidak tahu)
+  - `duc24`: Bagaimana pengaruh dibentuknya KPL di sekolah erhadap hubungan kerjasama antara — categorical (1.Sangat memburuk, 2.Agak memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat membaik, 8.Tidak tahu)
+  - `duc25`: Bagaimana pengaruh dibentuknya KPL di sekolah  terhadap hubungan kerjasama antar — categorical (1.Sangat memburuk, 2.Agak memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat membaik, 8.Tidak tahu)
+  - `duc26`: Bagaimana pengaruh dibentuknya KPL di sekolah [NAMA ANAK] memengaruhi hubungan k — categorical (1.Sangat memburuk, 2.Agak memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat membaik, 8.Tidak tahu)
+  - `duc27`: Bagaimana pengaruh dibentuknya KPL di sekolah memengaruhi hubungan kerjasama ant — categorical (1.Sangat memburuk, 2.Agak memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat membaik, 8.Tidak tahu)
 
----
 
 ### Module E: School Committee (Buku E)
 
 #### e_bo.dta
 - **Description**: Survey Data: Module E, Section BO
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 9
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ebo04`: Apakah pada Tahun Ajaran 2017/2018 sekolah ini menerima dana dari program BOS/BO — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `ebo05`: Apakah Ibu/Bapak tahu besarnya  dana BOS/BOP/BOSDA yang diterima oleh pihak seko — categorical (1.Ya, 3.Tidak)
+  - `ebo06x`: Berapa besar dana BOS/BOP/BOSDA yang diterima oleh sekolah ini pada Tahun Ajaran — categorical (1.Rp._____, 8.Tidak tahu)
+  - `ebo06`: Berapa besar dana BOS/BOP/BOSDA yang diterima oleh sekolah ini pada Tahun Ajaran — numeric
 
 #### e_cov.dta
 - **Description**: Survey Data: Module E, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 46
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ecov01b`: JENIS KELAMIN — categorical (1.Laki-laki, 3.Perempuan)
+  - `ecov01c`: TIPE RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `ecov02a1`: Code Pewawancara — string
+  - `ecov02b1`: Code Editor — string
+  - `ecov02c1`: Code Supervisor — string
+  - `etk`: Total Kunjungan — numeric
+  - `ecov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `ecov03b_1`: Bulan Kunjungan 1 — numeric
+  - `ecov03c_1`: Tahun Kunjungan 1 — numeric
+  - `ecov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `ecov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `ecov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `ecov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `ecov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ecov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak)
+  - `ecov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `ecov03b_2`: Bulan Kunjungan 2 — numeric
+  - `ecov03c_2`: Tahun Kunjungan 2 — numeric
+  - `ecov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `ecov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `ecov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `ecov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `ecov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `ecov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu, 3. Menolak)
+  - `ecov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `ecov03b_3`: Bulan Kunjungan 3 — numeric
+  - `ecov03c_3`: Tahun Kunjungan 3 — numeric
+  - `ecov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `ecov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `ecov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `ecov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `ecov05_3`: Hasil kunjungan 3 — categorical (3. Tidak/Belum selesai)
+  - `ecov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (3. Menolak)
+  - `ecov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `ecov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `ecov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `ecov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tampa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `ecov08_ot`: Lainnya,___ — string
+  - `ecov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tampa kesalahan, 2. Data dientri dan dikoreksi)
+  - `ecov09_ot`: Lainnya,___ — string
+  - `ecov01d`: TIPE SEKOLAH — categorical (1.INTERVENSI 1, 2.INTERVENSI 2, 3.INTERVENSI 3, 4.KONTROL)
 
 #### e_cp.dta
 - **Description**: Survey Data: Module E, Section CP part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 28
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ecp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (1.Indonesia, 2.Melayu)
+  - `ecp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#others — string
+  - `ecp02`: Bahasa lain apa yang digunakan? — string
+  - `ecp02oth`: Bahasa lain apa yang digunakan?#others — string
+  - `ecp03`: Siapa saja (orang lain selain responden) yang hadir pada saat wawancara berlangs — string
+  - `ecp03oth`: Siapa saja (orang lain selain responden) yang hadir pada saat wawancara berlangs — string
+  - `ecp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik)
+  - `ecp05`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
+  - `enote1`: Interview note — string
+  - `enote2`: Interview note — string
+  - `enote3`: Interview note — string
+  - `enote4`: Interview note — string
+  - `enote5`: Interview note — string
+  - `enote6`: Interview note — string
+  - `enote7`: Interview note — string
+  - `enote8`: Interview note — string
+  - `enote9`: Interview note — string
+  - `enote10`: Interview note — string
+  - `enote11`: Interview note — string
+  - `enote12`: Interview note — string
+  - `enote13`: Interview note — string
+  - `enote14`: Interview note — string
+  - `enote15`: Interview note — string
 
 #### e_hs.dta
 - **Description**: Survey Data: Module E, Section HS
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 11
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ehs01a`: Melibatkan Komite Sekolah/ orang tua/ masyarakat dalam perencanaan program sekol — categorical (1.Sangat kecil, 2.Kecil, 3.Besar, 4.Sangat besar, 8.Tidak tahu)
+  - `ehs01b`: Melibatkan Komite Sekolah/ orang tua/ masyarakat dalam mengawasi pelaksanaan pro — categorical (1.Sangat kecil, 2.Kecil, 3.Besar, 4.Sangat besar, 8.Tidak tahu)
+  - `ehs01c`: Menerima usul, pendapat dan kritik dari Komite/ orang tua/ masyarakat — categorical (1.Sangat kecil, 2.Kecil, 3.Besar, 4.Sangat besar, 8.Tidak tahu)
+  - `ehs01d`: Menjelaskan kebijakan-kebijakan sekolah yang  diterapkannya secara terbuka — categorical (1.Sangat kecil, 2.Kecil, 3.Besar, 4.Sangat besar, 8.Tidak tahu)
+  - `ehs01e`: Menjelaskan penggunaan dan pengelolaan keuangan sekolah secara terbuka — categorical (1.Sangat kecil, 2.Kecil, 3.Besar, 4.Sangat besar, 8.Tidak tahu)
+  - `ehs02`: Apakah Kepala Sekolah mudah diajak bekerja sama? — categorical (1.Sangat tidak mudah, 2.Tidak mudah, 3.Mudah, 4.Sangat mudah, 8.Tidak tahu)
 
 #### e_ik.dta
 - **Description**: Survey Data: Module E, Section IK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 24
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `eik0`: TIPE RESPONDEN — categorical (1.PANEL, 3.BARU)
+  - `eik01x`: Kapan Komite Sekolah di [NAMA SEKOLAH SAMPEL] ini pertama kali dibentuk?#option — categorical (1.Ya, 8.Tidak tahu)
+  - `eik01mth`: Kapan Komite Sekolah di [NAMA SEKOLAH SAMPEL] ini pertama kali dibentuk?#Bulan — numeric
+  - `eik01yr`: Kapan Komite Sekolah di [NAMA SEKOLAH SAMPEL] ini pertama kali dibentuk?#Tahun — numeric
+  - `eik02`: Apakah Komite Sekolah ini sudah memiliki Anggaran Dasar / Anggaran Rumah Tangga? — categorical (1.Ya, 3.Tidak)
+  - `eik03`: Apakah Komite Sekolah ini memiliki masa kepengurusan? — categorical (1.Ya, 3.Tidak)
+  - `eik04`: Berapa tahun masa kepengurusan tersebut? — numeric
+  - `eik04a`: Apakah kepengurusan Komite Sekolah yang ada sekarang sama dengan kepengurusan Ko — categorical (1.Ya, 3.Tidak)
+  - `eik05x`: Kapan kepengurusan Komite Sekolah yang ada sekarang dibentuk?#option — categorical (1.Ya)
+  - `eik05mth`: Kapan kepengurusan Komite Sekolah yang ada sekarang dibentuk?#Bulan — numeric
+  - `eik05yr`: Kapan kepengurusan Komite Sekolah yang ada sekarang dibentuk?#Tahun — numeric
+  - `eik06`: Apakah Komite Sekolah ini hanya mengurusi satu sekolah ini saja? — categorical (1.Ya, 3.Tidak)
+  - `eik07`: Apakah pengurus/anggota Komite Sekolah mendapatkan gaji (insentif)? — categorical (1.Ya, 3.Tidak)
+  - `eik08`: Berapa besarnya gaji/insentif per bulan? — numeric
+  - `eik09`: Dari mana sumber dana gaji/insentif tersebut? — string
+  - `eik09oth`: Dari mana sumber dana gaji/insentif tersebut? #others — string
+  - `eik10`: Komite Sekolah mendapatkan dana dari pihak sekolah untuk membiayai kegiatan-kegi — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `eik11`: Berapa besarnya dana tersebut? — numeric
+  - `eik12`: Apakah pihak sekolah menyediakan ruangan khusus untuk sekretariat/kantor Komite — categorical (1.Ya, 3.Tidak)
 
 #### e_ir.dta
 - **Description**: Survey Data: Module E, Section IR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 20
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `eir01`: Apakah sekolah ini memiliki komite sekolah yang aktif? — categorical (1.      Ya, memiliki komite sekolah dan aktif, 2.      Ya, memiliki komite sekolah namun tidak aktif)
+  - `eir02`: Apa tingkat pendidikan tertinggi yang ditamatkan Ibu/Bapak? — categorical (00.     Tidak tamat SD, 01.     Tamat SD, 02.     Tamat SMP, 03.     Tamat SMA, 05.     D4/S1, 08.Paket B, 09.Paket C)
+  - `eir02oth`: Apa tingkat pendidikan tertinggi yang ditamatkan Ibu/Bapak?#others — string
+  - `eir03`: Apa jabatan Ibu/Bapak di Komite Sekolah? — categorical (1.Ketua, 2.Wakil ketua, 3.Sekretaris, 4.Bendahara, 5.Anggota, 95.Lainnya)
+  - `eir03oth`: Apa jabatan Ibu/Bapak di Komite Sekolah?#others — string
+  - `eir04mth`: Sejak kapan Ibu/Bapak menjabat #bulan — numeric
+  - `eir04yr`: Sejak kapan Ibu/Bapak menjabat #tahun — numeric
+  - `eir05`: Apakah sehari-hari Ibu/Bapak tinggal di desa tempat sekolah berada? — categorical (1.Ya, 3.Tidak)
+  - `eir06x`: Berapa jarak dari rumah Ibu/Bapak ke sekolah?#option — categorical (1.Tahu)
+  - `eir06`: Berapa jarak dari rumah Ibu/Bapak ke sekolah? — numeric
+  - `eir07x`: Berapa waktu tempuh dari rumah Ibu/Bapak ke sekolah dengan alat transportasi yan — categorical (1.Tahu)
+  - `eir07hr`: Berapa waktu tempuh dari rumah Ibu/Bapak ke sekolah dengan alat transportasi yan — numeric
+  - `eir07mnt`: Berapa waktu tempuh dari rumah Ibu/Bapak ke sekolah dengan alat transportasi yan — numeric
+  - `eir10`: Apakah Ibu/Bapak juga menjadi anggota/pengurus Komite di sekolah lain? — categorical (1.Ya, 3.Tidak)
+  - `eir02a`: TIPE RESPONDEN — categorical (1.PANEL, 3.BARU)
 
 #### e_ir08.dta
 - **Description**: Survey Data: Module E, Section IR part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2680
+- **Variables**: 9
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `eir08type`: JENIS KELOMPOK / LEMBAGA / PERKUMPULAN / ORGANISASI — string
+  - `eir08`: Selain di komite sekolah, apakah saat ini Ibu/Bapak juga secara aktif terlibat a — categorical (1.Ya, 3.Tidak)
+  - `eir09`: Apakah [...] berada di desa  tempat sekolah berada? — categorical (1.Ya, 3.Tidak)
+  - `eir08tyoth`: JENIS KELOMPOK / LEMBAGA / PERKUMPULAN / ORGANISASI#others — string
 
 #### e_ko.dta
 - **Description**: Survey Data: Module E, Section KO
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 27
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `eko01`: Selama Tahun Pelajaran 2017/2018, apakah Komite Sekolah menerima laporan pelaksa — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `eko06`: Selama Tahun Pelajaran 2017/2018, apakah pihak sekolah melakukan pembangunan ata — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `eko07`: Apakah Komite Sekolah dilibatkan dalam mengawasi pelaksanaan pembangunan/rehabil — categorical (1.Ya, 3.Tidak)
+  - `eko08`: Apakah Komite Sekolah memeriksa laporan keuangan kegiatan pembangunan/rehabilita — categorical (1.Ya, 3.Tidak)
+  - `eko09a`: Kepala Sekolah memberikan laporan keuangan akhir tahun ajaran 2016/2017 pada Kom — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `eko09e`: Kepala Sekolah pernah memberikan penjelasan tentang laporan keuangan tersebut? — categorical (1.Ya, 3.Tidak)
+  - `eko09f`: Komite Sekolah pernah meminta klarifikasi/penjelasan atas laporan keuangan terse — categorical (1.Ya, 3.Tidak)
+  - `eko09g`: Jawaban atas permintaan klarifikasi itu memuaskan Komite Sekolah? — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku)
+  - `eko10`: Apakah Ibu/Bapak secara rutin memeriksa kondisi sekolah? — categorical (1.Ya, 3.Tidak)
+  - `eko11`: Apa saja yang menjadi perhatian Ibu/Bapak dalam memeriksa kondisi sekolah? — string
+  - `eko11oth`: Apa saja yang menjadi perhatian Ibu/Bapak dalam memeriksa kondisi sekolah?#other — string
+  - `eko12`: Dalam satu bulan terakhir, berapa kali Ibu/Bapak datang ke sekolah untuk memerik — numeric
+  - `eko13`: Selama Ibu/Bapak menjabat sebagai Komite Sekolah, apakah perilaku dan kualitas g — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `eko14`: Dalam aspek apa sajakah masalah tersebut terjadi? — string
+  - `eko14oth`: Dalam aspek apa sajakah masalah tersebut terjadi?#others — string
+  - `eko15`: Apakah masalah-masalah tersebut pernah dibahas dalam rapat Komite Sekolah? — categorical (1.Ya, 3.Tidak)
+  - `eko16`: Apakah Ibu/Bapak atau anggota Komite Sekolah yang lain pernah secara langsung me — categorical (1.Ya, 3.Tidak)
+  - `eko17`: Apakah guru yang bersangkutan kemudian memperbaiki diri setelah ditegur? — categorical (1.Ya seterusnya hingga sekarang, 2.Ya pada awalnya, namun kembali seperti dulu, 3.Tidak, 5.Lainnya, 8.Tidak tahu)
+  - `eko17oth`: Apakah guru yang bersangkutan kemudian memperbaiki diri setelah ditegur?#others — string
+  - `eko18`: Apakah masalah guru ini  pernah disampaikan Ibu/Bapak atau anggota Komite Sekola — categorical (1.Ya, 3.Tidak)
+  - `eko19`: Apakah Kepala Sekolah mengambil tindakan untuk menanggapi masalah tersebut? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `eko20`: Secara umum, apakah tindakan Kepala Sekolah dalam menyelesaikan masalah itu cuku — categorical (1.Ya, 3.Tidak)
 
 #### e_ko02.dta
 - **Description**: Survey Data: Module E, Section KO part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 176
+- **Variables**: 8
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `eko02type`: EKO02TYPE — string
+  - `eko02`: EKO02 — categorical (1.Ya, 3.Tidak)
+  - `eko03`: EKO03 — numeric
 
 #### e_lk.dta
 - **Description**: Survey Data: Module E, Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 11
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `elk01cd`: Kode Propinsi — numeric
+  - `elk02cd`: Kode Kabupaten/Kota — numeric
+  - `elk03cd`: Kode Kecamatan — numeric
+  - `elk04cd`: Kode Kel/Desa — numeric
+  - `elk09x`: Telepon — categorical (6. Tidak ada)
+  - `elk10x`: hp — categorical (1. Telepon, 6. Tidak ada)
 
 #### e_pm.dta
 - **Description**: Survey Data: Module E, Section PM
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 8
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `epm01`: Apakah selama ini pihak sekolah memberi kesempatan kepada orang tua siswa untuk — categorical (1.Ya, 3.Tidak)
+  - `epm04`: Apakah orang tua siswa pernah menyampaikan usul, pendapat, keluhan... — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `epm05`: apakah masyarakat selain orang tua siswa  pernah menyampaikan usul, pendapat.. — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
 
 #### e_pr.dta
 - **Description**: Survey Data: Module E, Section PR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 8
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `epr06`: apakah Komite Sekolah telah memberikan hasil dalam pemenuhan kebutuhan sekolah, — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `epr07`: Menurut Ibu/Bapak, hal-hal apa sajakah yang menyebabkan kerja Komite Sekolah bel — string
+  - `epr07oth`: Menurut Ibu/Bapak, hal-hal apa sajakah yang menyebabkan kerja Komite Sekolah bel — string
 
 #### e_pr01.dta
 - **Description**: Survey Data: Module E, Section PR part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1072
+- **Variables**: 11
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `epr01type`: Pihak non sekolah — string
+  - `epr01`: Selama tahun ajaran 2015/2016, apakah Komite Sekolah mengumpulkan sumbangan non- — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `epr02`: Dalam bentuk apakah sumbangan tersebut? — string
+  - `epr02oth`: Dalam bentuk apakah sumbangan tersebut?#others — string
+  - `epr03`: Menurut Ibu/Bapak, berapa besar sumbangan tersebut? — categorical (1.Sangat kecil, 2.Kecil, 3.Besar, 4.Sangat besar)
+  - `epr01tyoth`: Pihal lain di luar sekolah — string
 
 #### e_pu.dta
 - **Description**: Survey Data: Module E, Section PU
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 13
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `epu01a`: Kondisi fisik fasilitas di sekolah ini — categorical (1.Sangat belum memuaskan, 2.Belum memuaskan, 3.Memuaskan, 4.Sangat memuaskan, 8.Tidak tahu)
+  - `epu01b`: Rata-rata hasil belajar/nilai siswa sepanjang Tahun Ajaran 2015/2016 di sekolah — categorical (1.Sangat belum memuaskan, 2.Belum memuaskan, 3.Memuaskan, 4.Sangat memuaskan, 8.Tidak tahu)
+  - `epu01c`: Kualitas dan perilaku guru di sekolah ini — categorical (1.Sangat belum memuaskan, 2.Belum memuaskan, 3.Memuaskan, 4.Sangat memuaskan, 8.Tidak tahu)
+  - `epu01d`: Dukungan orang tua bagi pendidikan siswa di sekolah ini — categorical (1.Sangat belum memuaskan, 2.Belum memuaskan, 3.Memuaskan, 4.Sangat memuaskan, 8.Tidak tahu)
+  - `epu01e`: Dukungan masyarakat sekitar bagi sekolah ini — categorical (1.Sangat belum memuaskan, 2.Belum memuaskan, 3.Memuaskan, 4.Sangat memuaskan, 8.Tidak tahu)
+  - `epu01f`: Dukungan Dinas Pendidikan Kabupaten/Kota/Kecamatan bagi sekolah ini — categorical (1.Sangat belum memuaskan, 2.Belum memuaskan, 3.Memuaskan, 4.Sangat memuaskan, 8.Tidak tahu)
+  - `epu02`: Para orang tua/wali murid mengeluarkan biaya pendidikan anak yang harus dibayark — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `epu03`: Bagaimanakah perbandingan biaya yang harus dikeluarkan oleh para orang tua murid — categorical (1.      Tidak sebanding dengan kualitasnya, biaya terlalu murah, 2.      Sebanding dengan kualitasnya, 3.      Tidak sebanding dengan kualitasnya, biaya terlalu mahal, 8.Tidak tahu)
 
 #### e_ra.dta
 - **Description**: Survey Data: Module E, Section RA
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 11
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `era01`: Apakah Ibu/Bapak diundang/diajak ikut dalam pertemuan resmi atau rapat penyusuna — categorical (1.Ya, 3.Tidak)
+  - `era02`: Apakah Ibu/Bapak hadir dalam rapat penyusunan tersebut? — categorical (1.Ya, 3.Tidak)
+  - `era06a`: Peserta rapat diberi kesempatan untuk memberikan usulan/masukan atas RAPBS/RKAS — categorical (1.Ya, 3.Tidak)
+  - `era06b`: Ada usulan yang muncul dari peserta rapat — categorical (1.Ya, 3.Tidak)
+  - `era06c`: Ada usulan yang diterima dan dimasukkan ke dalam RAPBS/RKAS 2016/2017? — categorical (1.Ya, 3.Tidak)
+  - `era07`: Apakah Komite Sekolah dimintai persetujuan oleh Kepala Sekolah sebelum RAPBS/RKA — categorical (1.Ya, 3.Tidak)
 
 #### e_rk.dta
 - **Description**: Survey Data: Module E, Section RK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 15
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `erk01`: apakah Ibu/Bapak melakukan pertemuan dengan Kepala Sekolah untuk membahas masala — categorical (1.Ya, 3.Tidak)
+  - `erk02`: Berapa kali pertemuan tersebut diadakan? — numeric
+  - `erk03`: Apakah Ibu/Bapak melakukan pertemuan untuk membahas masalah sekolah — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `erk04`: Berapa kali pertemuan tanpa orang tua/wali siswa tersebut diadakan? — numeric
+  - `erk05`: Atas inisiatif siapa pertemuan tanpa orang tua siswa tersebut diadakan? — categorical (1.Semuanya kepala sekolah, 2.Semuanya komite sekolah, 3.Sebagian kepala sekolah,sebagian komite sekolah)
+  - `erk05oth`: Atas inisiatif siapa pertemuan tanpa orang tua siswa tersebut diadakan?#others — string
+  - `erk06a`: Peserta pertemuan diberi kesempatan untuk memberikan usulan/masukan — categorical (1.Ya, 3.Tidak)
+  - `erk06b`: Ada usulan yang muncul dari peserta pertemuan — categorical (1.Ya, 3.Tidak)
+  - `erk06c`: Ada usulan yang dijalankan oleh Kepala Sekolah? — categorical (1.Ya, 3.Tidak)
+  - `erk07`: Apakah hasil-hasil rapat tersebut dicatat? — categorical (1.Ya, 3.Tidak)
 
 #### e_ro.dta
 - **Description**: Survey Data: Module E, Section RO
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 10
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ero01`: Apakah Ibu/Bapak pernah mengadakan pertemuan dengan Kepala Sekolah, pengurus Kom — categorical (1.Ya, 3.Tidak)
+  - `ero02`: Berapa kali pertemuan tersebut diadakan? — numeric
+  - `ero03`: Atas inisiatif siapa pertemuan tersebut diadakan? — categorical (1.Semuanya kepala sekolah, 2.Semuanya komite sekolah, 3.Sebagian kepala sekolah,sebagian komite sekolah, 5.Lainnya)
+  - `ero03oth`: Atas inisiatif siapa pertemuan tersebut diadakan?#others — string
+  - `ero06`: Apakah hasil-hasil rapat tersebut dicatat? — categorical (1.Ya, 3.Tidak)
 
 #### e_ro04.dta
 - **Description**: Survey Data: Module E, Section RO part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2941
+- **Variables**: 8
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ero04type`: Hal-hal yang di bahas selama pertemuan — string
+  - `ero04`: Apakah [...] pernah dibahas? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `ero04tyoth`: Apakah [...] pernah dibahas?#others — string
 
 #### e_ro05.dta
 - **Description**: Survey Data: Module E, Section RO part 3
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 496
+- **Variables**: 7
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ero05type`: Hal-hal yang dilakukan selama pertemuan — string
+  - `ero05`: Dalam pertemuan tersebut, apakah [...]? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
 
 #### e_rt.dta
 - **Description**: Survey Data: Module E, Section RT
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 8
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `ert01`: Apakah Ibu/Bapak mengadakan pertemuan hanya dengan orang tua/wali siswa saja... — categorical (1.Ya, 3.Tidak)
+  - `ert02`: Berapa kali pertemuan tersebut diadakan? — numeric
+  - `ert03`: Apakah hasil-hasil pertemuan tersebut dicatat? — categorical (1.Ya, 3.Tidak)
 
 #### e_uc.dta
 - **Description**: Survey Data: Module E, Section UC
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 268
+- **Variables**: 34
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `eea`: Village ID — string
+  - `escid`: School ID — string
+  - `etipe`: Tipe responden — categorical (1.PANEL, 3.BARU)
+  - `euc01`: Apakah Ibu/Bapak pernah mendengar program KIAT Guru di [NAMA SEKOLAH SAMPEL]? — categorical (1.Ya, 3.Tidak)
+  - `euc02`: Apakah Program KIAT Guru dilaksanakan di [NAMA SEKOLAH SAMPEL]? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `euc03`: Apakah Ibu/Bapak mengetahui tentang adanya pembentukan KPL pada beberapa bulan y — categorical (1.Ya, 3.Tidak)
+  - `euc04`: Apakah Ibu/Bapak atau anggota Komite Sekolah lainnya mengetahui adanya KPL? — categorical (1.Ya, 3.Tidak)
+  - `euc05`: Pada Tahun Pelajaran 2017/2018, apakah Komite Sekolah pernah mengadakan pertemua — categorical (1.Ya, 3.Tidak)
+  - `euc06x`: Berapa kali pertemuan antara Komite Sekolah dengan KPL telah diadakan selama Tah — categorical (1.Ya, 8.0)
+  - `euc06`: Berapa kali pertemuan antara Komite Sekolah dengan KPL telah diadakan selama Tah — numeric
+  - `euc07`: Apakah Ibu/Bapak pernah hadir pada Pertemuan Bulanan yang diselenggarakan oleh K — categorical (1.Ya, 3.Tidak)
+  - `euc08x`: Berapa kali Ibu/Bapak hadir pada Pertemuan Bulanan yang diselenggarakan oleh KPL — categorical (1.Ya)
+  - `euc08`: Berapa kali Ibu/Bapak hadir pada Pertemuan Bulanan yang diselenggarakan oleh KPL — numeric
+  - `euc09`: Pernakah ada konflik atau perbedaan pendapat antara Komite Sekolah dengan Kelomp — categorical (1.Tidak pernah, 2.Jarang, 3.Sering, 4.Selalu, 8.TIDAK TAHU)
+  - `euc10`: Menurut Ibu/Bapak, apakah dibentuknya Kelompok Pengguna Layanan memperbaiki/meni — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `euc11`: Menurut Ibu/Bapak, apakah dibentuknya Kelompok Pengguna Layanan memperbaiki/meni — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `euc12`: Menurut Ibu/Bapak, seberapa baik Kelompok Pengguna Layanan menjalankan fungsi da — categorical (1.Kurang baik, 2.Cukup baik, 3.Baik, 4.Sangat baik, 8.TIDAK TAHU)
+  - `euc13`: Menurut Ibu/Bapak, apakah Komite Sekolah juga dapat melakukan peran Kelompok Pen — categorical (1.Ya,pasti bisa, 2.Ya,Dalam kondisi tertentu, 3.Mungkin tidak bisa, 4.Tidak bisa sama sekali, 8.TIDAK TAHU)
+  - `euc14`: Menurut Ibu/Bapak, seberapa baik kerjasama dan koordinasi antara Komite Sekolah — numeric
+  - `euc15`: Menurut Ibu/Bapak, meningkatnya kehadiran guru saat ini merupakan hasil dari Eva — numeric
+  - `euc16`: Menurut Ibu/Bapak, meningkatnya kualitas mengajar guru saat ini merupakan hasil — numeric
+  - `euc17`: Menurut Ibu/Bapak, meningkatnya hasil belajar siswa saat ini merupakan hasil dar — numeric
+  - `euc18`: Menurut Ibu/Bapak, apakah kinerja Kepala Sekolah menjadi lebih baik sejak dibent — categorical (1.Ya,sangat lebih baik, 2.Ya,sedikit lebih baik, 3.Tidak, 8.      TIDAK TAHU)
+  - `euc19`: Menurut Ibu/Bapak, apakah kinerja Guru menjadi lebih baik sejak dibentuknya Kelo — categorical (1.Ya,sangat lebih baik, 2.Ya,sedikit lebih baik, 3.Tidak, 8.      TIDAK TAHU)
+  - `euc20`: Menurut Ibu/Bapak, apakah kinerja Komite Sekolah menjadi lebih baik sejak dibent — categorical (1.Ya,sangat lebih baik, 2.Ya,sedikit lebih baik, 3.Tidak, 8.      TIDAK TAHU)
+  - `euc21`: Menurut Ibu/Bapak, apakah keterlibatan Orang Tua menjadi lebih baik sejak dibent — categorical (1.Ya,sangat lebih baik, 2.Ya,sedikit lebih baik, 3.Tidak, 8.      TIDAK TAHU)
+  - `euc22`: Pengaruh KPL terhadap hubungan kerjasama antara Kepala Sekolah dan Orang Tua sis — categorical (1.Sangat Memburuk, 2.Memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `euc23`: Pengaruh KPL terhadap hubungan kerjasama antara Kepala Sekolah dan Guru? — categorical (1.Sangat Memburuk, 2.Memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `euc24`: Pengaruh KPL terhadap hubungan kerjasama antara Orang Tua dan Guru? — categorical (1.Sangat Memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `euc25`: Pengaruh KPL terhadap hubungan kerjasama antara Komite Sekolah dengan Orang Tua? — categorical (1.Sangat Memburuk, 2.Memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `euc26`: Pengaruh KPL terhadap hubungan kerjasama antara Komite Sekolah dengan Kepala Sek — categorical (1.Sangat Memburuk, 2.Memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
+  - `euc27`: Pengaruh KPL terhadap hubungan kerjasama antara Komite Sekolah dengan Guru? — categorical (1.Sangat Memburuk, 2.Memburuk, 3.Tidak ada perubahan, 4.Agak membaik, 5.Sangat Membaik, 8.TIDAK TAHU)
 
----
 
 ### Module F: Data and Observation (Buku F)
 
 #### f_cov.dta
 - **Description**: Survey Data: Module F, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 43
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fcov01a`: Status sekolah — categorical (1.Negeri, 3.Swasta)
+  - `fcov02a1`: Kode Pewawancara — string
+  - `fcov02b1`: Kode Editor — string
+  - `fcov02c1`: Code Supervisor — string
+  - `ftk`: Total Kunjungan — numeric
+  - `fcov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `fcov03b_1`: Bulan Kunjungan 1 — numeric
+  - `fcov03c_1`: Tahun Kunjungan 1 — numeric
+  - `fcov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `fcov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `fcov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `fcov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `fcov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `fcov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (1. Tidak ada di tempat / Tidak ditemukan, 2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `fcov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `fcov03b_2`: Bulan Kunjungan 2 — numeric
+  - `fcov03c_2`: Tahun Kunjungan 2 — numeric
+  - `fcov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `fcov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `fcov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `fcov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `fcov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `fcov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (1. Tidak ada di tempat / Tidak ditemukan)
+  - `fcov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `fcov03b_3`: Bulan Kunjungan 3 — numeric
+  - `fcov03c_3`: Tahun Kunjungan 3 — numeric
+  - `fcov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `fcov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `fcov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `fcov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `fcov05_3`: Hasil kunjungan 3 — categorical (1. Selesai)
+  - `fcov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (no labels)
+  - `fcov06c`: Consent Respondent — categorical (1.Ya, 3.Tidak)
+  - `fcov07a`: Observasi oleh Supervisor — categorical (1.Ya, 3.Tidak)
+  - `fcov07b`: Verifikasi oleh Supervisor — categorical (1.Ya, 3.Tidak)
+  - `fcov08`: Pemeriksaan oleh Supervisor — categorical (1.Diperiksa Tanpa Kesalahan, 2.Diperiksa dan dikoreksi, 3.Tidak diperiksa,__)
+  - `fcov08_ot`: Lainnya,___ — string
+  - `fcov09`: Pemeriksaan oleh Editor — categorical (1.Data dientri, tanpa kesalahan, 2.Data dientri dan dikoreksi)
+  - `fcov09_ot`: Lainnya,___ — string
 
 #### f_cp.dta
 - **Description**: Survey Data: Module F, Section CP part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 19
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fnote1`: Interview note — string
+  - `fnote2`: Interview note — string
+  - `fnote3`: Interview note — string
+  - `fnote4`: Interview note — string
+  - `fnote5`: Interview note — string
+  - `fnote6`: Interview note — string
+  - `fnote7`: Interview note — string
+  - `fnote8`: Interview note — string
+  - `fnote9`: Interview note — string
+  - `fnote10`: Interview note — string
+  - `fnote11`: Interview note — string
+  - `fnote12`: Interview note — string
+  - `fnote13`: Interview note — string
+  - `fnote14`: Interview note — string
+  - `fnote15`: Interview note — string
 
 #### f_cp01.dta
 - **Description**: Survey Data: Module F, Section CP part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 14
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fcp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (01. Indonesia)
+  - `fcp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#others — string
+  - `fcp02`: Bahasa lain apa yang digunakan? — string
+  - `fcp02oth`: Bahasa lain apa yang digunakan?#others — string
+  - `fcp03`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `fcp03oth`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `fcp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik)
+  - `fcp05`: Apakah setelah tiba di sekolah, enumerator masih harus menunggu sampai kegiatan — categorical (1.Ya, 3.Tidak)
+  - `fcp06`: Berapa lama enumerator harus menunggu sampai kegiatan belajar mengajar berlangsu — numeric
+  - `fcp07`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
 
 #### f_fp.dta
 - **Description**: Survey Data: Module F, Section FP
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 3510
+- **Variables**: 10
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `ffp01type`: Jenis Fasilitas Pendukung — string
+  - `ffp01`: Ketersediaan Fasilitas — categorical (1.Ya, 3.Tidak)
+  - `ffp02`: Kecukupan fasilitas — categorical (1.Mencukupi, 3.Tidak mencukupi)
+  - `ffp03`: Berapa jumlah ? — numeric
+  - `ffp04`: Bagaimanakah kondisi* fasilitas — categorical (1.Sangat tidak layak/memadai, 2.Tidak layak/memadai, 3.Kurang layak/memadai,  4.Layak/memadai, 5.Sangat layak/memadai)
+  - `ffp01tyoth`: Jenis Fasilitas Pendukung Lainnya — string
 
 #### f_ft.dta
 - **Description**: Survey Data: Module F, Section FT
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2160
+- **Variables**: 9
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fft01type`: Jenis Fasilitas Teknis — string
+  - `fft01`: Ketersediaan Fasilitas — categorical (1.Ya, 3.Tidak)
+  - `fft02`: Kecukupan Fasilitas — categorical (1.Mencukupi, 3.Tidak mencukupi)
+  - `fft03`: Jumlah Fasilitas — numeric
+  - `fft04`: Kondisi Fasilitas — categorical (1.Sangat tidak layak/memadai, 2.Tidak layak/memadai, 3.Kurang layak/memadai,  4.Layak/memadai, 5.Sangat layak/memadai)
 
 #### f_fti.dta
 - **Description**: Survey Data: Module F, Section FTI
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 810
+- **Variables**: 9
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `ffti01type`: Buku yang dimiliki oleh sekolah (perkiraan responden) — string
+  - `ffti01`: Ketersediaan Fasilitas — categorical (1.Ya, 3.Tidak)
+  - `ffti02`: Kecukupan Fasilitas — categorical (1.Mencukupi, 3.Tidak mencukupi)
+  - `ffti03`: Jumlah Fasilitas — string
+  - `ffti04`: Kondisi Fasilitas — categorical (no labels)
 
 #### f_ftj.dta
 - **Description**: Survey Data: Module F, Section FTJ
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2700
+- **Variables**: 10
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fftj01type`: Jenis Fasilitas Teknis — string
+  - `fftj01`: Ketersediaan Fasilitas — categorical (1.Ya, 3.Tidak)
+  - `fftj02`: Kecukupan Fasilitas — categorical (1.Mencukupi, 3.Tidak mencukupi)
+  - `fftj03`: Jumlah Fasilitas — numeric
+  - `fftj04`: Kondisi Fasilitas — categorical (1.Sangat tidak layak/memadai, 2.Tidak layak/memadai, 3.Kurang layak/memadai,  4.Layak/memadai, 5.Sangat layak/memadai, 9.Missing)
+  - `fft01tyoth`: Jenis Fasiltas Lainnya — string
 
 #### f_gd.dta
 - **Description**: Survey Data: Module F, Section GD
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2704
+- **Variables**: 15
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `teacherid_new`: Teacher ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fgd01`: Sequence Teacher(TeacherID) — numeric
+  - `fgd02a`: ID Guru — string
+  - `fgd03a`: Apakah guru masih mengajar — categorical (1.Ya, 3.Tidak, 5.Guru baru)
+  - `fgd03`: Mata Pelajaran apa yang diajarkan  Guru [...]? — string
+  - `fgd03oth`: Mata Pelajaran apa yang diajarkan  Guru [...]?#others — string
+  - `fgd04`: Apakah Guru [...] Dijadwalkan Hadir di Sekolah hari ini? — categorical (1.Ya, 2.Ya,disekolah filial, 3.Tidak)
+  - `fgd05`: Apakah Guru [...] Dijadwalkan Mengajar hari ini? — categorical (1.Ya, 3.Tidak)
+  - `fgd06`: Di Kelas berapa saja Guru [...] mengajar hari ini? — string
+  - `fgd07`: Selain sebagai Guru apa Peran Tambahan Guru [â€¦] di Sekolah — string
+  - `fgd07oth`: Selain sebagai Guru apa Peran Tambahan Guru [â€¦] di Sekolah#others — string
 
 #### f_gd8.dta
 - **Description**: Survey Data: Module F, Section GD part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 10
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fgd08`: PEWAWANCARA PERIKSA TABEL 2.1 KOLOM GD.3 — categorical (1.Ya, 3.Tidak)
+  - `fgd09`: Apa posisi/jabatan dari orang lain selain guru tersebut? — string
+  - `fgd09oth`: Apa posisi/jabatan dari orang lain selain guru tersebut?#others — string
+  - `fgd10`: Apakah orang lain tersebut memiliki jadwal mengajar yang tetap dalam semester in — categorical (1.Ya, 3.Tidak)
+  - `fgd11`: Berapa sering orang lain tersebut mengajar di kelas dalam semester ini? — string
+  - `fgd110th`: Berapa sering orang lain tersebut mengajar di kelas dalam semester ini?#others — string
 
 #### f_gh.dta
 - **Description**: Survey Data: Module F, Section GH
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2294
+- **Variables**: 25
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fghno`: Sequence — numeric
+  - `fgh01`: No Urut Guru — numeric
+  - `fgh03`: Apakah Guru dijadwalkan mengajar saat jam pengamatan? — categorical (1.Ya, 3.Tidak)
+  - `fgh04`: Lokasi Kegiatan Guru? — categorical (1.Di dalam ruang kelas, 2.Diluar ruang kelas, 3.Di luar sekolah)
+  - `fgh05`: Apa Aktivitas Guru? — categorical (1.Mengajar, 2.Kegiatan akademis lain, 3.Kegiatan administratif terkait sekolah, 4.istiahat, 5.Lainnya)
+  - `fgh05oth`: Apa Aktivitas Guru?#others — string
+  - `fgh061`: Apa Alasan Tidak di Sekolah? — categorical (01.Melakukan tugas terkait  tugas sekolah, 02.Melakukan tugas tidak terkait sekolah, 03. Sakit, 04. Merawat anggota keluarga yang sakit, 05. Menempuh pendidikan/kuliah, 06. Diperkirakan datang terlambat, 07. Jam mengajarnya belum mulai, 08.Pulang lebih cepat, 09.Jam mengajar sudah selesai, 10.Cuti, 95.Lainnya_________, 98. TIDAK TAHU)
+  - `fgh061oth`: Apa Alasan Tidak di Sekolah?#others — string
+  - `fgh062`: Apa Alasan Tidak di Sekolah? — categorical (01.Melakukan tugas terkait  tugas sekolah, 03.Sakit, 04.Merawat anggota keluarga yang sakit, 06.Diperkirakan datang terlambat, 95.Lainnya_________, 96.TB, 98. TIDAK TAHU)
+  - `fgh062oth`: Apa Alasan Tidak di Sekolah?#others — string
+  - `fgh071`: Kode Penjelasan Jawaban GH.6 — numeric
+  - `fgh071oth`: Kode Penjelasan Jawaban GH.6#others — string
+  - `fgh072`: Kode Penjelasan Jawaban GH.6 — numeric
+  - `fgh072oth`: Kode Penjelasan Jawaban GH.6#others — string
+  - `fgh081`: Dimanakah lokasi [GH.7]? — categorical (1. Desa yang sama dengan lokasi sekolah, 2. Desa berbeda dengan lokasi sekolah, ?, 3. Kecamatan berbeda dengan lokasi  ?, 4. Kabupaten berbeda dengan lokasi ?, 5. Provinsi lain, sebutkan_____________, 6. Negara lain, sebutkan______________, 96. TIDAK BERLAKU, 98. TIDAK TAHU)
+  - `fgh081oth`: Dimanakah lokasi [GH.7]?#others — string
+  - `fgh082`: Dimanakah lokasi [GH.7]? — categorical (1. Desa yang sama dengan lokasi sekolah, 2. Desa berbeda dengan lokasi sekolah, ?, 3. Kecamatan berbeda dengan lokasi  ?, 4. Kabupaten berbeda dengan lokasi ?, 5. Provinsi lain, sebutkan_____________, 6. Negara lain, sebutkan______________, 96. TIDAK BERLAKU, 98. TIDAK TAHU)
+  - `fgh082oth`: Dimanakah lokasi [GH.7]?#others — string
+  - `fgh091`: Adakah dokumen pendukung ketidakhadiran yang diberikan kepada Kepala Sekolah unt — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku)
+  - `fgh092`: Adakah dokumen pendukung ketidakhadiran yang diberikan kepada Kepala Sekolah unt — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku, 8.Tidak tahu)
+  - `fgh10`: Berapa Total Hari Guru Tidak Hadir sejak hari terakhir Guru hadir di sekolah? — numeric
 
 #### f_jm.dta
 - **Description**: Survey Data: Module F, Section JM
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1837
+- **Variables**: 14
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fjmno`: Sequence — numeric
+  - `fjm01`: Rombel — string
+  - `fjm02a`: Jumlah Murid laki-laki yang Terdaftar — numeric
+  - `fjm02b`: Jumlah Murid perempuan yang Terdaftar — numeric
+  - `fjm02c`: Jumlah Total Murid yang Terdaftar — numeric
+  - `fjm03a`: Jumlah Murid laki-laki yang Tidak Hadir — numeric
+  - `fjm03b`: Jumlah Murid perempuan yang Tidak Hadir — numeric
+  - `fjm03c`: Jumlah Total Murid yang Tidak Hadir — numeric
+  - `fjm04`: Alasan Terbanyak Ketidakhadiran Murid — categorical (01.     Sakit, 02.     Ikut membantu orang tua mencari nafkah, 03.     Menjaga rumah, 04.     Ikut orang tua dalam acara keluarga, 05.     Pindah tempat tinggal untuk sementara waktu, 95.Lainnya, 96.Semua murid hadir, 98.Tidak ada informasi)
+  - `fjm04oth`: Alasan Terbanyak Ketidakhadiran Murid #others — string
 
 #### f_lk.dta
 - **Description**: Survey Data: Module F, Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 11
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `flk01cd`: Kode Propinsi — numeric
+  - `flk02cd`: Kode Kabupaten/Kota — numeric
+  - `flk03cd`: Kode Kecamatan — numeric
+  - `flk04cd`: Kode Kel/Desa — numeric
+  - `flk08x`: Telepon — categorical (1. Telepon, 6. Tidak ada)
+  - `flk09x`: hp — categorical (1. Telepon, 6. Tidak ada)
+  - `flk10`: npsn — string
 
 #### f_ok.dta
 - **Description**: Survey Data: Module F, Section OK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 43
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fok01a`: JAM MULAI MELAKUKAN OBSERVASI KELAS#jam — categorical (7, 8, 9, 10, 12)
+  - `fok01b`: JAM MULAI MELAKUKAN OBSERVASI KELAS#menit — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 55, 56, 57, 58)
+  - `frbrow`: Jumlah baris terisi seksi RB — numeric
+  - `fok02_a`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_b`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_c`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_d`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_e`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_f`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_g`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_h`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_i`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_j`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_k`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_l`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_m`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok02_n`: Catatan mengenai kegiatan murid saat tidak ada guru di kelas — string
+  - `fok03a`: JAM SELESAI MELAKUKAN OBSERVASI KELAS#jam — categorical (7, 8, 9, 10, 13)
+  - `fok03b`: JAM SELESAI MELAKUKAN OBSERVASI KELAS#menit — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+  - `fgd00`: SIAPAKAH YANG MENJADI RESPONDEN DALAM MELENGKAPI TABEL 2.1? — string
+  - `fgd00oth`: SIAPAKAH YANG MENJADI RESPONDEN DALAM MELENGKAPI TABEL 2.1?#others — string
+  - `fgdrow`: Jumlah baris terisi pada seksi GD — numeric
+  - `fog1a`: JAM MULAI MELAKUKAN OBSERVASI GURU pada tabel 2.2#jam — categorical (7, 8, 9, 10, 13)
+  - `fog1b`: JAM MULAI MELAKUKAN OBSERVASI GURU pada tabel 2.2#menit — categorical (0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 52, 53, 54, 55, 57, 58, 59)
+  - `fghrow`: Jumlah baris yang terisi pada seksi GH — numeric
+  - `fog2a`: JAM SELESAI MELAKUKAN OBSERVASI GURU#jam — categorical (7, 8, 9, 10, 11, 13)
+  - `fog2b`: JAM SELESAI MELAKUKAN OBSERVASI GURU#menit — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+  - `fsg00`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 2.4 — string
+  - `fsg00oth`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 2.4#others — string
+  - `fsg00a`: Apakah guru terdaftar di preprinted guru — categorical (1.Ya, 3.Tidak)
+  - `fsgrow`: Jumlah baris terisi pada tabel 2.4 (SG) — numeric
+  - `fpg00`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 2.5 — string
+  - `fpg00oth`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 2.5#others — string
+  - `fpgrow`: Jumlah baris terisi pada btabel 2.5(PG) — numeric
+  - `fjm00`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 3.1 — string
+  - `fjm00oth`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 3.1#others — string
+  - `fjmrow`: Jumlah Baris terisi pada tabel 3.1(JM) — numeric
+  - `fft00`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 3.2 — string
+  - `fft00oth`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 3.2#others — string
 
 #### f_pg.dta
 - **Description**: Survey Data: Module F, Section PG
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2406
+- **Variables**: 20
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fpgno`: Sequence — numeric
+  - `fpg01`: Sequence Teacher(TeacherID) — numeric
+  - `fpg03`: Status Kepegawaian Guru — categorical (01 .Guru Tetap (PNS/CPNS), 02.Guru Tetap Yayasan, 03.Guru Kontrak Provinsi, 04.Guru Kontrak Kabupaten, 05.Guru Honorer Sekolah, 06.Guru Tidak Tetap Yayasan, 07.Guru Honorer Desa, 08.Guru Honorer Masyarakat, 10.Guru Garda depan, 11.Guru honor perusahaan, 12.Guru honor program GSC, 95.Lainnya (sebutkan),_______)
+  - `fpg03oth`: Status Kepegawaian Guru#others — string
+  - `fpg04`: Golongan PNS — string
+  - `fpg05a`: NUPTK Guru — string
+  - `fpg05b`: NUPTK Guru — string
+  - `fpg05c`: NUPTK Guru — string
+  - `fpg05d`: NUPTK Guru — string
+  - `fpg05e`: NUPTK Guru — string
+  - `fpg05f`: NUPTK Guru — string
+  - `fpg06`: Status Sertifikasi — categorical (1.Sudah sertifikasi, 3.Belum sertifikasi)
+  - `fpg07`: Apakah Guru Menerima Tunjangan Profesi Tahun 2016? — categorical (1.Menerima, 3.Tidak menerima)
+  - `fpg08`: Apakah Guru Menerima Tunjangan Khusus Tahun 2016 — categorical (1.Menerima, 3.Tidak menerima, 8.Tidak tahu)
+  - `fpg09`: Apakah Guru Menerima Tunjangan Tambahan Penghasilan  dari APBD pada tahun 2016? — categorical (1.Menerima, 3.Tidak menerima)
+  - `fpg05x`: Kepemilikan NUPTK — categorical (1.Punya NUPTK, 3.Tidak Punya NUPTK, 8.Lupa No NUPTK)
 
 #### f_rb.dta
 - **Description**: Survey Data: Module F, Section RB
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 1722
+- **Variables**: 14
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `frb0no`: Sequence — numeric
+  - `frb01`: Tulis Semua Rombongan Belajar — string
+  - `frb02`: Apakah Ada Guru di Kelas? — categorical (1.Ya, 3.Tidak, 6.Rombel Sekolah Filial, 7.Kelas Petang)
+  - `frb03id`: Siapa Nama Guru yang Sedang Berada di Kelas?#IDGuru — numeric
+  - `frb04`: Apakah Kelas digabung dengan Kelas/ Rombel lain? — categorical (1.Ya, 3.Tidak, 9.Missing)
+  - `frb05`: Apakah aktivitas murid saat Observasi dilakukan? — categorical (1.Sesi belajar, 2.Kerja kelompok, 3.Kerja individual, 4.Ujian, 5.Tidak ada aktivitas, 6.Seluruh murid di rombongan, 7.Rombongan belajar ini tidak terjadwal, 9.Missing)
+  - `frb06`: Berapakah Jumlah Murid di Rombel ini Saat Observasi? — numeric
+  - `frb07x`: Apakah Guru Kembali Sebelum Akhir Observasi?#option — categorical (1.Ya, 3.Tidak, 6.Tidak berlaku, 9.Missing)
+  - `frb07id`: Apakah Guru Kembali Sebelum Akhir Observasi?#IDGuru — numeric
+  - `frb08id`: Siapakah Guru yang dijadwalkan mengajar di Rombongan Belajar tesebut#IDGuru — numeric
 
 #### f_sg.dta
 - **Description**: Survey Data: Module F, Section SG
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 394
+- **Variables**: 15
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fsgno`: Sequence — numeric
+  - `fsg01`: Sequence Teacher(TeacherID) — numeric
+  - `fsg03`: Usia (Tahun) — numeric
+  - `fsg04`: Jenis Kelamin — categorical (1.Laki-laki, 3.Perempuan)
+  - `fsg05`: Status Perkawinan — categorical (1.Belum Menikah, 2. Menikah)
+  - `fsg06`: Pendidikan Tertinggi — categorical (1.Di bawah SLTA/MA, 2.Tamat SLTA/MA, 3.Diploma 1 (D1), 4.Diploma 2 (D2), 5.Diploma 3 (D3), 6.Strata satu (S1), 7.Strata dua (S2))
+  - `fsg07`: Jurusan Pendidikan — categorical (1.Jurusan pendidikan, 3.Bukan jurusan pendidikan)
+  - `fsg08`: Dimana Guru biasanya tinggal dalam 6 bulan terakhir? — categorical (1. Desa yang sama dengan lokasi sekolah, 2. Desa berbeda dengan lokasi sekolah, ?, 3. Kecamatan berbeda dengan lokasi  ?, 5. Provinsi lain, sebutkan_____________)
+  - `fsg08oth`: Dimana Guru biasanya tinggal dalam 6 bulan terakhir?#others — string
+  - `fsg09`: Jarak tempuh [SG.8] ke sekolah (km) — numeric
+  - `fsg10`: Waktu tempuh [SG.8] ke sekolah (menit) — numeric
 
 #### f_un.dta
 - **Description**: Survey Data: Module F, Section UN
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 16
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `fwilcah`: Village ID — string
+  - `fid`: SchoolID (Sequence) — string
+  - `fun00`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 3.2 — string
+  - `fun00oth`: PEWAWANCARA PERIKSA SIAPA RESPONDEN UNTUK MENGISI TABEL 3.2#Others — string
+  - `fun01a`: Berapa jumlah murid laki-laki di kelas 6 pada tahun ajaran 2016/2017? — numeric
+  - `fun01b`: Berapa jumlah murid perempuan di kelas 6 pada tahun ajaran 2016/2017? — numeric
+  - `fun01c`: Berapa jumlah total murid di kelas 6 pada tahun ajaran 2016/2017? — numeric
+  - `fun02a`: Berapa rata-rata Nilai Bahasa Indonesia yang dicapai oleh murid di sekolah ini p — numeric
+  - `fun02b`: Berapa rata-rata Nilai Matematika yang dicapai oleh murid di sekolah ini pada Uj — numeric
+  - `fun02c`: Berapa rata-rata Nilai IPA yang dicapai oleh murid di sekolah ini pada Ujian Sek — numeric
+  - `fun02d`: Berapa Total rata-rata tiga mata pelajaran di sekolah ini pada Ujian Sekolah 201 — numeric
+  - `fun03a`: Berapa jumlah murid laki-laki lulus sekolah pada tahun ajaran 2016/2017? — numeric
+  - `fun03b`: Berapa jumlah murid perempuan lulus sekolah pada tahun ajaran 2016/2017? — numeric
+  - `fun03c`: Berapa jumlah total murid lulus sekolah pada tahun ajaran 2016/2017? — numeric
 
----
 
 ### Module H: Student Information (Buku H)
 
 #### h_cov.dta
 - **Description**: Survey Data: Module H (Student Information), Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 270
+- **Variables**: 5
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `hea`: Village ID — string
+  - `hscid`: School ID — string
+  - `hdrow`: Jumlah baris terisi pada daftar sekolah — numeric
 
 #### h_data.dta
 - **Description**: Survey Data: Module H (Student Information) Data
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 34197
+- **Variables**: 17
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `studentid_new`: New student ID — string
+  - `villageid_new`: Village ID — string
+  - `hea`: Village ID — string
+  - `hscid`: School ID — string
+  - `hno`: Student ID — numeric
+  - `hb1`: Apakah anak masih bersekolah — categorical (1.Ya, 3.Tidak, 5.Siswa baru)
+  - `hsex`: Jenis kelamin — categorical (1.Laki-laki, 3.Perempuan)
+  - `hcdy`: Tanggal lahir — numeric
+  - `hcmth`: Bulan lahir — numeric
+  - `hcyr`: Tahun lahir — numeric
+  - `hfedu`: Pendidikan Ayah — categorical (0.Tidak sekolah, 1.SD, 2.SMP, 3.SMA/SMK, 4.D1/D2/D3, 5.D4/S1, 6.S2/S3, 8.Tidak tahu, 9.Missing)
+  - `hmedu`: Pendidikan Ibu — categorical (0.Tidak sekolah, 1.SD, 2.SMP, 3.SMA/SMK, 4.D1/D2/D3, 5.D4/S1, 6.S2/S3, 8.Tidak tahu, 9.Missing)
+  - `hkelas`: Kelas baseline — string
+  - `hkelasz`: Kelas endline — string
+  - `hidtch`: ID guru yang mengajar — numeric
+  - `hpaud`: Pernah sekolah DI PAUD — categorical (1.Ya, 3.Tidak, 9.Missing)
 
----
 
 ### Module J: Individual Test (Buku J)
 
 #### j_cov.dta
 - **Description**: Survey Data: Module J (Individual Test), Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 10950
+- **Variables**: 30
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `jea`: Village ID — string
+  - `jscid`: ID Sekolah — string
+  - `jstdid`: ID anak — string
+  - `jcov01a`: Tanggal penilaian#tanggal — numeric
+  - `jcov01b`: Tanggal penilaian#bulan — numeric
+  - `jcov01c`: Tanggal penilaian#tahun — numeric
+  - `jcov03a`: TeacherID — numeric
+  - `jcov04b`: Kode PENILAI — string
+  - `jcov05a`: Apakah Anak di tes? — categorical (1.Dites, 2.Dites ada ketereangan anak ABK, 3.Tidak di tes)
+  - `jcov06`: Kelas — numeric
+  - `jcov07`: Tinggal bersama — string
+  - `jcov07oth`: Tinggal bersama#others — string
+  - `jcov08`: Belajar bersama — string
+  - `jcov08oth`: Belajar bersama#others — string
+  - `jcov09`: Bahasa yang digunakan saat belajar di rumah — string
+  - `jcov09oth`: Bahasa yang digunakan saat belajar di rumah#others — string
+  - `jcov10a`: Jam mulai soal bahasa — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0)
+  - `jcov10b`: Menit mulai soal bahasa — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0)
+  - `jcov10c`: Jam akhir soal bahasa — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 99.Missing)
+  - `jcov10d`: Menit akhir soal bahasa — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 99.Missing)
+  - `jcov11a`: Jam mulai soal matematika — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 99.Missing)
+  - `jcov11b`: Menit mulai soal matematika — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 99.Missing)
+  - `jcov11c`: Jam akhir soal matematika — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 99.Missing)
+  - `jcov11d`: Menit akhir soal matematika — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 99.Missing)
 
 #### j_cp.dta
 - **Description**: Survey Data: Module J (Individual Test), Section CP
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 10950
+- **Variables**: 24
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `jea`: Village ID — string
+  - `jscid`: ID Sekolah — string
+  - `jstdid`: ID anak — string
+  - `jnote1`: Assesment note — string
+  - `jnote2`: Assesment note — string
+  - `jnote3`: Assesment note — string
+  - `jnote4`: Assesment note — string
+  - `jnote5`: Assesment note — string
+  - `jnote6`: Assesment note — string
+  - `jnote7`: Assesment note — string
+  - `jnote8`: Assesment note — string
+  - `jnote9`: Assesment note — string
+  - `jnote10`: Assesment note — string
+  - `jnote11`: Assesment note — string
+  - `jnote12`: Assesment note — string
+  - `jnote13`: Assesment note — string
+  - `jnote14`: Assesment note — string
+  - `jnote15`: Assesment note — string
 
 #### j_tes1.dta
 - **Description**: Survey Data: Module J (Individual Test) - Bahasa Indonesia Answer
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 230989
+- **Variables**: 12
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `jea`: Village ID — string
+  - `jscid`: ID Sekolah — string
+  - `jstdid`: ID anak — string
+  - `jt1idx`: Sequence — numeric
+  - `jt1s1`: Dummy — numeric
+  - `jt1s1soal`: Jawaban Bahasa — string
 
 #### j_tes2.dta
 - **Description**: Survey Data: Module J (Individual Test) - Mathematics Answer
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 301290
+- **Variables**: 12
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `jea`: Village ID — string
+  - `jscid`: ID Sekolah — string
+  - `jstdid`: ID anak — string
+  - `jt2idx`: Sequence — numeric
+  - `jt2s2`: Dummy — numeric
+  - `jt2s2soal`: Jawaban Matematika — string
 
----
 
 ### Module K: Group Test (Buku K)
 
 #### k_cov.dta
 - **Description**: Survey Data: Module K (Group Test), Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 22188
+- **Variables**: 31
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `kea`: VillageID — string
+  - `kscid`: ID sekolah — string
+  - `kstdid`: ID anak — string
+  - `kcov01a`: Tanggal penilaian#tanggal — numeric
+  - `kcov01b`: Tanggal penilaian#Bulan — numeric
+  - `kcov01c`: Tanggal penilaian#Tahun — numeric
+  - `kcov03a`: TeacherID — numeric
+  - `kcov04b`: Kode penilai — string
+  - `kcov05a`: Apakah anak di Tes — categorical (1.Dites, 2.Dites ada keterangan Anak ABK, 3.Tidak di tes)
+  - `kcov06`: Kelas — string
+  - `kcov07`: Tinggal Bersama — string
+  - `kcov07oth`: Tinggal Bersama#others — string
+  - `kcov08`: Belajar bersama — string
+  - `kcov08oth`: Belajar bersama#others — string
+  - `kcov09`: Bahasa yang digunakan saat belajar di rumah — string
+  - `kcov09oth`: Bahasa yang digunakan saat belajar di rumah#others — string
+  - `kpaket`: Paket soal — string
+  - `kcov10a`: Jam mulai soal bahasa — categorical (7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 18.0)
+  - `kcov10b`: Menit mulai soal bahasa — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0)
+  - `kcov10c`: Jam akhir soal bahasa — categorical (8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 18.0)
+  - `kcov10d`: Menit akhir soal bahasa — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0)
+  - `kcov11a`: Jam mulai soal matematika — categorical (8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 19.0)
+  - `kcov11b`: Menit mulai soal matematika — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0)
+  - `kcov11c`: Jam akhir soal matematika — categorical (8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 19.0)
+  - `kcov11d`: menit akhir soal matematika — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0)
 
 #### k_cp.dta
 - **Description**: Survey Data: Module K (Group Test), Section CP
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 22188
+- **Variables**: 24
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `kea`: VillageID — string
+  - `kscid`: ID sekolah — string
+  - `kstdid`: ID anak — string
+  - `knote1`: Assesment note — string
+  - `knote2`: Assesment note — string
+  - `knote3`: Assesment note — string
+  - `knote4`: Assesment note — string
+  - `knote5`: Assesment note — string
+  - `knote6`: Assesment note — string
+  - `knote7`: Assesment note — string
+  - `knote8`: Assesment note — string
+  - `knote9`: Assesment note — string
+  - `knote10`: Assesment note — string
+  - `knote11`: Assesment note — string
+  - `knote12`: Assesment note — string
+  - `knote13`: Assesment note — string
+  - `knote14`: Assesment note — string
+  - `knote15`: Assesment note — string
 
 #### k_tes1.dta
 - **Description**: Survey Data: Module K (Group Test) - Bahasa Indonesia Answer
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 482517
+- **Variables**: 12
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `kea`: VillageID — string
+  - `kscid`: ID sekolah — string
+  - `kstdid`: ID anak — string
+  - `kt1idx`: Sequence — numeric
+  - `kt1s1`: Dummy — numeric
+  - `kt1s1soal`: Jawaban Bahasa — string
 
 #### k_tes2.dta
 - **Description**: Survey Data: Module K (Group Test) - Mathematics Answer
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 629370
+- **Variables**: 12
+- **Variables**:
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `kea`: VillageID — string
+  - `kscid`: ID sekolah — string
+  - `kstdid`: ID anak — string
+  - `kt2idx`: Sequence — numeric
+  - `kt2s2`: dummy — numeric
+  - `kt2s2soal`: Jawaban Matematika — string
 
----
 
 ### Module L: Service User Group (KPL) (Buku L)
 
 #### l_cov.dta
-- **Description**: Survey Data: Module L Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section Cover
+- **Cases**: 203
+- **Variables**: 43
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lcov01b`: JENIS KELAMIN — categorical (1.Laki-laki, 3.Perempuan)
+  - `lcov02a1`: Code Pewawancara — string
+  - `lcov02b1`: Code Editor — string
+  - `lcov02c1`: Code Supervisor — string
+  - `ltk`: Total Kunjungan — numeric
+  - `lcov03a_1`: Tanggal Kunjungan 1 — numeric
+  - `lcov03b_1`: Bulan Kunjungan 1 — numeric
+  - `lcov03c_1`: Tahun Kunjungan 1 — numeric
+  - `lcov04a_1`: Jam mulai kunjungan 1 — numeric
+  - `lcov04b_1`: Menit mulai kunjungan 1 — numeric
+  - `lcov04c_1`: Jam selesai kunjungan 1 — numeric
+  - `lcov04d_1`: Menit selesai kunjungan 1 — numeric
+  - `lcov05_1`: Hasil kunjungan 1 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `lcov06_1`: Alasan untuk COV05=3 kunjungan 1 — categorical (2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `lcov03a_2`: Tanggal Kunjungan 2 — numeric
+  - `lcov03b_2`: Bulan Kunjungan 2 — numeric
+  - `lcov03c_2`: Tahun Kunjungan 2 — numeric
+  - `lcov04a_2`: Jam mulai kunjungan 2 — numeric
+  - `lcov04b_2`: Menit mulai kunjungan 2 — numeric
+  - `lcov04c_2`: Jam selesai kunjungan 2 — numeric
+  - `lcov04d_2`: Menit selesai kunjungan 2 — numeric
+  - `lcov05_2`: Hasil kunjungan 2 — categorical (1. Selesai, 3. Tidak/Belum selesai)
+  - `lcov06_2`: Alasan untuk COV05=3 kunjungan 2 — categorical (2. Tidak ada waktu / Ada keperluan lain / Sibuk / Janji wawancara di lain waktu)
+  - `lcov03a_3`: Tanggal Kunjungan 3 — numeric
+  - `lcov03b_3`: Bulan Kunjungan 3 — numeric
+  - `lcov03c_3`: Tahun Kunjungan 3 — numeric
+  - `lcov04a_3`: Jam mulai kunjungan 3 — numeric
+  - `lcov04b_3`: Menit mulai kunjungan 3 — numeric
+  - `lcov04c_3`: Jam selesai kunjungan 3 — numeric
+  - `lcov04d_3`: Menit selesai kunjungan 3 — numeric
+  - `lcov05_3`: Hasil kunjungan 3 — categorical (no labels)
+  - `lcov06_3`: Alasan untuk COV05=3 kunjungan 3 — categorical (no labels)
+  - `lcov06c`: Consent respondent — categorical (1.Ya, 3.Tidak)
+  - `lcov07a`: Observasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `lcov07b`: Verifikasi oleh Supervisor — categorical (1. Ya, 3. Tidak)
+  - `lcov08`: Pemeriksaan oleh Supervisor — categorical (1. Diperiksa Tampa Kesalahan, 2. Diperiksa dan dikoreksi, 3. Tidak diperiksa,__)
+  - `lcov08_ot`: Lainnya,___ — string
+  - `lcov09`: Pemeriksaan oleh Editor — categorical (1. Data dientri, tampa kesalahan, 2. Data dientri dan dikoreksi)
+  - `lcov09_ot`: Lainnya,___ — string
 
 #### l_cp.dta
-- **Description**: Survey Data: Module L Section CP
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section CP
+- **Cases**: 203
+- **Variables**: 27
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lcp01`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara? — categorical (1.Indonesia, 2.Melayu)
+  - `lcp01oth`: Bahasa apa yang digunakan pada keseluruhan/sebagian besar wawancara?#Others — string
+  - `lcp02`: Bahasa lain apa yang digunakan? — string
+  - `lcp02oth`: Bahasa lain apa yang digunakan?#Others — string
+  - `lcp03`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `lcp03oth`: Siapa saja (orang lain) selain responden yang hadir pada saat wawancara berlangs — string
+  - `lcp04`: Bagaimana penilaian enumerator terhadap ketepatan jawaban responden? — categorical (1.Sangat baik, 2.Baik, 3.Tidak baik)
+  - `lcp05`: Pertanyaan mana yang membuat responden merasa sulit, malu, atau bingung dalam me — string
+  - `lnote1`: Interview note — string
+  - `lnote2`: Interview note — string
+  - `lnote3`: Interview note — string
+  - `lnote4`: Interview note — string
+  - `lnote5`: Interview note — string
+  - `lnote6`: Interview note — string
+  - `lnote7`: Interview note — string
+  - `lnote8`: Interview note — string
+  - `lnote9`: Interview note — string
+  - `lnote10`: Interview note — string
+  - `lnote11`: Interview note — string
+  - `lnote12`: Interview note — string
+  - `lnote13`: Interview note — string
+  - `lnote14`: Interview note — string
+  - `lnote15`: Interview note — string
 
 #### l_ed.dta
-- **Description**: Survey Data: Module L Section ED
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section ED
+- **Cases**: 202
+- **Variables**: 18
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `led01`: Menurut Ibu/Bapak, seberapa baik kinerja dari Kepala Sekolah di sekolah ini? — numeric
+  - `led02`: Menurut Ibu/Bapak, apakah kinerja Kepala Sekolah meningkat sejak KPL aktif? — categorical (1.Ya, banyak meningkat, 2.Ya, sedikit  meningkat, 3.Tidak, 8.TIDAK TAHU)
+  - `led03`: Menurut Ibu/Bapak, seberapa baik kerja sama antara KPL dengan Kepala Sekolah? — numeric
+  - `led04`: Menurut Ibu/Bapak, seberapa baik kinerja dari para guru di sekolah ini? — numeric
+  - `led05`: Menurut Ibu/Bapak, apakah kinerja para guru meningkat sejak KPL menjadi aktif? — categorical (1.Ya, banyak meningkat, 2.Ya, sedikit  meningkat, 3.Tidak)
+  - `led07`: Menurut Ibu/Bapak, seberapa baik keterlibatan orang tua di sekolah ini? — numeric
+  - `led08`: Menurut Ibu/Bapak, apakah keterlibatan orang tua dalam proses belajar menjadi le — categorical (1.Ya, banyak meningkat, 2.Ya, sedikit  meningkat, 3.Tidak, 8.TIDAK TAHU)
+  - `led09`: Menurut Ibu/Bapak, seberapa baik kerja sama antara KPL dengan orang tua/wali? — numeric
+  - `led10`: Menurut Ibu/Bapak, seberapa baik kinerja dari Komite Sekolah di sekolah ini? — numeric
+  - `led11`: Menurut Ibu/Bapak, apakah kinerja Komite Sekolah meningkat sejak KPL menjadi akt — categorical (1.Ya, banyak meningkat, 2.Ya, sedikit  meningkat, 3.Tidak, 8.TIDAK TAHU)
+  - `led12`: Menurut Ibu/Bapak, seberapa baik kerja sama antara Komite Sekolah dengan KPL? — numeric
+  - `led13`: Menurut Ibu/Bapak, seberapa baik kinerja dari Pemerintah Desa yang terkait pendi — numeric
+  - `led14`: Menurut Ibu/Bapak, apakah kinerja Pemerintah Desa yang terkait pendidikan dasar — categorical (1.Ya, banyak meningkat, 2.Ya, sedikit  meningkat, 3.Tidak, 8.TIDAK TAHU)
+  - `led15`: Menurut Ibu/Bapak, seberapa baik kerja sama antara KPL dengan Pemerintah Desa? — numeric
 
 #### l_ir.dta
-- **Description**: Survey Data: Module L Section IR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section IR
+- **Cases**: 202
+- **Variables**: 28
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lir01`: Apakah KPL di sekolah ini sudah aktif? — categorical (1.Ya, sudah memiliki KPL dan sudah berjalan aktif)
+  - `lir02`: Apa posisi Ibu/bapak dalam kepengurusan KPL? — categorical (1.Ketua, 2.Wakil ketua, 3.Sekretaris, 4.Bendahara, 5.Anggota, 95.Lainnya)
+  - `lir02oth`: Apa posisi Ibu/bapak dalam kepengurusan KPL? #OTH — string
+  - `lir03mth`: Sejak kapan Ibu/Bapak menempati posisi [lir02], #MONTH — numeric
+  - `lir03yr`: Sejak kapan Ibu/Bapak menempati posisi [lir02], #YEAR — numeric
+  - `lir04a`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ek — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04b`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #An — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04c`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Kr — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04d`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Su — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04e`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Da — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04f`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Di — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04g`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ce — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04h`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Mu — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04i`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Te — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04j`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ko — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04k`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Pe — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04m`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Si — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04n`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ha — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04o`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ti — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04p`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ce — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04q`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Te — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04r`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #St — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04s`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ko — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai, 4.Sangat sesuai)
+  - `lir04t`: Silahkan ungkapkan karakteristik mana saja yang sesuai dengan diri Ibu/Bapak #Ti — categorical (1. Sangat Tidak Sesuai, 2. Tidak Sesuai, 3. Sesuai)
 
 #### l_is.dta
-- **Description**: Survey Data: Module L Section IS part 1
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section IS
+- **Cases**: 202
+- **Variables**: 13
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lis01x`: Sejak kapan KPL mulai terbentuk di sekolah Ibu/Bapak ?#option — categorical (1.Tahu)
+  - `lis01mth`: Sejak kapan KPL mulai terbentuk di sekolah Ibu/Bapak ?# Bulan — numeric
+  - `lis01yr`: Sejak kapan KPL mulai terbentuk di sekolah Ibu/Bapak ?#Tahun — numeric
+  - `lis02x`: Sejak kapan KPL mulai berfungsi secara aktif (melakukan monitoring) di sekolah I — categorical (1.Tahu)
+  - `lis02mth`: Sejak kapan KPL mulai berfungsi secara aktif (melakukan monitoring) di sekolah I — numeric
+  - `lis02yr`: Sejak kapan KPL mulai berfungsi secara aktif (melakukan monitoring) di sekolah I — numeric
+  - `lis03`: Berapa jumlah anggota KPL? — string
+  - `lis04`: Berapa jumlah anggota KPL yang tercantum dalam Surat Keputusan (SK) Kepala Desa? — string
+  - `lis05row`: Jumlah baris terisi pada IR05 — numeric
 
 #### l_is05.dta
-- **Description**: Survey Data: Module L Section IS part 2
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section IS part 2
+- **Cases**: 1932
+- **Variables**: 14
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lis05no`: Sequence — numeric
+  - `lis06`: Umur — numeric
+  - `lis07`: Jenis Kelamin — categorical (1.Laki-laki, 3.Perempuan)
+  - `lis08`: Tingkat Pendidikan — categorical (0.Tidak sekolah, 1.SD/MI, 2.SMP/MTS, 3.SMA/SMK/MA, 4.Diploma I/II/III, 5.Diploma IV/S1, 6.S2/S3, 98.Tidak tahu)
+  - `lis08oth`: Tingkat Pendidikan#Others — string
+  - `lis09`: Jabatan di KPL : — categorical (1.Ketua, 2.Wakil ketua, 3.Sekretaris, 4.Bendahara, 5.Anggota, 95.Lainnya)
+  - `lis09oth`: Jabatan di KPL :#Others — string
+  - `lis10`: Apakah [...] memiliki anak yang bersekolah di sekolah ini? — categorical (1.Ya, 3.Tidak)
+  - `lis11`: Peran lain yang dimiliki [...] di desa ataupun di sekolah? — string
+  - `lis110th`: Peran lain yang dimiliki [...] di desa ataupun di sekolah?#Others — string
 
 #### l_lk.dta
-- **Description**: Survey Data: Module L Section LK
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section LK
+- **Cases**: 202
+- **Variables**: 9
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `llk01cd`: Kode Propinsi — numeric
+  - `llk02cd`: Kode Kabupaten/Kota — numeric
+  - `llk03cd`: Kode Kecamatan — numeric
+  - `llk04cd`: Code Kel/Desa — numeric
+  - `llk10x`: HP#Option — categorical (1. Telepon, 6. Tidak ada)
 
 #### l_mm.dta
-- **Description**: Survey Data: Module L Section MM
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section MM
+- **Cases**: 202
+- **Variables**: 18
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lmm01x`: Rata-rata berapa orang anggota KPL yang biasanya terlibat aktif dalam monitoring — categorical (1.Ya, 8.Tidak tahu)
+  - `lmm01`: Rata-rata berapa orang anggota KPL yang biasanya terlibat aktif dalam monitoring — numeric
+  - `lmm02x`: Berapa orang anggota KPL yang ikut terlibat dalam/ melakukan monitoring/ evaluas — categorical (1.Ya)
+  - `lmm02`: Berapa orang anggota KPL yang ikut terlibat dalam/ melakukan monitoring/ evaluas — numeric
+  - `lmm04x`: Rata-rata berapa lama waktu yang dibutuhkan oleh masing-masing anggota KPL untuk — categorical (1.Ya, 8.Tidak tahu)
+  - `lmm04`: Rata-rata berapa lama waktu yang dibutuhkan oleh masing-masing anggota KPL untuk — numeric
+  - `lmm05`: Bagaimana proses penentuan nilai evaluasi terhadap seorang guru diputuskan? — categorical (01.Suara terbanyak, 02.Ditentukan orang yang paling tahu, 03.Ditentukan ketua KPL, 04.Kesepakatan bersama, 95.Lainnya)
+  - `lmm05oth`: Bagaimana proses penentuan nilai evaluasi terhadap seorang guru diputuskan?#Othe — string
+  - `lmm06`: Informasi apa yang biasanya Ibu/Bapak lihat/pakai dalam menentukan nilai evaluas — string
+  - `lmm06oth`: Informasi apa yang biasanya Ibu/Bapak lihat/pakai dalam menentukan nilai evaluas — string
+  - `lmm07`: Menurut Ibu/Bapak, apakah ketika menilai Formulir Layanan Guru (FLG) KPL sudah m — numeric
+  - `lmm08`: Menurut Ibu/Bapak, apakah KPL sudah dapat mengkritisi guru atau mampu/berani... — numeric
+  - `lmm09`: Berdasarkan pengalaman Ibu/Bapak, berapa sering seharusnya evaluasi terhadap gur — categorical (01.Setiap bulan, 02.Setiap dua bulan, 03.Setiap tiga bulan, 95.Lainnya,)
+  - `lmm09oth`: Berdasarkan pengalaman Ibu/Bapak, berapa sering seharusnya evaluasi terhadap gur — string
 
 #### l_ms.dta
-- **Description**: Survey Data: Module L Section MS
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section MS
+- **Cases**: 202
+- **Variables**: 29
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lms01a`: Apakah setiap bulan KPL bertemu dengan guru dan Kepala Sekolah untuk menyampaika — categorical (1.Ya, 3.Tidak)
+  - `lms01`: Dimana biasanya pertemuan rutin bulanan dengan sekolah dilakukan? — categorical (01.    Sekolah, 02.    Balai Desa, 03.    Rumah Kepala Sekolah/Guru, 04.    Rumah salah seorang anggota KPL, 95. Lainnya)
+  - `lms01oth`: Dimana biasanya pertemuan rutin bulanan dengan sekolah dilakukan?#Others — string
+  - `lms02x`: Rata-rata berapa banyak anggota KPL yang hadir dalam pertemuan ini?#Option — categorical (1.Ya)
+  - `lms02`: Rata-rata berapa banyak anggota KPL yang hadir dalam pertemuan ini? — numeric
+  - `lms03x`: Berapa banyak anggota KPL yang hadir dalam pertemuan rutin bulanan yang terakhir — categorical (1.Ya, 8.Tidak tahu)
+  - `lms03`: Berapa banyak anggota KPL yang hadir dalam pertemuan rutin bulanan yang terakhir — numeric
+  - `lms04x`: Berapa banyak guru [SD sampel] yang biasanya hadir dalam pertemuan ini ?#Option — categorical (1.Ya, 6..Tidak ada)
+  - `lms04`: Berapa banyak guru [SD sampel] yang biasanya hadir dalam pertemuan ini ? — numeric
+  - `lms05x`: Berapa banyak guru [SD sampel] yang hadir dalam pertemuan rutin bulanan yang ter — categorical (1.Ya, 6..Tidak ada, 8.Tidak tahu)
+  - `lms05`: Berapa banyak guru [SD sampel] yang hadir dalam pertemuan rutin bulanan yang ter — numeric
+  - `lms06`: Apakah Kepala Sekolah biasanya hadir dalam pertemuan ini? — categorical (1.Ya, 3.Tidak)
+  - `lms07`: Apakah Kepala Sekolah hadir dalam pertemuan rutin bulanan yang terakhir? — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lms08x`: Berapa banyak orang lain selain Kepala Sekolah, Guru dan anggota KPL yang biasan — categorical (1.Ya, 8.Tidak tahu)
+  - `lms08`: Berapa banyak orang lain selain Kepala Sekolah, Guru dan anggota KPL yang biasan — numeric
+  - `lms09x`: Berapa banyak orang lain selain Kepala Sekolah, Guru dan anggota KPL yang hadir — categorical (1.Ya, 8.Tidak tahu)
+  - `lms09`: Berapa banyak orang lain selain Kepala Sekolah, Guru dan anggota KPL yang hadir — numeric
+  - `lms10`: Siapa yang biasanya menjadi ketua/pimpinan dalam pertemuan rutin bulanan ini? — string
+  - `lms10oth`: Siapa yang biasanya menjadi ketua/pimpinan dalam pertemuan rutin bulanan ini?#Ot — string
+  - `lms11`: Menurut Ibu/Bapak, apakah KPL mampu menyampaikan hasil penilaian terhadap guru s — numeric
+  - `lms12`: Apakah selama pertemuan rutin bulanan KPL merasa terintimidasi atau takut mendis — categorical (1.Ya, 3.Tidak)
+  - `lms13`: Selama proses pertemuan bulanan ini, apakah KPL biasanya merevisi hasil penilaia — categorical (1. Selalu, 2. Kadang-kadang, 3  Jarang, 4. Tidak pernah)
+  - `lms14`: Rata-rata bagaimana nilai hasil revisi tersebut jika dibandingkan dengan nilai e — categorical (01.Hampir selalu lebih tinggi/baik, 02.Seringkali lebih tinggi/baik,, 03. Tidak bisa ditentukan (kadang lebih baik, kadang lebih buruk), 04.Seringkali lebih rendah/buruk,, 05.Hampir selalu lebih rendah/buruk)
+  - `lms15`: Apakah nilai akhir seorang guru yang disetujui dalam pertemuan bulanan dengan se — numeric
+  - `lms16`: Apakah ada tekanan dari sekolah terhadap KPL untuk memberikan nilai yang lebih b — categorical (1.Ya, 2.Ragu-ragu, 3.Tidak)
 
 #### l_sc.dta
-- **Description**: Survey Data: Module L Section SC
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section SC
+- **Cases**: 202
+- **Variables**: 16
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lsc01`: TIPE SEKOLAH — categorical (1.INTERVENSI, 2.INTERVENSI, 3.INTERVENSI)
+  - `lsc02`: Apakah Ibu/Bapak tahu bahwa besaran Tunjangan Khusus seorang guru bisa dipotong — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lsc03`: Menurut Ibu/Bapak, apa yang menyebabkan besaran Tunjangan Khusus tersebut dipoto — string
+  - `lsc04`: Berapa persen rata-rata potongan Tunjangan Khusus yang diterima oleh para guru a — categorical (1.Ya, 2.Tidak yakin, 3.Tidak, 8.Tidak tahu)
+  - `lsc05`: Apakah dengan adanya evaluasi ini Guru dan Kepala Sekolah di sekolah ini menjadi — categorical (1.Ya,sangat menghargai, 2.Ya,sedikit menghargai, 3.Tidak,mereke menjadi antipati/kurang menghargai)
+  - `lsc06`: Apakah proses evaluasi bulanan adalah suatu keuntungan atau kerugian bagi kerja — categorical (1.Sangat menguntungkan, 2.Sedikit menguntungkan, 3.Mungkin menguntungkan, 4.Sedikit merugikan, 5.Sangat merugikan)
+  - `lsc07`: Apakah Ibu/ Bapak atau anggota KPL lainnya pernah menerima ancaman dari guru/ Ke — categorical (1.Ya, 3.Tidak)
+  - `lsc08`: Apakah ancaman tersebut mempengaruhi sikap/ keterlibatan/ penilaian Ibu/ Bapak? — categorical (1.Ya, 3.Tidak)
+  - `lsc09`: apakah guru yang menerima potongan Tunjangan Khusus sebagai akibat dari penilaia — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lsc10`: Sepengetahuan Ibu/Bapak, darimana pembayaran kompensasi tersebut berasal? — string
+  - `lsc10oth`: Sepengetahuan Ibu/Bapak, darimana pembayaran kompensasi tersebut berasal?#Others — string
+  - `lsc11`: Apakah guru yang menerima potongan Tunjangan Khusus tersebut kemudian lebih seri — categorical (1.Ya, lebih sering, 2.Ya, kadang-kadang, 3.Tidak, 8.TIDAK TAHU)
 
 #### l_sm.dta
-- **Description**: Survey Data: Module L Section SM
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section SM
+- **Cases**: 202
+- **Variables**: 22
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lsm01`: TIPE SEKOLAH — categorical (1.INTERVENSI, 2.INTERVENSI, 3.INTERVENSI)
+  - `lsm02`: Apakah monitoring kehadiran guru melalui KIAT Kamera sudah diterapkan di sekolah — categorical (1.Ya)
+  - `lsm03`: Apakah monitoring melalui KIAT Kamera tersebut masih berfungsi? — categorical (1.Ya, 3.Tidak)
+  - `lsm04mth`: Kapan terakhir KIAT Kamera berfungsi dan digunakan?#Bulan — numeric
+  - `lsm04yr`: Kapan terakhir KIAT Kamera berfungsi dan digunakan?#Tahun — numeric
+  - `lsm05`: Dalam sebulan, rata-rata berapa sering KIAT Kamera tersebut tidak berfungsi/ tid — categorical (1.Selalu berfungsi, 2.1 ? 5 hari, 3.6 ? 10 hari, 4.Lebih dari 10 hari)
+  - `lsm06`: Apa alasan utama yang menyebabkan KIAT Kamera tersebut tidak berfungsi/ tidak da — categorical (01.Lupa untuk mengisi ulang batere, 04.HP tidak berfungsi dengan baik, 95.Lainnya,)
+  - `lsm06oth`: Apa alasan utama yang menyebabkan KIAT Kamera tersebut tidak berfungsi/ tidak da — string
+  - `lsm06a`: Apakah KPL dapat mengakses/meminjam Kamera dari pihak sekolah? — categorical (1.Ya, 3.Tidak)
+  - `lsm06b`: Dalam sebulan, rata-rata berapa sering KPL meminjam/mengecek KIAT Kamera? — categorical (1.Satu kali dalam sebulan, 2.Dua kali dalam sebulan, 4.Empat kali dalam sebulan, 5.Lebih dari 4 kali dalam sebulan, 6.Sewaktu-waktu dibutuhkan, 9. Missing)
+  - `lsm07`: Apakah guru biasanya sudah mengisi Bagian A dan Bagian B dari FPKG sebelum perte — categorical (1.Ya, 3.Tidak)
+  - `lsm08x`: Berapa lama waktu yang dibutuhkan KPL untuk membaca data dari KIAT Kamera setiap — categorical (1.Ya, 8.Tidak tahu)
+  - `lsm08`: Berapa lama waktu yang dibutuhkan KPL untuk membaca data dari KIAT Kamera setiap — numeric
+  - `lsm08a`: Apakah semua data KIAT Kamera dicek untk setiap guru setiap hari? — categorical (1.Ya, semua data untuk setiap guru setiap hari, 3.Ya, sebagian data untuk sebagian guru untuk sebagian hari, 4.Tidak melakukan pengecekan)
+  - `lsm09`: Apakah informasi dari KIAT Kamera tersebut membantu KPL dalam menilai kehadiran — numeric
+  - `lsm10`: Apakah hasil KIAT Kamera menjadi pertimbangan bagi penilaian FLG untuk indikator — categorical (1.Ya, 3.Tidak)
+  - `lsm11`: Menurut Ibu/Bapak, apa alasan utama yang menyebabkan kadang-kadang ada perbedaan — categorical (1.Data dari kamera tidak akurat, 2.Guru lupa untuk berfoto, 3.Kamera tidak berfungsi, 4.Guru tidak jujur tentang kehadiran mereka di sekolah, 5.Guru Tidak jujur tentang kehadiran mreka di sekolah, 95.Lainnya,)
+  - `lsm11oth`: Menurut Ibu/Bapak, apa alasan utama yang menyebabkan kadang-kadang ada perbedaan — string
 
 #### l_sr.dta
-- **Description**: Survey Data: Module L Section SR
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module L, Section SR
+- **Cases**: 202
+- **Variables**: 15
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `lea`: Village ID — string
+  - `lscid`: School ID — string
+  - `lsr01`: Apakah dalam menjalankan tugasnya, anggota KPL menerima imbalan uang? — categorical (1.Ya,selalu, 2.Ya,kadang-kadang, 3.Tidak pernah)
+  - `lsr02`: Darimana sumber imbalan uang tersebut? — string
+  - `lsr02oth`: Darimana sumber imbalan uang tersebut?#Others — string
+  - `lsr03`: Apakah sekolah mengalokasikan sebagian dari pendapatannya untuk memenuhi Kesepak — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lsr04`: Apakah pemerintah desa mengalokasikan sebagian dari pendapatannya untuk memenuhi — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lsr05`: Apakah sekolah melaksanakan inisiatif pendidikan baru sebagai hasil dari Kesepak — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lsr06`: Apakah pemerintah desa sudah melaksanakan inisiatif pendidikan baru sebagai hasi — categorical (1.Ya, 3.Tidak, 8.Tidak tahu)
+  - `lsr07`: Apakah sekarang ini guru menjadi lebih sering hadir di sekolah sebagai dampak da — numeric
+  - `lsr08`: Sekarang ini kualitas mengajar guru menjadi lebih baik sebagai dampak dari evalu — numeric
+  - `lsr09`: Apakah sekarang ini orang tua/wali lebih membantu anaknya belajar di sekolah seb — numeric
+  - `lsr10`: Apakah sekarang ini hasil belajar siswa menjadi lebih meningkat sebagai dampak d — numeric
 
----
 
 ### Module M: Test Implementation Notes (Buku M)
 
 #### m_m3.dta
-- **Description**: Survey Data: Module M (Notes on individual test)
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Description**: Survey Data: Module M, Section M3
+- **Cases**: 1136
+- **Variables**: 39
+- **Variables**:
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `mdesa`: VillageID — string
+  - `mid`: ID Sekolah — string
+  - `mkelas`: Rombel — string
+  - `m3dt`: Tanggal penilaian — numeric
+  - `m3mth`: Bulan penilaian — numeric
+  - `m3yr`: Tahun penilaian — numeric
+  - `m3nmoffid`: ID penilai — string
+  - `m3kls`: Rombel — string
+  - `m3bhshrs`: Jam mulai bahasa — categorical (7, 8, 9, 10, 11, 12, 13, 14, 15)
+  - `m3bhsmts`: Menit mulai bahasa — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+  - `m3bhshre`: Jam akhir bahasa — categorical (8, 9, 10, 11, 12, 13, 14, 15, 16)
+  - `m3bhsmte`: Menit akhir bahasa — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+  - `m3mtmhrs`: Jam mulai matematika — categorical (8, 9, 10, 11, 12, 13, 14, 15, 16)
+  - `m3mtmmts`: Menit mulai matematika — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+  - `m3mtmhre`: Jam akhir matematika — categorical (8, 9, 10, 11, 12, 13, 14, 15, 16, 17)
+  - `m3mtmmte`: Menit akhir matematika — categorical (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59)
+  - `m3c1a`: Kondisi di dalam ruang kelas dan di luar ruang kelas selama pelaksanaan tes — string
+  - `m3c1b`: Kondisi di dalam ruang kelas dan di luar ruang kelas selama pelaksanaan tes — string
+  - `m3c1c`: Kondisi di dalam ruang kelas dan di luar ruang kelas selama pelaksanaan tes — string
+  - `m3c1d`: Kondisi di dalam ruang kelas dan di luar ruang kelas selama pelaksanaan tes — string
+  - `m3c2a`: Bahan Tes — string
+  - `m3c2b`: Bahan Tes — string
+  - `m3c2c`: Bahan Tes — string
+  - `m3c2d`: Bahan Tes — string
+  - `m3c3a`: Kondisi anak — string
+  - `m3c3b`: Kondisi anak — string
+  - `m3c3c`: Kondisi anak — string
+  - `m3c3d`: Kondisi anak — string
+  - `m3c4a`: Isi, format dan instruksi soal serta pilihan jawaban yang tidak ada — string
+  - `m3c4b`: Isi, format dan instruksi soal serta pilihan jawaban yang tidak ada — string
+  - `m3c4c`: Isi, format dan instruksi soal serta pilihan jawaban yang tidak ada — string
+  - `m3c4d`: Isi, format dan instruksi soal serta pilihan jawaban yang tidak ada — string
+  - `m3c5a`: Keteragan lainnya — string
+  - `m3c5b`: Keteragan lainnya — string
+  - `m3c5c`: Keteragan lainnya — string
+  - `m3c5d`: Keteragan lainnya — string
+  - `m3dummy`: dummy — numeric
 
----
 
 ### Module N: Teacher Written Questionnaire (Buku N)
 
 #### n_cov.dta
 - **Description**: Survey Data: Module N, Section Cover
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2044
+- **Variables**: 34
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `nea`: VillageID — string
+  - `nscid`: School ID — string
+  - `nid`: Teacher ID — string
+  - `ncov01a`: Status sekolah — categorical (1.Negeri, 3.Swasta)
+  - `ncov01bid`: ID Guru — string
+  - `ncov02a1`: Kode Pewawancara — string
+  - `ncov02b1`: Kode Editor — string
+  - `ncov02c1`: Kode Supervisor — string
+  - `ntk`: Total Kunjungan — numeric
+  - `ncov03a_1`: Tanggal pengisian 1 — numeric
+  - `ncov03b_1`: Bulan pengisian 1 — numeric
+  - `ncov03c_1`: Tahun pengisian 1 — numeric
+  - `ncov04a_1`: Jam mulai pengisian 1 — numeric
+  - `ncov04b_1`: Menit mulai pengisian 1 — numeric
+  - `ncov04c_1`: Jam akhir pengisian 1 — numeric
+  - `ncov04d_1`: Menit akhir pengisian 1 — numeric
+  - `ncov05_1`: Hasil kunjungan 1 — categorical (1.Selesai, 3.Tidak belum selesai)
+  - `ncov06_1`: Alasan untuk cov05=3 — categorical (1.Tidak ada di tempat/tidak di temukan)
+  - `ncov04x_1`: Tempat pengisian KTG — categorical (1.Diisi di tempat, 6.Tidak diisi di tempat)
+  - `ncov03a_2`: Tanggal pengisian 2 — numeric
+  - `ncov03b_2`: Bulan pengisian 2 — numeric
+  - `ncov03c_2`: Tahun pengisian 2 — numeric
+  - `ncov04a_2`: Jam mulai pengisian 2 — numeric
+  - `ncov04b_2`: Menit mulai pengisian 2 — numeric
+  - `ncov04c_2`: Jam akhir pengisian 2 — numeric
+  - `ncov04d_2`: Menit akhir pengisian 2 — numeric
+  - `ncov05_2`: Hasil kunjungan 2 — categorical (1.Selesai, 3.Tidak belum selesai)
+  - `ncov06_2`: Alasan untuk cov05=3 — categorical (1.Tidak ada di tempat/tidak di temukan)
+  - `ncov04x_2`: Tempat pengisian KTG — categorical (1.Diisi di tempat, 6.Tidak diisi di tempat)
+  - `ncov10a`: Apakah seluruh pertanyaan telah terisi oleh guru? — categorical (1.Ya, guru mengisi dengan lengkap, 2.Ya, guru melengkapi pertanyaan yang belum terisi setelah diingatkan oleh petugas, 3.Guru menolak untuk menjawab beberapa pertanyaan di seksi, 9. Missing)
+  - `ncov10aoth`: Apakah seluruh pertanyaan telah terisi oleh guru?#Lainnya — numeric
 
 #### n_eri.dta
 - **Description**: Survey Data: Module N, Section ERI
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2044
+- **Variables**: 20
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `nea`: VillageID — string
+  - `nscid`: School ID — string
+  - `nid`: Teacher ID — string
+  - `neri01`: Saya merasa dikejar-kejar tenggat waktu karena beban kerja yang tinggi. — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri02`: Saya sering mendapatkan interupsi dan gangguan ketika bekerja. — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri03`: Selama beberapa tahun terakhir, tuntutan pekerjaan saya semakin tinggi — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri04`: Saya dihargai dengan layak oleh kepala sekolah, pengawas sekolah, atau pejabat d — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri05`: Saya telah atau mungkin akan mengalami perubahan yang tidak menyenangkan di temp — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri06`: Jaminan kelangsungan kerja saya buruk. — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri07`: Saya dihormati dan dihargai atas usaha dan prestasi saya di tempat kerja dengan — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri08`: Gaji/pendapatan saya telah sesuai dengan semua usaha dan prestasi saya. — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri09`: Saya mudah kewalahan menghadapi tekanan yang muncul akibat keterbatasan waktu di — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri10`: Saya sudah memikirkan masalah pekerjaan ketika bangun tidur — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri11`: Ketika sampai di rumah, saya bisa beristirahat dan melupakan pekerjaan dengan mu — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri12`: Orang-orang di sekitar saya mengatakan bahwa saya terlalu banyak menghabiskan wa — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri13`: Pekerjaan menghantui saya bahkan saat saya akan tidur. — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
+  - `neri14`: Saya tidak bisa tidur nyenyak di malam hari, jika saya menunda sesuatu yang seha — categorical (1.Sangat Setuju, 2.Setuju, 3.Tidak setuju, 4.Sangat tidak setuju, 9.Missing)
 
 #### n_ghq.dta
 - **Description**: Survey Data: Module N, Section GHQ
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2044
+- **Variables**: 18
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `nea`: VillageID — string
+  - `nscid`: School ID — string
+  - `nid`: Teacher ID — string
+  - `nghq01`: Bisa berkonsentrasi pada apapun yang saya kerjakan. — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq02`: Susah tidur karena khawatir. — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq03`: Saya merasa memiliki peran dalam banyak hal. — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq04`: Merasa mampu membuat keputusan dalam banyak hal. — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq05`: Saya terus menerus merasa tertekan — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq06`: Merasa tidak mampu mengatasi berbagai kesulitan — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq07`: Menikmati kegiatan sehari-hari — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq08`: Mampu menghadapi masalah yang ada. — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq09`: Merasa tidak bahagia dan tertekan — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq10`: Merasa kehilangan kepercayaan diri — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq11`: Terpikir bahwa saya orang yang tidak berguna — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
+  - `nghq12`: Merasa bahagia dengan segala hal yang ada — categorical (1.LEBIH BAIK dari biasanya, 2.SAMA seperti biasanya, 3.KURANG dari biasanya, 4.SANGAT KURANG dari biasanya, 9.Missing)
 
 #### n_gm.dta
 - **Description**: Survey Data: Module N, Section GM
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2044
+- **Variables**: 16
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `nea`: VillageID — string
+  - `nscid`: School ID — string
+  - `nid`: Teacher ID — string
+  - `ngm01`: Berapa pun tingkat kecerdasan saya, saya selalu bisa meningkatkannya — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `ngm02`: Saya bisa belajar hal-hal baru, tetapi saya tidak benar-benar bisa mengubah kece — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `ngm03`: Saat pekerjaan menuntut saya untuk berpikir keras, saya semakin menyukai pekerja — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `ngm04`: Saat pekerjaan saya lancar tanpa banyak masalah, saya semakin menyukai pekerjaan — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `ngm05`: Saya menyukai pekerjaan yang mendorong saya untuk terus belajar, meskipun dalam — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `ngm06`: Saat pekerjaan saya selesai dengan sempurna tanpa ada kesalahan sama sekali, say — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `ngm07`: Ketika mengerjakan sesuatu yang sulit, saya makin bersemangat untuk menyelesaika — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `ngm08`: Sejujurnya, ketika suatu pekerjaan terasa sulit untuk saya selesaikan, saya mera — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `ngm09`: Saya memang dapat mempelajari hal-hal baru, tetapi saya tidak bisa mengubah kece — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `ngm10`: Hanya orang yang memiliki bakatlah yang bisa menjadi musisi atau atlet hebat — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
 
 #### n_pas.dta
 - **Description**: Survey Data: Module N, Section PAS
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 2044
+- **Variables**: 21
+- **Variables**:
+  - `teacherid_new`: Teacher ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `nea`: VillageID — string
+  - `nscid`: School ID — string
+  - `nid`: Teacher ID — string
+  - `npas01`: Saya menghabiskan banyak waktu menjalankan tugas saya sebagai guru — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas02`: Saya menyukai pekerjaan saya sebagai guru — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas03`: Menjadi guru merupakan hal penting bagi diri saya — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas04`: Menjadi guru adalah panggilan jiwa saya. — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas05`: Pekerjaan saya sebagai guru tidak mengganggu kegiatan saya selain mengajar — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas06`: Saya sulit untuk berhenti mengerjakan tugas saya sebagai guru — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas07`: Berbagai hal baru yang saya jumpai selama menjadi guru mendorong saya untuk sema — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas08`: Saya sulit mengalihkan pikiran dari tugas saya sebagai guru — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas09`: Sifat-sifat baik yang saya sukai dari diri saya terpancar dalam pekerjaan saya s — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas10`: Pekerjaan saya sebagai guru membuat saya menjalani bermacam-macam pengalaman — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas11`: Ketika saya sedang tidak mengajar, saya merasa kehilangan gairah hidup — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas12`: Pekerjaan saya sebagai guru menyatu dengan kehidupan saya — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas13`: Pekerjaan saya sebagai guru berjalan harmonis dengan kehidupan pribadi saya — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
+  - `npas14`: Pekerjaan saya sebagai guru sangatlah menarik hingga terkadang saya lupa diri — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju)
+  - `npas15`: Saya merasa dikendalikan oleh tugas-tugas saya sebagai guru — categorical (1.Sangat Tidak setuju, 2.Tidak Setuju, 3.Agak Tidak Setuju, 4.Agak Setuju, 5.Setuju, 6.Sangat Setuju, 9.Missing)
 
----
 
 ### Additional Files
 
 #### bahasa_anchor.dta
 - **Description**: Survey Data: Student Bahasa Indonesia Test Answers and Result
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 31022
+- **Variables**: 306
+- **Variables**:
+  - `studid`:  — string
+  - `bah_answerB11`: B11 bah_answer — string
+  - `bah_solutionB11`: B11 bah_solution — string
+  - `bah_trueB11`: B11 bah_true — categorical (false, correct)
+  - `bah_answerB110a`: B110a bah_answer — string
+  - `bah_solutionB110a`: B110a bah_solution — string
+  - `bah_trueB110a`: B110a bah_true — categorical (false, correct)
+  - `bah_answerB110b`: B110b bah_answer — string
+  - `bah_solutionB110b`: B110b bah_solution — string
+  - `bah_trueB110b`: B110b bah_true — categorical (false, correct)
+  - `bah_answerB111`: B111 bah_answer — string
+  - `bah_solutionB111`: B111 bah_solution — string
+  - `bah_trueB111`: B111 bah_true — categorical (false, correct)
+  - `bah_answerB112a`: B112a bah_answer — string
+  - `bah_solutionB112a`: B112a bah_solution — string
+  - `bah_trueB112a`: B112a bah_true — categorical (false, correct)
+  - `bah_answerB112b`: B112b bah_answer — string
+  - `bah_solutionB112b`: B112b bah_solution — string
+  - `bah_trueB112b`: B112b bah_true — categorical (false, correct)
+  - `bah_answerB113a`: B113a bah_answer — string
+  - `bah_solutionB113a`: B113a bah_solution — string
+  - `bah_trueB113a`: B113a bah_true — categorical (false, correct)
+  - `bah_answerB113b`: B113b bah_answer — string
+  - `bah_solutionB113b`: B113b bah_solution — string
+  - `bah_trueB113b`: B113b bah_true — categorical (false, correct)
+  - `bah_answerB113c`: B113c bah_answer — string
+  - `bah_solutionB113c`: B113c bah_solution — string
+  - `bah_trueB113c`: B113c bah_true — categorical (false, correct)
+  - `bah_answerB114`: B114 bah_answer — string
+  - `bah_solutionB114`: B114 bah_solution — string
+  - `bah_trueB114`: B114 bah_true — categorical (false, correct)
+  - `bah_answerB115a`: B115a bah_answer — string
+  - `bah_solutionB115a`: B115a bah_solution — string
+  - `bah_trueB115a`: B115a bah_true — categorical (false, correct)
+  - `bah_answerB115b`: B115b bah_answer — string
+  - `bah_solutionB115b`: B115b bah_solution — string
+  - `bah_trueB115b`: B115b bah_true — categorical (false, correct)
+  - `bah_answerB116`: B116 bah_answer — string
+  - `bah_solutionB116`: B116 bah_solution — string
+  - `bah_trueB116`: B116 bah_true — categorical (false, correct)
+  - `bah_answerB117a`: B117a bah_answer — string
+  - `bah_solutionB117a`: B117a bah_solution — string
+  - `bah_trueB117a`: B117a bah_true — categorical (false, correct)
+  - `bah_answerB117b`: B117b bah_answer — string
+  - `bah_solutionB117b`: B117b bah_solution — string
+  - `bah_trueB117b`: B117b bah_true — categorical (false, correct)
+  - `bah_answerB118`: B118 bah_answer — string
+  - `bah_solutionB118`: B118 bah_solution — string
+  - `bah_trueB118`: B118 bah_true — categorical (false, correct)
+  - `bah_answerB119`: B119 bah_answer — string
+  - `bah_solutionB119`: B119 bah_solution — string
+  - `bah_trueB119`: B119 bah_true — categorical (false, correct)
+  - `bah_answerB12`: B12 bah_answer — string
+  - `bah_solutionB12`: B12 bah_solution — string
+  - `bah_trueB12`: B12 bah_true — categorical (false, correct)
+  - `bah_answerB120`: B120 bah_answer — string
+  - `bah_solutionB120`: B120 bah_solution — string
+  - `bah_trueB120`: B120 bah_true — categorical (false, correct)
+  - `bah_answerB121`: B121 bah_answer — string
+  - `bah_solutionB121`: B121 bah_solution — string
+  - `bah_trueB121`: B121 bah_true — categorical (false, correct)
+  - `bah_answerB12a`: B12a bah_answer — string
+  - `bah_solutionB12a`: B12a bah_solution — string
+  - `bah_trueB12a`: B12a bah_true — categorical (false, correct)
+  - `bah_answerB13a`: B13a bah_answer — string
+  - `bah_solutionB13a`: B13a bah_solution — string
+  - `bah_trueB13a`: B13a bah_true — categorical (false, correct)
+  - `bah_answerB13b`: B13b bah_answer — string
+  - `bah_solutionB13b`: B13b bah_solution — string
+  - `bah_trueB13b`: B13b bah_true — categorical (false, correct)
+  - `bah_answerB14a`: B14a bah_answer — string
+  - `bah_solutionB14a`: B14a bah_solution — string
+  - `bah_trueB14a`: B14a bah_true — categorical (false, correct)
+  - `bah_answerB14b`: B14b bah_answer — string
+  - `bah_solutionB14b`: B14b bah_solution — string
+  - `bah_trueB14b`: B14b bah_true — categorical (false, correct)
+  - `bah_answerB15`: B15 bah_answer — string
+  - `bah_solutionB15`: B15 bah_solution — string
+  - `bah_trueB15`: B15 bah_true — categorical (false, correct)
+  - `bah_answerB16`: B16 bah_answer — string
+  - `bah_solutionB16`: B16 bah_solution — string
+  - `bah_trueB16`: B16 bah_true — categorical (false, correct)
+  - `bah_answerB16a`: B16a bah_answer — string
+  - `bah_solutionB16a`: B16a bah_solution — string
+  - `bah_trueB16a`: B16a bah_true — categorical (false, correct)
+  - `bah_answerB17`: B17 bah_answer — string
+  - `bah_solutionB17`: B17 bah_solution — string
+  - `bah_trueB17`: B17 bah_true — categorical (false, correct)
+  - `bah_answerB17a`: B17a bah_answer — string
+  - `bah_solutionB17a`: B17a bah_solution — string
+  - `bah_trueB17a`: B17a bah_true — categorical (false, correct)
+  - `bah_answerB18a`: B18a bah_answer — string
+  - `bah_solutionB18a`: B18a bah_solution — string
+  - `bah_trueB18a`: B18a bah_true — categorical (false, correct)
+  - `bah_answerB18b`: B18b bah_answer — string
+  - `bah_solutionB18b`: B18b bah_solution — string
+  - `bah_trueB18b`: B18b bah_true — categorical (false, correct)
+  - `bah_answerB19a`: B19a bah_answer — string
+  - `bah_solutionB19a`: B19a bah_solution — string
+  - `bah_trueB19a`: B19a bah_true — categorical (false, correct)
+  - `bah_answerB19b`: B19b bah_answer — string
+  - `bah_solutionB19b`: B19b bah_solution — string
+  - `bah_trueB19b`: B19b bah_true — categorical (false, correct)
+  - `bah_answerB21`: B21 bah_answer — string
+  - `bah_solutionB21`: B21 bah_solution — string
+  - `bah_trueB21`: B21 bah_true — categorical (false, correct)
+  - `bah_answerB210`: B210 bah_answer — string
+  - `bah_solutionB210`: B210 bah_solution — string
+  - `bah_trueB210`: B210 bah_true — categorical (false, correct)
+  - `bah_answerB211`: B211 bah_answer — string
+  - `bah_solutionB211`: B211 bah_solution — string
+  - `bah_trueB211`: B211 bah_true — categorical (false, correct)
+  - `bah_answerB212`: B212 bah_answer — string
+  - `bah_solutionB212`: B212 bah_solution — string
+  - `bah_trueB212`: B212 bah_true — categorical (false, correct)
+  - `bah_answerB213`: B213 bah_answer — string
+  - `bah_solutionB213`: B213 bah_solution — string
+  - `bah_trueB213`: B213 bah_true — categorical (false, correct)
+  - `bah_answerB214a`: B214a bah_answer — string
+  - `bah_solutionB214a`: B214a bah_solution — string
+  - `bah_trueB214a`: B214a bah_true — categorical (false, correct)
+  - `bah_answerB215a`: B215a bah_answer — string
+  - `bah_solutionB215a`: B215a bah_solution — string
+  - `bah_trueB215a`: B215a bah_true — categorical (false, correct)
+  - `bah_answerB22`: B22 bah_answer — string
+  - `bah_solutionB22`: B22 bah_solution — string
+  - `bah_trueB22`: B22 bah_true — categorical (false, correct)
+  - `bah_answerB23`: B23 bah_answer — string
+  - `bah_solutionB23`: B23 bah_solution — string
+  - `bah_trueB23`: B23 bah_true — categorical (false, correct)
+  - `bah_answerB24`: B24 bah_answer — string
+  - `bah_solutionB24`: B24 bah_solution — string
+  - `bah_trueB24`: B24 bah_true — categorical (false, correct)
+  - `bah_answerB25`: B25 bah_answer — string
+  - `bah_solutionB25`: B25 bah_solution — string
+  - `bah_trueB25`: B25 bah_true — categorical (false, correct)
+  - `bah_answerB26`: B26 bah_answer — string
+  - `bah_solutionB26`: B26 bah_solution — string
+  - `bah_trueB26`: B26 bah_true — categorical (false, correct)
+  - `bah_answerB27`: B27 bah_answer — string
+  - `bah_solutionB27`: B27 bah_solution — string
+  - `bah_trueB27`: B27 bah_true — categorical (false, correct)
+  - `bah_answerB28a`: B28a bah_answer — string
+  - `bah_solutionB28a`: B28a bah_solution — string
+  - `bah_trueB28a`: B28a bah_true — categorical (false, correct)
+  - `bah_answerB29`: B29 bah_answer — string
+  - `bah_solutionB29`: B29 bah_solution — string
+  - `bah_trueB29`: B29 bah_true — categorical (false, correct)
+  - `bah_answerB310a`: B310a bah_answer — string
+  - `bah_solutionB310a`: B310a bah_solution — string
+  - `bah_trueB310a`: B310a bah_true — categorical (false, correct)
+  - `bah_answerB311`: B311 bah_answer — string
+  - `bah_solutionB311`: B311 bah_solution — string
+  - `bah_trueB311`: B311 bah_true — categorical (false, correct)
+  - `bah_answerB312`: B312 bah_answer — string
+  - `bah_solutionB312`: B312 bah_solution — string
+  - `bah_trueB312`: B312 bah_true — categorical (false, correct)
+  - `bah_answerB313`: B313 bah_answer — string
+  - `bah_solutionB313`: B313 bah_solution — string
+  - `bah_trueB313`: B313 bah_true — categorical (false, correct)
+  - `bah_answerB314`: B314 bah_answer — string
+  - `bah_solutionB314`: B314 bah_solution — string
+  - `bah_trueB314`: B314 bah_true — categorical (false, correct)
+  - `bah_answerB31a`: B31a bah_answer — string
+  - `bah_solutionB31a`: B31a bah_solution — string
+  - `bah_trueB31a`: B31a bah_true — categorical (false, correct)
+  - `bah_answerB32`: B32 bah_answer — string
+  - `bah_solutionB32`: B32 bah_solution — string
+  - `bah_trueB32`: B32 bah_true — categorical (false, correct)
+  - `bah_answerB33a`: B33a bah_answer — string
+  - `bah_solutionB33a`: B33a bah_solution — string
+  - `bah_trueB33a`: B33a bah_true — categorical (false, correct)
+  - `bah_answerB34a`: B34a bah_answer — string
+  - `bah_solutionB34a`: B34a bah_solution — string
+  - `bah_trueB34a`: B34a bah_true — categorical (false, correct)
+  - `bah_answerB35`: B35 bah_answer — string
+  - `bah_solutionB35`: B35 bah_solution — string
+  - `bah_trueB35`: B35 bah_true — categorical (false, correct)
+  - `bah_answerB36`: B36 bah_answer — string
+  - `bah_solutionB36`: B36 bah_solution — string
+  - `bah_trueB36`: B36 bah_true — categorical (false, correct)
+  - `bah_answerB37a`: B37a bah_answer — string
+  - `bah_solutionB37a`: B37a bah_solution — string
+  - `bah_trueB37a`: B37a bah_true — categorical (false, correct)
+  - `bah_answerB38a`: B38a bah_answer — string
+  - `bah_solutionB38a`: B38a bah_solution — string
+  - `bah_trueB38a`: B38a bah_true — categorical (false, correct)
+  - `bah_answerB39`: B39 bah_answer — string
+  - `bah_solutionB39`: B39 bah_solution — string
+  - `bah_trueB39`: B39 bah_true — categorical (false, correct)
+  - `bah_answerB41`: B41 bah_answer — string
+  - `bah_solutionB41`: B41 bah_solution — string
+  - `bah_trueB41`: B41 bah_true — categorical (false, correct)
+  - `bah_answerB410`: B410 bah_answer — string
+  - `bah_solutionB410`: B410 bah_solution — string
+  - `bah_trueB410`: B410 bah_true — categorical (false, correct)
+  - `bah_answerB411`: B411 bah_answer — string
+  - `bah_solutionB411`: B411 bah_solution — string
+  - `bah_trueB411`: B411 bah_true — categorical (false, correct)
+  - `bah_answerB412`: B412 bah_answer — string
+  - `bah_solutionB412`: B412 bah_solution — string
+  - `bah_trueB412`: B412 bah_true — categorical (false, correct)
+  - `bah_answerB413a`: B413a bah_answer — string
+  - `bah_solutionB413a`: B413a bah_solution — string
+  - `bah_trueB413a`: B413a bah_true — categorical (false, correct)
+  - `bah_answerB413b`: B413b bah_answer — string
+  - `bah_solutionB413b`: B413b bah_solution — string
+  - `bah_trueB413b`: B413b bah_true — categorical (false, correct)
+  - `bah_answerB414`: B414 bah_answer — string
+  - `bah_solutionB414`: B414 bah_solution — string
+  - `bah_trueB414`: B414 bah_true — categorical (false, correct)
+  - `bah_answerB415`: B415 bah_answer — string
+  - `bah_solutionB415`: B415 bah_solution — string
+  - `bah_trueB415`: B415 bah_true — categorical (false, correct)
+  - `bah_answerB416`: B416 bah_answer — string
+  - `bah_solutionB416`: B416 bah_solution — string
+  - `bah_trueB416`: B416 bah_true — categorical (false, correct)
+  - `bah_answerB418`: B418 bah_answer — string
+  - `bah_solutionB418`: B418 bah_solution — string
+  - `bah_trueB418`: B418 bah_true — categorical (false, correct)
+  - `bah_answerB42`: B42 bah_answer — string
+  - `bah_solutionB42`: B42 bah_solution — string
+  - `bah_trueB42`: B42 bah_true — categorical (false, correct)
+  - `bah_answerB43`: B43 bah_answer — string
+  - `bah_solutionB43`: B43 bah_solution — string
+  - `bah_trueB43`: B43 bah_true — categorical (false, correct)
+  - `bah_answerB44`: B44 bah_answer — string
+  - `bah_solutionB44`: B44 bah_solution — string
+  - `bah_trueB44`: B44 bah_true — categorical (false, correct)
+  - `bah_answerB45a`: B45a bah_answer — string
+  - `bah_solutionB45a`: B45a bah_solution — string
+  - `bah_trueB45a`: B45a bah_true — categorical (false, correct)
+  - `bah_answerB47a`: B47a bah_answer — string
+  - `bah_solutionB47a`: B47a bah_solution — string
+  - `bah_trueB47a`: B47a bah_true — categorical (false, correct)
+  - `bah_answerB48a`: B48a bah_answer — string
+  - `bah_solutionB48a`: B48a bah_solution — string
+  - `bah_trueB48a`: B48a bah_true — categorical (false, correct)
+  - `bah_answerB48b`: B48b bah_answer — string
+  - `bah_solutionB48b`: B48b bah_solution — string
+  - `bah_trueB48b`: B48b bah_true — categorical (false, correct)
+  - `bah_answerB51`: B51 bah_answer — string
+  - `bah_solutionB51`: B51 bah_solution — string
+  - `bah_trueB51`: B51 bah_true — categorical (false, correct)
+  - `bah_answerB510`: B510 bah_answer — string
+  - `bah_solutionB510`: B510 bah_solution — string
+  - `bah_trueB510`: B510 bah_true — categorical (false, correct)
+  - `bah_answerB511`: B511 bah_answer — string
+  - `bah_solutionB511`: B511 bah_solution — string
+  - `bah_trueB511`: B511 bah_true — categorical (false, correct)
+  - `bah_answerB512`: B512 bah_answer — string
+  - `bah_solutionB512`: B512 bah_solution — string
+  - `bah_trueB512`: B512 bah_true — categorical (false, correct)
+  - `bah_answerB513`: B513 bah_answer — string
+  - `bah_solutionB513`: B513 bah_solution — string
+  - `bah_trueB513`: B513 bah_true — categorical (false, correct)
+  - `bah_answerB52a`: B52a bah_answer — string
+  - `bah_solutionB52a`: B52a bah_solution — string
+  - `bah_trueB52a`: B52a bah_true — categorical (false, correct)
+  - `bah_answerB52b`: B52b bah_answer — string
+  - `bah_solutionB52b`: B52b bah_solution — string
+  - `bah_trueB52b`: B52b bah_true — categorical (false, correct)
+  - `bah_answerB54`: B54 bah_answer — string
+  - `bah_solutionB54`: B54 bah_solution — string
+  - `bah_trueB54`: B54 bah_true — categorical (false, correct)
+  - `bah_answerB56`: B56 bah_answer — string
+  - `bah_solutionB56`: B56 bah_solution — string
+  - `bah_trueB56`: B56 bah_true — categorical (false, correct)
+  - `bah_answerB57`: B57 bah_answer — string
+  - `bah_solutionB57`: B57 bah_solution — string
+  - `bah_trueB57`: B57 bah_true — categorical (false, correct)
+  - `bah_answerB58`: B58 bah_answer — string
+  - `bah_solutionB58`: B58 bah_solution — string
+  - `bah_trueB58`: B58 bah_true — categorical (false, correct)
+  - `bah_answerB59`: B59 bah_answer — string
+  - `bah_solutionB59`: B59 bah_solution — string
+  - `bah_trueB59`: B59 bah_true — categorical (false, correct)
+  - `bah_answerB61`: B61 bah_answer — string
+  - `bah_solutionB61`: B61 bah_solution — string
+  - `bah_trueB61`: B61 bah_true — categorical (false, correct)
+  - `bah_answerB62`: B62 bah_answer — string
+  - `bah_solutionB62`: B62 bah_solution — string
+  - `bah_trueB62`: B62 bah_true — categorical (false, correct)
+  - `bah_answerB63`: B63 bah_answer — string
+  - `bah_solutionB63`: B63 bah_solution — string
+  - `bah_trueB63`: B63 bah_true — categorical (false, correct)
+  - `bah_answerB64`: B64 bah_answer — string
+  - `bah_solutionB64`: B64 bah_solution — string
+  - `bah_trueB64`: B64 bah_true — categorical (false, correct)
+  - `bah_answerB65`: B65 bah_answer — string
+  - `bah_solutionB65`: B65 bah_solution — string
+  - `bah_trueB65`: B65 bah_true — categorical (false, correct)
+  - `bah_answerB66`: B66 bah_answer — string
+  - `bah_solutionB66`: B66 bah_solution — string
+  - `bah_trueB66`: B66 bah_true — categorical (false, correct)
+  - `id_desa`: VillageID — string
+  - `id_sd`: ID sekolah — string
+  - `id_student`: ID anak — string
+  - `grade`: Grade level of student — numeric
+  - `type`: Paket soal — string
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `id_guru`: TeacherID — numeric
+  - `bah_score`: Overall score in Bahasa — numeric
 
 #### math_anchor.dta
 - **Description**: Survey Data: Student Mathematics Test Answers and Result
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 31022
+- **Variables**: 411
+- **Variables**:
+  - `studid`:  — string
+  - `mat_answerM11`: M11 mat_answer — string
+  - `mat_solutionM11`: M11 mat_solution — string
+  - `mat_trueM11`: M11 mat_true — categorical (false, correct)
+  - `mat_answerM110`: M110 mat_answer — string
+  - `mat_solutionM110`: M110 mat_solution — string
+  - `mat_trueM110`: M110 mat_true — categorical (false, correct)
+  - `mat_answerM110a`: M110a mat_answer — string
+  - `mat_solutionM110a`: M110a mat_solution — string
+  - `mat_trueM110a`: M110a mat_true — categorical (false, correct)
+  - `mat_answerM111a`: M111a mat_answer — string
+  - `mat_solutionM111a`: M111a mat_solution — string
+  - `mat_trueM111a`: M111a mat_true — categorical (false, correct)
+  - `mat_answerM112a`: M112a mat_answer — string
+  - `mat_solutionM112a`: M112a mat_solution — string
+  - `mat_trueM112a`: M112a mat_true — categorical (false, correct)
+  - `mat_answerM113`: M113 mat_answer — string
+  - `mat_solutionM113`: M113 mat_solution — string
+  - `mat_trueM113`: M113 mat_true — categorical (false, correct)
+  - `mat_answerM113a`: M113a mat_answer — string
+  - `mat_solutionM113a`: M113a mat_solution — string
+  - `mat_trueM113a`: M113a mat_true — categorical (false, correct)
+  - `mat_answerM114`: M114 mat_answer — string
+  - `mat_solutionM114`: M114 mat_solution — string
+  - `mat_trueM114`: M114 mat_true — categorical (false, correct)
+  - `mat_answerM115`: M115 mat_answer — string
+  - `mat_solutionM115`: M115 mat_solution — string
+  - `mat_trueM115`: M115 mat_true — categorical (false, correct)
+  - `mat_answerM116`: M116 mat_answer — string
+  - `mat_solutionM116`: M116 mat_solution — string
+  - `mat_trueM116`: M116 mat_true — categorical (false, correct)
+  - `mat_answerM117`: M117 mat_answer — string
+  - `mat_solutionM117`: M117 mat_solution — string
+  - `mat_trueM117`: M117 mat_true — categorical (false, correct)
+  - `mat_answerM118`: M118 mat_answer — string
+  - `mat_solutionM118`: M118 mat_solution — string
+  - `mat_trueM118`: M118 mat_true — categorical (false, correct)
+  - `mat_answerM119`: M119 mat_answer — string
+  - `mat_solutionM119`: M119 mat_solution — string
+  - `mat_trueM119`: M119 mat_true — categorical (false, correct)
+  - `mat_answerM11a`: M11a mat_answer — string
+  - `mat_solutionM11a`: M11a mat_solution — string
+  - `mat_trueM11a`: M11a mat_true — categorical (false, correct)
+  - `mat_answerM12`: M12 mat_answer — string
+  - `mat_solutionM12`: M12 mat_solution — string
+  - `mat_trueM12`: M12 mat_true — categorical (false, correct)
+  - `mat_answerM120`: M120 mat_answer — string
+  - `mat_solutionM120`: M120 mat_solution — string
+  - `mat_trueM120`: M120 mat_true — categorical (false, correct)
+  - `mat_answerM121`: M121 mat_answer — string
+  - `mat_solutionM121`: M121 mat_solution — string
+  - `mat_trueM121`: M121 mat_true — categorical (false, correct)
+  - `mat_answerM121a`: M121a mat_answer — string
+  - `mat_solutionM121a`: M121a mat_solution — string
+  - `mat_trueM121a`: M121a mat_true — categorical (false, correct)
+  - `mat_answerM122`: M122 mat_answer — string
+  - `mat_solutionM122`: M122 mat_solution — string
+  - `mat_trueM122`: M122 mat_true — categorical (false, correct)
+  - `mat_answerM123`: M123 mat_answer — string
+  - `mat_solutionM123`: M123 mat_solution — string
+  - `mat_trueM123`: M123 mat_true — categorical (false, correct)
+  - `mat_answerM124`: M124 mat_answer — string
+  - `mat_solutionM124`: M124 mat_solution — string
+  - `mat_trueM124`: M124 mat_true — categorical (false, correct)
+  - `mat_answerM125`: M125 mat_answer — string
+  - `mat_solutionM125`: M125 mat_solution — string
+  - `mat_trueM125`: M125 mat_true — categorical (false, correct)
+  - `mat_answerM126`: M126 mat_answer — string
+  - `mat_solutionM126`: M126 mat_solution — string
+  - `mat_trueM126`: M126 mat_true — categorical (false, correct)
+  - `mat_answerM13`: M13 mat_answer — string
+  - `mat_solutionM13`: M13 mat_solution — string
+  - `mat_trueM13`: M13 mat_true — categorical (false, correct)
+  - `mat_answerM13B`: M13B mat_answer — string
+  - `mat_solutionM13B`: M13B mat_solution — string
+  - `mat_trueM13B`: M13B mat_true — categorical (false, correct)
+  - `mat_answerM13a`: M13a mat_answer — string
+  - `mat_solutionM13a`: M13a mat_solution — string
+  - `mat_trueM13a`: M13a mat_true — categorical (false, correct)
+  - `mat_answerM14`: M14 mat_answer — string
+  - `mat_solutionM14`: M14 mat_solution — string
+  - `mat_trueM14`: M14 mat_true — categorical (false, correct)
+  - `mat_answerM15`: M15 mat_answer — string
+  - `mat_solutionM15`: M15 mat_solution — string
+  - `mat_trueM15`: M15 mat_true — categorical (false, correct)
+  - `mat_answerM15a`: M15a mat_answer — string
+  - `mat_solutionM15a`: M15a mat_solution — string
+  - `mat_trueM15a`: M15a mat_true — categorical (false, correct)
+  - `mat_answerM16`: M16 mat_answer — string
+  - `mat_solutionM16`: M16 mat_solution — string
+  - `mat_trueM16`: M16 mat_true — categorical (false, correct)
+  - `mat_answerM17`: M17 mat_answer — string
+  - `mat_solutionM17`: M17 mat_solution — string
+  - `mat_trueM17`: M17 mat_true — categorical (false, correct)
+  - `mat_answerM18`: M18 mat_answer — string
+  - `mat_solutionM18`: M18 mat_solution — string
+  - `mat_trueM18`: M18 mat_true — categorical (false, correct)
+  - `mat_answerM18a`: M18a mat_answer — string
+  - `mat_solutionM18a`: M18a mat_solution — string
+  - `mat_trueM18a`: M18a mat_true — categorical (false, correct)
+  - `mat_answerM19`: M19 mat_answer — string
+  - `mat_solutionM19`: M19 mat_solution — string
+  - `mat_trueM19`: M19 mat_true — categorical (false, correct)
+  - `mat_answerM211`: M211 mat_answer — string
+  - `mat_solutionM211`: M211 mat_solution — string
+  - `mat_trueM211`: M211 mat_true — categorical (false, correct)
+  - `mat_answerM212a`: M212a mat_answer — string
+  - `mat_solutionM212a`: M212a mat_solution — string
+  - `mat_trueM212a`: M212a mat_true — categorical (false, correct)
+  - `mat_answerM212b`: M212b mat_answer — string
+  - `mat_solutionM212b`: M212b mat_solution — string
+  - `mat_trueM212b`: M212b mat_true — categorical (false, correct)
+  - `mat_answerM213`: M213 mat_answer — string
+  - `mat_solutionM213`: M213 mat_solution — string
+  - `mat_trueM213`: M213 mat_true — categorical (false, correct)
+  - `mat_answerM214`: M214 mat_answer — string
+  - `mat_solutionM214`: M214 mat_solution — string
+  - `mat_trueM214`: M214 mat_true — categorical (false, correct)
+  - `mat_answerM215`: M215 mat_answer — string
+  - `mat_solutionM215`: M215 mat_solution — string
+  - `mat_trueM215`: M215 mat_true — categorical (false, correct)
+  - `mat_answerM216`: M216 mat_answer — string
+  - `mat_solutionM216`: M216 mat_solution — string
+  - `mat_trueM216`: M216 mat_true — categorical (false, correct)
+  - `mat_answerM217`: M217 mat_answer — string
+  - `mat_solutionM217`: M217 mat_solution — string
+  - `mat_trueM217`: M217 mat_true — categorical (false, correct)
+  - `mat_answerM218`: M218 mat_answer — string
+  - `mat_solutionM218`: M218 mat_solution — string
+  - `mat_trueM218`: M218 mat_true — categorical (false, correct)
+  - `mat_answerM219`: M219 mat_answer — string
+  - `mat_solutionM219`: M219 mat_solution — string
+  - `mat_trueM219`: M219 mat_true — categorical (false, correct)
+  - `mat_answerM219a`: M219a mat_answer — string
+  - `mat_solutionM219a`: M219a mat_solution — string
+  - `mat_trueM219a`: M219a mat_true — categorical (false, correct)
+  - `mat_answerM220`: M220 mat_answer — string
+  - `mat_solutionM220`: M220 mat_solution — string
+  - `mat_trueM220`: M220 mat_true — categorical (false, correct)
+  - `mat_answerM221`: M221 mat_answer — string
+  - `mat_solutionM221`: M221 mat_solution — string
+  - `mat_trueM221`: M221 mat_true — categorical (false, correct)
+  - `mat_answerM222`: M222 mat_answer — string
+  - `mat_solutionM222`: M222 mat_solution — string
+  - `mat_trueM222`: M222 mat_true — categorical (false, correct)
+  - `mat_answerM223`: M223 mat_answer — string
+  - `mat_solutionM223`: M223 mat_solution — string
+  - `mat_trueM223`: M223 mat_true — categorical (false, correct)
+  - `mat_answerM224`: M224 mat_answer — string
+  - `mat_solutionM224`: M224 mat_solution — string
+  - `mat_trueM224`: M224 mat_true — categorical (false, correct)
+  - `mat_answerM225a`: M225a mat_answer — string
+  - `mat_solutionM225a`: M225a mat_solution — string
+  - `mat_trueM225a`: M225a mat_true — categorical (false, correct)
+  - `mat_answerM225b`: M225b mat_answer — string
+  - `mat_solutionM225b`: M225b mat_solution — string
+  - `mat_trueM225b`: M225b mat_true — categorical (false, correct)
+  - `mat_answerM226`: M226 mat_answer — string
+  - `mat_solutionM226`: M226 mat_solution — string
+  - `mat_trueM226`: M226 mat_true — categorical (false, correct)
+  - `mat_answerM227`: M227 mat_answer — string
+  - `mat_solutionM227`: M227 mat_solution — string
+  - `mat_trueM227`: M227 mat_true — categorical (false, correct)
+  - `mat_answerM228`: M228 mat_answer — string
+  - `mat_solutionM228`: M228 mat_solution — string
+  - `mat_trueM228`: M228 mat_true — categorical (false, correct)
+  - `mat_answerM229`: M229 mat_answer — string
+  - `mat_solutionM229`: M229 mat_solution — string
+  - `mat_trueM229`: M229 mat_true — categorical (false, correct)
+  - `mat_answerM23`: M23 mat_answer — string
+  - `mat_solutionM23`: M23 mat_solution — string
+  - `mat_trueM23`: M23 mat_true — categorical (false, correct)
+  - `mat_answerM230`: M230 mat_answer — string
+  - `mat_solutionM230`: M230 mat_solution — string
+  - `mat_trueM230`: M230 mat_true — categorical (false, correct)
+  - `mat_answerM231`: M231 mat_answer — string
+  - `mat_solutionM231`: M231 mat_solution — string
+  - `mat_trueM231`: M231 mat_true — categorical (false, correct)
+  - `mat_answerM232`: M232 mat_answer — string
+  - `mat_solutionM232`: M232 mat_solution — string
+  - `mat_trueM232`: M232 mat_true — categorical (false, correct)
+  - `mat_answerM233`: M233 mat_answer — string
+  - `mat_solutionM233`: M233 mat_solution — string
+  - `mat_trueM233`: M233 mat_true — categorical (false, correct)
+  - `mat_answerM234`: M234 mat_answer — string
+  - `mat_solutionM234`: M234 mat_solution — string
+  - `mat_trueM234`: M234 mat_true — categorical (false, correct)
+  - `mat_answerM23a`: M23a mat_answer — string
+  - `mat_solutionM23a`: M23a mat_solution — string
+  - `mat_trueM23a`: M23a mat_true — categorical (false, correct)
+  - `mat_answerM24`: M24 mat_answer — string
+  - `mat_solutionM24`: M24 mat_solution — string
+  - `mat_trueM24`: M24 mat_true — categorical (false, correct)
+  - `mat_answerM25`: M25 mat_answer — string
+  - `mat_solutionM25`: M25 mat_solution — string
+  - `mat_trueM25`: M25 mat_true — categorical (false, correct)
+  - `mat_answerM26`: M26 mat_answer — string
+  - `mat_solutionM26`: M26 mat_solution — string
+  - `mat_trueM26`: M26 mat_true — categorical (false, correct)
+  - `mat_answerM27`: M27 mat_answer — string
+  - `mat_solutionM27`: M27 mat_solution — string
+  - `mat_trueM27`: M27 mat_true — categorical (false, correct)
+  - `mat_answerM28`: M28 mat_answer — string
+  - `mat_solutionM28`: M28 mat_solution — string
+  - `mat_trueM28`: M28 mat_true — categorical (false, correct)
+  - `mat_answerM29`: M29 mat_answer — string
+  - `mat_solutionM29`: M29 mat_solution — string
+  - `mat_trueM29`: M29 mat_true — categorical (false, correct)
+  - `mat_answerM310`: M310 mat_answer — string
+  - `mat_solutionM310`: M310 mat_solution — string
+  - `mat_trueM310`: M310 mat_true — categorical (false, correct)
+  - `mat_answerM311`: M311 mat_answer — string
+  - `mat_solutionM311`: M311 mat_solution — string
+  - `mat_trueM311`: M311 mat_true — categorical (false, correct)
+  - `mat_answerM312`: M312 mat_answer — string
+  - `mat_solutionM312`: M312 mat_solution — string
+  - `mat_trueM312`: M312 mat_true — categorical (false, correct)
+  - `mat_answerM313`: M313 mat_answer — string
+  - `mat_solutionM313`: M313 mat_solution — string
+  - `mat_trueM313`: M313 mat_true — categorical (false, correct)
+  - `mat_answerM314a`: M314a mat_answer — string
+  - `mat_solutionM314a`: M314a mat_solution — string
+  - `mat_trueM314a`: M314a mat_true — categorical (false, correct)
+  - `mat_answerM315`: M315 mat_answer — string
+  - `mat_solutionM315`: M315 mat_solution — string
+  - `mat_trueM315`: M315 mat_true — categorical (false, correct)
+  - `mat_answerM316`: M316 mat_answer — string
+  - `mat_solutionM316`: M316 mat_solution — string
+  - `mat_trueM316`: M316 mat_true — categorical (false, correct)
+  - `mat_answerM317`: M317 mat_answer — string
+  - `mat_solutionM317`: M317 mat_solution — string
+  - `mat_trueM317`: M317 mat_true — categorical (false, correct)
+  - `mat_answerM318a`: M318a mat_answer — string
+  - `mat_solutionM318a`: M318a mat_solution — string
+  - `mat_trueM318a`: M318a mat_true — categorical (false, correct)
+  - `mat_answerM318b`: M318b mat_answer — string
+  - `mat_solutionM318b`: M318b mat_solution — string
+  - `mat_trueM318b`: M318b mat_true — categorical (false, correct)
+  - `mat_answerM319`: M319 mat_answer — string
+  - `mat_solutionM319`: M319 mat_solution — string
+  - `mat_trueM319`: M319 mat_true — categorical (false, correct)
+  - `mat_answerM32`: M32 mat_answer — string
+  - `mat_solutionM32`: M32 mat_solution — string
+  - `mat_trueM32`: M32 mat_true — categorical (false, correct)
+  - `mat_answerM320`: M320 mat_answer — string
+  - `mat_solutionM320`: M320 mat_solution — string
+  - `mat_trueM320`: M320 mat_true — categorical (false, correct)
+  - `mat_answerM321`: M321 mat_answer — string
+  - `mat_solutionM321`: M321 mat_solution — string
+  - `mat_trueM321`: M321 mat_true — categorical (false, correct)
+  - `mat_answerM322`: M322 mat_answer — string
+  - `mat_solutionM322`: M322 mat_solution — string
+  - `mat_trueM322`: M322 mat_true — categorical (false, correct)
+  - `mat_answerM33`: M33 mat_answer — string
+  - `mat_solutionM33`: M33 mat_solution — string
+  - `mat_trueM33`: M33 mat_true — categorical (false, correct)
+  - `mat_answerM34`: M34 mat_answer — string
+  - `mat_solutionM34`: M34 mat_solution — string
+  - `mat_trueM34`: M34 mat_true — categorical (false, correct)
+  - `mat_answerM35`: M35 mat_answer — string
+  - `mat_solutionM35`: M35 mat_solution — string
+  - `mat_trueM35`: M35 mat_true — categorical (false, correct)
+  - `mat_answerM37`: M37 mat_answer — string
+  - `mat_solutionM37`: M37 mat_solution — string
+  - `mat_trueM37`: M37 mat_true — categorical (false, correct)
+  - `mat_answerM38`: M38 mat_answer — string
+  - `mat_solutionM38`: M38 mat_solution — string
+  - `mat_trueM38`: M38 mat_true — categorical (false, correct)
+  - `mat_answerM39`: M39 mat_answer — string
+  - `mat_solutionM39`: M39 mat_solution — string
+  - `mat_trueM39`: M39 mat_true — categorical (false, correct)
+  - `mat_answerM41`: M41 mat_answer — string
+  - `mat_solutionM41`: M41 mat_solution — string
+  - `mat_trueM41`: M41 mat_true — categorical (false, correct)
+  - `mat_answerM410a`: M410a mat_answer — string
+  - `mat_solutionM410a`: M410a mat_solution — string
+  - `mat_trueM410a`: M410a mat_true — categorical (false, correct)
+  - `mat_answerM410b`: M410b mat_answer — string
+  - `mat_solutionM410b`: M410b mat_solution — string
+  - `mat_trueM410b`: M410b mat_true — categorical (false, correct)
+  - `mat_answerM410c`: M410c mat_answer — string
+  - `mat_solutionM410c`: M410c mat_solution — string
+  - `mat_trueM410c`: M410c mat_true — categorical (false, correct)
+  - `mat_answerM411`: M411 mat_answer — string
+  - `mat_solutionM411`: M411 mat_solution — string
+  - `mat_trueM411`: M411 mat_true — categorical (false, correct)
+  - `mat_answerM412a`: M412a mat_answer — string
+  - `mat_solutionM412a`: M412a mat_solution — string
+  - `mat_trueM412a`: M412a mat_true — categorical (false, correct)
+  - `mat_answerM412b`: M412b mat_answer — string
+  - `mat_solutionM412b`: M412b mat_solution — string
+  - `mat_trueM412b`: M412b mat_true — categorical (false, correct)
+  - `mat_answerM413`: M413 mat_answer — string
+  - `mat_solutionM413`: M413 mat_solution — string
+  - `mat_trueM413`: M413 mat_true — categorical (false, correct)
+  - `mat_answerM415a`: M415a mat_answer — string
+  - `mat_solutionM415a`: M415a mat_solution — string
+  - `mat_trueM415a`: M415a mat_true — categorical (false, correct)
+  - `mat_answerM415b`: M415b mat_answer — string
+  - `mat_solutionM415b`: M415b mat_solution — string
+  - `mat_trueM415b`: M415b mat_true — categorical (false, correct)
+  - `mat_answerM416a`: M416a mat_answer — string
+  - `mat_solutionM416a`: M416a mat_solution — string
+  - `mat_trueM416a`: M416a mat_true — categorical (false, correct)
+  - `mat_answerM416b`: M416b mat_answer — string
+  - `mat_solutionM416b`: M416b mat_solution — string
+  - `mat_trueM416b`: M416b mat_true — categorical (false, correct)
+  - `mat_answerM417a`: M417a mat_answer — string
+  - `mat_solutionM417a`: M417a mat_solution — string
+  - `mat_trueM417a`: M417a mat_true — categorical (false, correct)
+  - `mat_answerM417b`: M417b mat_answer — string
+  - `mat_solutionM417b`: M417b mat_solution — string
+  - `mat_trueM417b`: M417b mat_true — categorical (false, correct)
+  - `mat_answerM418`: M418 mat_answer — string
+  - `mat_solutionM418`: M418 mat_solution — string
+  - `mat_trueM418`: M418 mat_true — categorical (false, correct)
+  - `mat_answerM419`: M419 mat_answer — string
+  - `mat_solutionM419`: M419 mat_solution — string
+  - `mat_trueM419`: M419 mat_true — categorical (false, correct)
+  - `mat_answerM41a`: M41a mat_answer — string
+  - `mat_solutionM41a`: M41a mat_solution — string
+  - `mat_trueM41a`: M41a mat_true — categorical (false, correct)
+  - `mat_answerM42`: M42 mat_answer — string
+  - `mat_solutionM42`: M42 mat_solution — string
+  - `mat_trueM42`: M42 mat_true — categorical (false, correct)
+  - `mat_answerM420`: M420 mat_answer — string
+  - `mat_solutionM420`: M420 mat_solution — string
+  - `mat_trueM420`: M420 mat_true — categorical (false, correct)
+  - `mat_answerM42a`: M42a mat_answer — string
+  - `mat_solutionM42a`: M42a mat_solution — string
+  - `mat_trueM42a`: M42a mat_true — categorical (false, correct)
+  - `mat_answerM43`: M43 mat_answer — string
+  - `mat_solutionM43`: M43 mat_solution — string
+  - `mat_trueM43`: M43 mat_true — categorical (false, correct)
+  - `mat_answerM44`: M44 mat_answer — string
+  - `mat_solutionM44`: M44 mat_solution — string
+  - `mat_trueM44`: M44 mat_true — categorical (false, correct)
+  - `mat_answerM45a`: M45a mat_answer — string
+  - `mat_solutionM45a`: M45a mat_solution — string
+  - `mat_trueM45a`: M45a mat_true — categorical (false, correct)
+  - `mat_answerM45b`: M45b mat_answer — string
+  - `mat_solutionM45b`: M45b mat_solution — string
+  - `mat_trueM45b`: M45b mat_true — categorical (false, correct)
+  - `mat_answerM46`: M46 mat_answer — string
+  - `mat_solutionM46`: M46 mat_solution — string
+  - `mat_trueM46`: M46 mat_true — categorical (false, correct)
+  - `mat_answerM47a`: M47a mat_answer — string
+  - `mat_solutionM47a`: M47a mat_solution — string
+  - `mat_trueM47a`: M47a mat_true — categorical (false, correct)
+  - `mat_answerM47b`: M47b mat_answer — string
+  - `mat_solutionM47b`: M47b mat_solution — string
+  - `mat_trueM47b`: M47b mat_true — categorical (false, correct)
+  - `mat_answerM48a`: M48a mat_answer — string
+  - `mat_solutionM48a`: M48a mat_solution — string
+  - `mat_trueM48a`: M48a mat_true — categorical (false, correct)
+  - `mat_answerM48b`: M48b mat_answer — string
+  - `mat_solutionM48b`: M48b mat_solution — string
+  - `mat_trueM48b`: M48b mat_true — categorical (false, correct)
+  - `mat_answerM511`: M511 mat_answer — string
+  - `mat_solutionM511`: M511 mat_solution — string
+  - `mat_trueM511`: M511 mat_true — categorical (false, correct)
+  - `mat_answerM512`: M512 mat_answer — string
+  - `mat_solutionM512`: M512 mat_solution — string
+  - `mat_trueM512`: M512 mat_true — categorical (false, correct)
+  - `mat_answerM513`: M513 mat_answer — string
+  - `mat_solutionM513`: M513 mat_solution — string
+  - `mat_trueM513`: M513 mat_true — categorical (false, correct)
+  - `mat_answerM515P`: M515P mat_answer — string
+  - `mat_solutionM515P`: M515P mat_solution — string
+  - `mat_trueM515P`: M515P mat_true — categorical (false, correct)
+  - `mat_answerM517P`: M517P mat_answer — string
+  - `mat_solutionM517P`: M517P mat_solution — string
+  - `mat_trueM517P`: M517P mat_true — categorical (false, correct)
+  - `mat_answerM519P`: M519P mat_answer — string
+  - `mat_solutionM519P`: M519P mat_solution — string
+  - `mat_trueM519P`: M519P mat_true — categorical (false, correct)
+  - `mat_answerM521`: M521 mat_answer — string
+  - `mat_solutionM521`: M521 mat_solution — string
+  - `mat_trueM521`: M521 mat_true — categorical (false, correct)
+  - `mat_answerM524P`: M524P mat_answer — string
+  - `mat_solutionM524P`: M524P mat_solution — string
+  - `mat_trueM524P`: M524P mat_true — categorical (false, correct)
+  - `mat_answerM58`: M58 mat_answer — string
+  - `mat_solutionM58`: M58 mat_solution — string
+  - `mat_trueM58`: M58 mat_true — categorical (false, correct)
+  - `mat_answerM610P`: M610P mat_answer — string
+  - `mat_solutionM610P`: M610P mat_solution — string
+  - `mat_trueM610P`: M610P mat_true — categorical (false, correct)
+  - `mat_answerM65P`: M65P mat_answer — string
+  - `mat_solutionM65P`: M65P mat_solution — string
+  - `mat_trueM65P`: M65P mat_true — categorical (false, correct)
+  - `mat_answerM67`: M67 mat_answer — string
+  - `mat_solutionM67`: M67 mat_solution — string
+  - `mat_trueM67`: M67 mat_true — categorical (false, correct)
+  - `mat_answerM68P`: M68P mat_answer — string
+  - `mat_solutionM68P`: M68P mat_solution — string
+  - `mat_trueM68P`: M68P mat_true — categorical (false, correct)
+  - `mat_answerM69P`: M69P mat_answer — string
+  - `mat_solutionM69P`: M69P mat_solution — string
+  - `mat_trueM69P`: M69P mat_true — categorical (false, correct)
+  - `id_desa`: VillageID — string
+  - `id_sd`: ID sekolah — string
+  - `id_student`: ID anak — string
+  - `grade`: Grade level of student — numeric
+  - `type`: Paket soal — string
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `id_guru`: TeacherID — numeric
+  - `mat_score`: Overall score in Math — numeric
 
 #### sla_qx_level.dta
 - **Description**: Survey Data: Student Test Answer and Result (Bahasa Indonesia and Mathematics)
-- **Cases**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
-- **Variables**: *[To be populated from data dictionary]*
+- **Cases**: 932776
+- **Variables**: 48
+- **Variables**:
+  - `id_desa`: VillageID — string
+  - `id_sd`: ID sekolah — string
+  - `id_student`: ID anak — string
+  - `grade`: Grade level of student — numeric
+  - `type`: Paket soal — string
+  - `no_question`: number of question — numeric
+  - `bah_answer`: Bahasa - answer given by student — string
+  - `bah_solution`: Correct solution for Bahasa — string
+  - `mat_answer`: Math - answer given by student — string
+  - `mat_solution`: Correct solution for Math — string
+  - `childid_new`: Child ID — string
+  - `studentid_new`: Studentid ID — string
+  - `schid_new`: School ID — string
+  - `villageid_new`: Village ID — string
+  - `dchildid_pnl`: ID Panel anak yang digantikan — string
+  - `dcov01d`: TIPE ANAK SAMPLE — categorical (1.PANEL, 3.BARU, 5.Baru dari Rumah tangga panel pengganti anak panel, 6.Bukan anak sample Rumah Tangga)
+  - `jcov01a`: Tanggal penilaian#tanggal — numeric
+  - `jcov01b`: Tanggal penilaian#Bulan — numeric
+  - `jcov01c`: Tanggal penilaian#Tahun — numeric
+  - `id_guru`: TeacherID — numeric
+  - `jcov04b`: Kode penilai — string
+  - `kcov05a`: Apakah anak di Tes — categorical (1.Dites, 2.Dites ada keterangan Anak ABK, 3.Tidak di tes)
+  - `kcov06`: Kelas — string
+  - `jcov07`: Tinggal Bersama — string
+  - `jcov07oth`: Tinggal Bersama#others — string
+  - `jcov08`: Belajar bersama — string
+  - `jcov08oth`: Belajar bersama#others — string
+  - `jcov09`: Bahasa yang digunakan saat belajar di rumah — string
+  - `jcov09oth`: Bahasa yang digunakan saat belajar di rumah#others — string
+  - `jcov10a`: Jam mulai soal bahasa — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0)
+  - `jcov10b`: Menit mulai soal bahasa — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0)
+  - `jcov10c`: Jam akhir soal bahasa — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 99.Missing)
+  - `jcov10d`: Menit akhir soal bahasa — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 99.Missing)
+  - `jcov11a`: Jam mulai soal matematika — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 99.Missing)
+  - `jcov11b`: Menit mulai soal matematika — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 99.Missing)
+  - `jcov11c`: Jam akhir soal matematika — categorical (6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 99.Missing)
+  - `jcov11d`: menit akhir soal matematika — categorical (0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 99.Missing)
+  - `jcov05a`: Apakah Anak di tes? — categorical (1.Dites, 2.Dites ada ketereangan anak ABK, 3.Tidak di tes)
+  - `bah_true`: Correct bahasa answer given — categorical (false, correct)
+  - `mat_true`: Correct math answer given — categorical (false, correct)
+  - `bah_score`: Overall score in Bahasa — numeric
+  - `mat_score`: Overall score in Math — numeric
+  - `bah_answered`: Bahasa question is answered — numeric
+  - `mat_answered`: Math question is answered — numeric
+  - `sla_bah_totalanswered`: Total Bahasa questions answered — numeric
+  - `sla_mat_totalanswered`: Total Math questions answered — numeric
+  - `sla_bah_complete`: Bahasa questions are completed — numeric
+  - `sla_mat_complete`: Math questions are completed — numeric
 
----
 
 ## Summary Statistics
 
