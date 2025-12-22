@@ -1,348 +1,119 @@
-## 1. About KIAT and the data availability
 
-From the main KIAT impact evaluation (“Scores, Camera, Action”) and the World Bank report, the parent/household survey includes, at least:
+# KIAT Guru: DID Documentation for Learning Gains and Parental Mechanisms
 
-* **Education expenditures** on the child in the previous academic year (books, uniforms, fees, etc.). ([RISE Programme][1])
-* **Parental time investments**:
+**by: Atha Bintang Wahyu M. (23/511656/EK/24267)**
 
-  * time helping with homework,
-  * attending school meetings,
-  * visiting school to talk with teachers (they explicitly mention increased time and money invested). ([RISE Programme][1])
-* **Expectations / beliefs**:
+## 1. Background and purpose
 
-  * expectations about the child’s future education level,
-  * satisfaction with teacher service and school quality. At baseline, parents reported high satisfaction despite poor learning, interpreted as low expectations or lack of information. ([World Bank][2])
+This repository documents a difference-in-differences (DID) evaluation of the KIAT Guru interventions, focusing on whether changes in parental engagement and parental expectations are associated with students’ learning gains between baseline and endline. KIAT Guru randomly assigned schools into one of four arms (Control, SAM, SAM+Score, SAM+Camera). The empirical goal is twofold: (i) estimate intent-to-treat (ITT) effects of each arm on student learning gains, and (ii) examine reduced-form evidence on mechanisms by assessing whether the learning ITT effects shrink when parental mediators are incorporated.
 
-Gaduh et al. report that in treatment communities:
+The analysis follows a **pure DID / first-differences strategy**, intentionally avoiding ANCOVA specifications (i.e., the baseline outcome is not included as a regressor). Identification therefore relies on randomized assignment, stratification design, and within-unit differencing across waves.
 
-* Education expenditures increase by about IDR 29,000 (≈ USD 2) on average. ([RISE Programme][1])
-* Parents spend more time on children’s education (homework, school meetings). ([RISE Programme][1])
+## 2. Data overview (what is being used)
 
-But they treat this as supporting evidence, not the central focus of the paper. That’s exactly the gap you’re targeting: putting **parental behaviour and beliefs** at the centre as the mechanism.
+The analysis combines baseline and endline data and aligns them at the individual and school levels:
 
-So yes: the data are there, and they already show non-zero effects. You’re not gambling on missing variables.
+* **Waves:** baseline (2016) and endline (2018), using a **balanced panel** of children (and corresponding parent/household respondents where applicable).
+* **Treatment assignment:** school-level treatment arm indicator from process monitoring sources, merged to survey data using school identifiers.
+* **Main outcomes:** grade-adjusted standardized test scores in Indonesian and mathematics, constructed consistently across waves to enable gain calculations.
+* **Parental mechanisms (mediators):** parental engagement and parental expectations measures constructed as indices (and optionally components) from parent/household survey modules. These capture behaviors and beliefs such as time supporting study, education-related spending, expectations for schooling attainment, and perceived school responsiveness/parent agency.
+
+## 3. Core DID logic and identification
+
+### Why DID here
+
+With two survey waves, DID is implemented as **first differences** (change scores). For each student $i$ in school $s$, learning gain is:
+$$
+\Delta Y_{is} = Y_{is,\text{endline}} - Y_{is,\text{baseline}}.
+$$
+For each household/parent $h$ associated with school $s$, mediator change is:
+$$
+\Delta M_{hs} = M_{hs,\text{endline}} - M_{hs,\text{baseline}}.
+$$
+
+Because treatment assignment is randomized at the school level, differencing primarily serves to:
+
+1. align the estimand with “learning gains,” and
+2. remove time-invariant individual/household heterogeneity.
+
+### Key inference choices
+
+* **Stratification fixed effects:** included because assignment is stratified; they are treated as design controls.
+* **Standard errors:** clustered at the **school level** (the randomization unit).
+* **Sample discipline:** main estimates use the balanced panel; attrition diagnostics are documented separately.
+
+## 4. Variables and construction principles
+
+* **Test scores:** standardized within grade (and wave where needed) to ensure comparability across cohorts and test forms. Main outcomes are $\Delta$ standardized scores for Indonesian and mathematics, and optionally a combined index.
+* **Mediator indices:** constructed using standardized components (z-scores) so the index reflects relative changes across households rather than scale differences across questions. Component-level analysis is treated as secondary and requires multiple-testing control.
+* **Controls:** baseline child and household characteristics (e.g., sex, age, parental education) can be used for balance checks, attrition checks, and precision in robustness runs. They are not required for identification under random assignment + DID.
+
+## 5. Interpretation boundaries (important)
+
+This setup provides clean ITT estimates for learning gains and for parental mechanisms. However, the “mediation” interpretation is deliberately framed as **reduced-form evidence**: adding mediators and observing treatment-coefficient shrinkage indicates consistency with a parental channel, but it does not automatically establish fully causal mediation because mediator–outcome relationships can still be confounded by time-varying shocks or unobserved changes correlated with mediator changes.
 
 ---
 
-## 2. Sharpened research question and hypotheses
+Below is the **model run list** for the **pure DID / first-difference setup (no ANCOVA)**, aligned with your slide logic (ITT on mediators → ITT on learning → learning with mediators), using the **balanced panel baseline–endline** sample. 
 
-### Research question (paper-ready)
+**Core definitions (used throughout):**
 
-> How much of KIAT Guru’s impact on student learning in remote Indonesian primary schools is mediated through changes in parental engagement and expectations?
-
-You can split this into subquestions:
-
-1. **Treatment → parents**:
-   Do KIAT interventions (SAM, SAM+Score, SAM+Cam) increase parental engagement (time, spending, participation) and shift expectations and satisfaction?
-2. **Parents → learning (conditional)**:
-   Are higher parental engagement and expectations associated with better student learning outcomes, controlling for treatment and baseline learning?
-3. **Mediation / channels**:
-   How much does the estimated treatment effect on learning shrink when parental engagement and expectations are included in the model?
-
-### Hypotheses (testable)
-
-H1. KIAT treatments, especially SAM+Cam, **increase parental investments** in children’s education (time and money) relative to pure control schools. ([RISE Programme][1])
-H2. KIAT treatments **raise parental expectations** regarding their child’s educational attainment and reduce the mismatch between perceived and actual learning (parents become more “aware”). ([World Bank][2])
-H3. Students whose parents increase engagement more strongly show **larger gains in learning**, even after controlling for treatment and baseline test scores.
-H4. When parental engagement and expectations are included in the learning regression, the **coefficient on KIAT treatment arms declines**, suggesting that part of the program’s effect operates through parental channels (partial mediation).
-
-You are not claiming full formal mediation like in a structural model; you are doing **reduced-form plus mediation discussion**.
+* $\Delta Y_{is} = Y_{is1} - Y_{is0}$, where $Y$ is the **grade-adjusted standardized test score** (Indonesian, math, or combined). 
+* $\Delta M_{hs} = M_{hs1} - M_{hs0}$, where $M$ is a parental mechanism (engagement/expectations index or components). 
+* Treatment is school-level, randomized **within strata** into Control, SAM, SAM+Score, SAM+Cam. 
+* Always cluster SEs at the **school** level (randomization unit) and include **strata FE** $\alpha_k$. 
 
 ---
 
-## 3. Empirical strategy
+### Table: models to run (DID / first-differences, no ANCOVA)
 
-Assume:
-
-* School (s) in treatment arm (k \in {\text{Control}, SAM, SAMScore, SAMCam}).
-* Time (t \in {\text{baseline}, \text{endline}}). You can optionally add follow-up.
-* Student (i) linked to a parent/household (h). In practice, the parent data may be attached to the “target child”.
-
-### 3.1. Step 1 – ITT of treatment on parental mechanisms
-
-Define key mediators (M_{hst}):
-
-* (M^{time}_{hst}): time helping with homework, frequency of visits to school / meetings.
-* (M^{money}_{hst}): education spending for the child in last academic year. ([RISE Programme][1])
-* (M^{exp}_{hst}): expected completed education (e.g. junior secondary, senior secondary, tertiary).
-* (M^{sat}_{hst}): satisfaction with teacher service/school quality.
-
-Treatments:
-
-* Dummy indicators: (SAM_s), (SAMScore_s), (SAMCam_s). Control is omitted baseline.
-
-Recommended form: **ANCOVA** (better power and standard in RCTs) rather than pure DID. For each mediator (M):
-
-[
-M_{hs,1} = \alpha
-
-* \beta_1 SAM_s
-* \beta_2 SAMScore_s
-* \beta_3 SAMCam_s
-* \gamma M_{hs,0}
-* \delta' X_{hs,0}
-* \theta_z Z_s
-* \epsilon_{hs}
-  ]
-
-- Subscript 0 = baseline, 1 = endline.
-- (X_{hs,0}): baseline household covariates (parent education, poverty, etc.).
-- (Z_s): stratification fixed effects (district, remoteness strata).
-- Cluster SEs at school or village level.
-
-Interpretation:
-
-* (\beta_1,\beta_2,\beta_3) are **ITT effects** of each KIAT arm on parental mechanism (M), controlling for baseline (M).
-* This is fully causal since treatment is randomized at school level.
-
-You can also estimate a simpler **DID** version:
-
-[
-M_{hst} = \alpha
-
-* \lambda_t
-* \beta_1 (SAM_s \times Post_t)
-* \beta_2 (SAMScore_s \times Post_t)
-* \beta_3 (SAMCam_s \times Post_t)
-* \delta' X_{hs,0}
-* \theta_z Z_s
-* u_{hs} + \epsilon_{hst}
-  ]
-
-where (Post_t = 1) at endline, (u_{hs}) is a household FE if you truly have panel parents.
-
-In practice, ANCOVA at endline with baseline control is enough for a course paper.
-
-### 3.2. Step 2 – ITT of treatment on learning (reduced form)
-
-Define student test score (Y_{is1}) (standardized Indonesian and/or math scores at endline). ([RISE Programme][3])
-
-Baseline score (Y_{is0}) from initial tests.
-
-Standard ANCOVA learning regression:
-
-[
-Y_{is1} = \alpha
-
-* \tau_1 SAM_s
-* \tau_2 SAMScore_s
-* \tau_3 SAMCam_s
-* \phi Y_{is0}
-* \delta' X_{is0}
-* \theta_z Z_s
-* \eta_{is}
-  ]
-
-- (\tau_1,\tau_2,\tau_3) = ITT learning effects of each arm (you will reproduce something close to Gaduh et al.’s main results). ([RISE Programme][1])
-
-You need this as your baseline to compare with mediated models.
-
-### 3.3. Step 3 – Learning regression with parental mediators
-
-Now include parental mediators in the learning regression. For each mediator (you can start with one composite index, then separate dimensions):
-
-[
-Y_{is1} = \alpha
-
-* \tau'_1 SAM_s
-* \tau'_2 SAMScore_s
-* \tau'_3 SAMCam_s
-* \theta M_{hs1}
-* \phi Y_{is0}
-* \delta' X_{is0}
-* \theta_z Z_s
-* \eta_{is}
-  ]
-
-Key objects:
-
-* (\theta): association between parental mechanism (M) and learning, holding treatment and baseline performance constant.
-* (\tau'_k): remaining direct effect of treatment arm (k) on learning after controlling for (M).
-
-**Mediation logic (non-structural):**
-
-* If:
-
-  * Step 1: (\beta_k) (treatment → (M)) significant, and
-  * Step 3: (\theta) significant, and
-  * (|\tau'_k| < |\tau_k|) (treatment effect shrinks when (M) is in the model),
-
-  then you can argue that **some of the treatment effect is mediated through changes in parental behaviour/beliefs**.
-
-You can quantify the percentage reduction:
-
-[
-\text{Share mediated (rough)} \approx \frac{\tau_k - \tau'_k}{\tau_k}
-]
-
-for each treatment arm (k).
-
-Important: be honest that (\theta) is **not causal** unless you make stronger assumptions (no unobserved confounders of M–Y link). Under syllabus constraints, you treat this as **suggestive evidence** about channels.
-
-### 3.4. Optional: build a parental engagement index
-
-To avoid multiple-testing chaos, you can build:
-
-* (M^{eng}_{hs1}): standardized index of parental engagement (PCA or simple average of z-scores of time and attendance variables).
-* (M^{exp}_{hs1}): standardized expectations index.
-
-Then run the mediation exercise separately for (M^{eng}) and (M^{exp}), plus maybe one combined index.
-
-This keeps the paper focused and reduces noise.
-
-### 3.5. Identification and assumptions
-
-What is causal and what is not:
-
-* **Causal:**
-
-  * Treatment → parental mechanisms (Step 1)
-  * Treatment → learning (reduced form, Step 2)
-
-  Because treatment is randomized at school level; you control for baseline outcomes and stratification.
-
-* **Not fully causal (but informative):**
-
-  * The exact proportion of the learning effect “explained” by parental mechanisms. For that you assume:
-
-    * no important unobserved factors that affect both (M) and (Y) after controlling for baseline, treatment, and observed covariates;
-    * that reverse causality (endline learning influencing reported (M)) is limited.
-
-You acknowledge these limitations explicitly in the discussion.
+| Model ID (run order) | Purpose / what it establishes | DV | Key RHS | Specification (DID / FD) | Outputs / must-do tasks |
+| --- | --- | --- | --- | --- | --- |
+| **T0: Baseline balance check** | Verify randomization worked: baseline outcomes/mediators balanced across arms. | Baseline $Y_{is0}$ and baseline $M_{hs0}$ | $SAM_s$, $SAMScore_s$, $SAMCam_s$, strata FE | $Y_{0} = \alpha_k + \tau_1 SAM + \tau_2 SAMScore + \tau_3 SAMCam + e$ (same for $M_0$). Randomization is within strata. | (1) Balance table with joint F-test across arms. (2) If imbalance appears, document and keep as robustness (do not “fix” with ANCOVA since you refuse it). |
+| **T1: Panel/attrition diagnostic** | Confirm your “balanced panel” restriction is not treatment-correlated. | $Panel_{i}=1$ (observed both waves) | Treatment dummies + strata FE + baseline covariates | LPM/logit: $Panel_i = \alpha_k + \pi_1 SAM + \pi_2 SAMScore + \pi_3 SAMCam + \rho X_{0} + u$. Your main analysis is balanced panel. | (1) Attrition-by-arm test. (2) If differential, add IPW robustness (still DID on weighted sample). |
+| **M1: “Positiveness” MLR (descriptive, not causal)** | Show the sign: improvements in parental engagement/expectations correlate with learning gains. | $\Delta Y_{is}$ | $\Delta M^{\text{eng}}_{hs}$, $\Delta M^{\text{exp}}_{hs}$ (or a few components), optionally treatment dummies | **FD association:** $\Delta Y_{is} = \alpha_k + \theta_1 \Delta M^{\text{eng}}_{hs} + \theta_2 \Delta M^{\text{exp}}_{hs} + r$. Optional add treatment dummies to show partial correlation. Mechanisms list is defined in your design. | (1) Table with $\theta_1,\theta_2$ sign/significance. (2) State explicitly: this is correlational (mediator–outcome confounding risk). |
+| **M2: ITT on learning (main DID / reduced form)** | Causal effect of each arm on learning gains (baseline benchmark). | $\Delta Y_{is}$ | $SAM_s$, $SAMScore_s$, $SAMCam_s$, strata FE | **FD ITT:** $\Delta Y_{is} = \alpha_k + \tau_1 SAM + \tau_2 SAMScore + \tau_3 SAMCam + r_{is}$. Uses baseline & endline test scores. | (1) Main ITT table by arm. (2) This becomes the reference $\tau_k$ for “shrinkage” later. |
+| **M3: ITT on mediators (treatment → parents)** | Causal effect of each arm on parental mechanisms (first leg). | $\Delta M_{hs}$ (index first) | Treatment dummies + strata FE | **FD ITT:** $\Delta M_{hs} = \alpha_k + \beta_1 SAM + \beta_2 SAMScore + \beta_3 SAMCam + e_{hs}$. Parental mechanisms come from HH surveys both waves. | (1) Mediator ITT table: engagement index and expectations index first. (2) Pre-commit: index-first then components. |
+| **M4: Mechanism model (DID shrink test, single mediator)** | Show treatment coefficients shrink when adding mediator changes (reduced-form mediation evidence). | $\Delta Y_{is}$ | Treatment dummies + $\Delta M_{hs}$ + strata FE | **FD augmented:** $\Delta Y_{is} = \alpha_k + \tau'_1 SAM + \tau'_2 SAMScore + \tau'_3 SAMCam + \theta\, \Delta M_{hs} + \omega$. This matches your “augment learning equation with mediators” logic. | (1) Side-by-side: M2 vs M4 (report $\tau_k$ and $\tau'_k$). (2) Compute rough share mediated: $(\tau_k - \tau'_k)/\tau_k$. |
+| **M5: Two-mediator mechanism model (engagement + expectations)** | Separate channels: which one absorbs more of the treatment effect. | $\Delta Y_{is}$ | Treatment dummies + $\Delta M^{\text{eng}}_{hs}$ + $\Delta M^{\text{exp}}_{hs}$ | $\Delta Y_{is} = \alpha_k + \tau'_1 SAM + \tau'_2 SAMScore + \tau'_3 SAMCam + \theta_1 \Delta M^{\text{eng}}_{hs} + \theta_2 \Delta M^{\text{exp}}_{hs} + \omega$. Engagement/expectations indices are explicitly defined as your main mediators. | (1) Compare shrinkage vs M4. (2) Note collinearity risk; interpret mainly via shrinkage stability, not individual $\theta$’s. |
+| **M6: Component-level ITT (what exactly moves?)** | Identify which specific parent inputs respond to KIAT. | $\Delta M^{(c)}_{hs}$ each component | Treatment dummies + strata FE | Same as M3 but for components: spending, study time, meeting frequency, expectations items, satisfaction. | (1) “Mechanism dashboard” table. (2) Apply multiple-testing correction (see M9). |
+| **M7: Component-level augmented learning (which inputs matter for gains?)** | Show which component changes correlate with learning gains while holding treatment fixed (still not fully causal for $\theta$). | $\Delta Y_{is}$ | Treatment dummies + selected $\Delta M^{(c)}$ + strata FE | $\Delta Y_{is} = \alpha_k + \tau'(\cdot) + \sum_c \theta_c \Delta M^{(c)} + \omega$. | (1) Keep number of components limited (or use index). (2) Use M9 correction and interpret carefully. |
+| **M8: Heterogeneity (pre-specified only)** | Where are effects larger (e.g., low baseline score group)? | $\Delta Y_{is}$ and/or $\Delta M_{hs}$ | Treatment dummies × subgroup indicator + strata FE | $\Delta Y_{is} = \alpha_k + \sum_k \tau_k T_k + \sum_k \psi_k (T_k \times G_i) + \omega$. Baseline score is used only to define $G_i$, not as ANCOVA regressor. | (1) Interaction table. (2) Limit to 1–2 splits max to avoid fishing. |
+| **M9: Multiple-testing control (mandatory for components)** | Prevent false positives when testing many mediator components. | — | — | Apply FDR (BH) or family-wise correction across the component set used in M6/M7. Your own README warns about multiple-testing chaos and recommends indices. | (1) Report both raw p and adjusted q (or adjusted p). (2) Emphasize index results as primary. |
+| **M10: Spec robustness (DID form vs FD form)** | Show equivalence / ensure no implementation bug. | $Y_{ist}$ in long format | $T_k \times Post_t$, unit FE | Re-estimate M2–M4 as **FE DID** in long form: $Y_{ist} = \alpha_k + \lambda_t + \sum_k \tau_k (T_k \times Post_t) + u_i + \nu$ and analogous for $M_{hst}$. The DID option is explicitly documented. | (1) Confirm coefficients match FD estimates. (2) If they don’t, your reshape/merge is wrong. |
 
 ---
 
-## 4. Threats and how you handle them
+Below is a **single “analysis-ready” variable map** for building the dataset to test **“Do Parental Engagement and Expectations Mediate Learning Gains?”** using KIAT Guru **baseline (2016)** + **endline (2018)**, with **treatment arms from process monitoring**.
 
-1. **Selective attrition of parents or students**
-   * Check if attrition rates differ by treatment arm and baseline covariates. ([RISE Programme][1])
-   * If strong differences exist, you can:
+### Variable map (what to use + how to treat it)
 
-     * Include controls for baseline covariates strongly predictive of attrition.
-     * Optionally use IPW: weight observations by inverse probability of being observed at endline.
+| Block                                                               | File(s) (wave)                                | Variables to pull                                                                              | Role                          | Treatment / harmonization to one analytic dataset                                                                                                                                                                                                                                               |
+| ------------------------------------------------------------------- | --------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Merge keys (student-level)**                                      | `bahasa_anchor.dta`, `math_anchor.dta` (2018) | `studentid_new`, `childid_new`, `schid_new`, `villageid_new`, `grade`                          | Keys                          | Keep as **string IDs**; enforce uniqueness at the **child-wave** level. Use `childid_new` as primary panel key; use `studentid_new` where needed.                                                                                                                                               |
+| **Merge keys (parent module)**                                      | `d_cp.dta` (2018)                             | `childid_new`, `studentid_new`, `parentid_new`, `schid_new`, `villageid_new`                   | Keys                          | Use to merge parent info to the child. If multiple parents per child, keep the prioritized respondent (usually already unique per `childid_new`).                                                                                                                                               |
+| **Panel tracking**                                                  | `d_cp.dta` (2018)                             | `dcov01d` (sample type), `dchildid_pnl` (replaced-panel id)                                    | Sample restriction / tracking | Primary analysis for “learning gains” should use **panel kids**: `dcov01d==1 (PANEL)`; treat replacement (`dcov01d==5`) as **not panel** unless you explicitly model replacement.                                                                                                               |
+| **Treatment assignment (arms)**                                     | Process monitoring `file_1.dta`               | `kelompok` (treatment group), `schid_new`                                                      | Treatment                     | Merge treatment at **school level** (`schid_new`). Create dummies: `Control`, `SAM`, `SAM+Score`, `SAM+Camera` (labels come from your project convention; `kelompok` is the source).                                                                                                            |
+| **Baseline school controls (optional but standard)**                | Process monitoring `file_6_2018.dta`          | `rt_bin`, `rt_mat`, `rt_ipa`, `rt_tot` (UN averages 2015/2016)                                 | Controls                      | Merge by `schid_new` if present in that file (or by concordance in PM structure). Use as **pre-treatment school quality controls**. Standardize (z) across schools.                                                                                                                             |
+| **Outcome: Indonesian test score**                                  | `bahasa_anchor.dta` (2018)                    | `bah_score`                                                                                    | Outcome (Y)                   | Convert to **z-score within wave×grade** (recommended). For gains: `Δbah_z = bah_z_endline − bah_z_baseline`.                                                                                                                                                                                   |
+| **Outcome: Math test score**                                        | `math_anchor.dta` (2018)                      | `mat_score`                                                                                    | Outcome (Y)                   | Same: **z within wave×grade**; compute `Δmat_z`.                                                                                                                                                                                                                                                |
+| **Outcome (baseline wave)**                                         | `bahasa_anchor.dta`, `math_anchor.dta` (2016) | *Variables exist but the local 2016 dictionary has placeholders*                               | Outcome (Y0)                  | You must confirm actual baseline score variable names in the raw `.dta`. Goal is to construct **baseline z-scores** comparable by grade. If only item-level exists, compute total scores first, then standardize.                                                                               |
+| **Outcome (follow-up raw answers)**                                 | `j_tes1.dta`, `j_tes2.dta`, `k_tes1.dta`, `k_tes2.dta` (2019) | Item-level Bahasa/Math answers (individual and group)                                          | Follow-up outcomes            | 2019 follow-up ships raw answer files only; no `bahasa_anchor.dta` / `math_anchor.dta` are present. Scores must be derived (or anchored) externally before use.                                                                                                                                |
+| **Test participation filter (recommended)**                         | `k_cov.dta` (2016, 2018)                      | `kcov05a` (“child tested?”), plus `kcov06` (grade)                                             | Sample restriction            | Keep `kcov05a==1` to avoid “missing by design” test outcomes. Use `kcov06` to cross-check grade vs anchor `grade`.                                                                                                                                                                              |
+| **Mediator 1: Home learning time**                                  | `d_pr2.dta` (2016, 2018)                      | `dpr04`, `dpr05`, `dpr06` (time allocations)                                                   | Mediator (M)                  | Recode special codes (e.g., “don’t know”/“missing”) to `.`; cap extreme values (winsorize 99th pct). Construct **weekly minutes/hours index**: `M_time = z(dpr04)+z(dpr05)+z(dpr06)` / 3 (then z).                                                                                              |
+| **Mediator 2: Education spending (fees/costs)**                     | `d_ps.dta` (2016, 2018)                       | `dps01type`, `dps01`/`dps01a`, `dps02` (payment frequency), `dps04a`, `dps07`                  | Mediator (M)                  | **Harmonize money**: `destring` if stored as string; set 0 vs missing carefully. Convert to **monthly equivalent** using `dps02` (“frequency of payment”) , then compute totals (e.g., tuition + uniforms + books where available). Winsorize heavy right tail. Use `log(1+x)` for regressions. |
+| **Mediator 3: Education expectations (aspirations)**                | `d_po.dta` (2016, 2018)                       | `dpo01`–`dpo05` (importance/belief about schooling)                                            | Mediator (M)                  | Likert (1–4) with `8=Tidak tahu`, sometimes `9=Missing`  → set 8/9 to missing. Build expectation index as mean of standardized items, then z.                                                                                                                                                   |
+| **Mediator 4: Parent agency + school responsiveness**               | `d_po.dta` (2016, 2018)                       | `dpo06`, `dpo07`, `dpo08` (principal seeks input, teacher open to critique, parent reluctant)  | Mediator (M) / mechanism      | Recode 8 to missing. Reverse-code `dpo08` (higher = more reluctance) so that higher means **more agency/openness**. Combine into an index or keep as separate mediators.                                                                                                                        |
+| **Baseline child demographics**                                     | `h_data.dta` (2016)                           | `hsex`, `hbirthdate`, `hagrade`                                                                | Controls                      | Create age at baseline from `hbirthdate`; use `hsex` binary; use `hagrade` as grade cross-check. Keep these **pre-treatment**.                                                                                                                                                                  |
+| **Baseline household/parent background**                            | `h_data.dta` (2016)                           | `hfedu`, `hmedu`, `hpaud`, `hmarel`                                                            | Controls                      | Use parental education (years) as key confounders for engagement/expectations. `hpaud` as early-childhood baseline control. Recode missing cleanly.                                                                                                                                             |
+| **Wave/time variable (constructed)**                                | (all merged files)                            | `wave` ∈ {0=2016, 1=2018}                                                                      | Structure                     | Reshape to **long** (child×wave) or keep wide then compute deltas. For mediation with “learning gains”, you typically need **baseline and endline** in a consistent structure.                                                                                                                  |
+| **Learning gain (constructed)**                                     | from outcomes                                 | `Δbah_z`, `Δmat_z`                                                                             | Main dependent variable       | Preferred in your “new setup”: `ΔY = Y_endline − Y_baseline` (per subject). If you instead use ANCOVA, control for baseline score; but for gains, deltas are the core.                                                                                                                          |
+| **Mediator change (constructed, if you want “mediating the gain”)** | from mediators                                | `ΔM_time`, `ΔM_spend`, `ΔM_expect`, `ΔM_agency`                                                | Mediation target              | Compute changes the same way as outcomes (endline − baseline). If mediator is only measured endline (not the case here), you cannot do Δ; you’d do post-only mediation with baseline covariates.                                                                                                |
 
-2. **Measurement error in parental variables**
-   * Self-reported time and spending are noisy.
-   * Using an index reduces noise; you can also aggregate to school level (average parental engagement in school (s)) and run school-level regressions as robustness.
+**Minimal “must-have” set (if you want the cleanest first pass):**
 
-3. **Within-school clustering and spillovers**
-   * Parents talk to each other; treatment is at school level, so this is part of the treatment effect, not a threat.
-   * Just use proper clustering of SEs at school/village.
-
-4. **Multiple mediators and multicollinearity**
-   * Parental engagement variables are correlated. Start with separate models for:
-     * engagement index only,
-     * expectations index only,
-     * then a model including both.
-   * Report that collinearity might make individual coefficients unstable but that the overall “shrinkage” of (\tau_k) is robust.
-
-
-### 1. Research question and contribution
-
-Remote primary schools in Indonesia suffer from chronically low learning outcomes despite large increases in education spending and teacher allowances over the past two decades.([World Bank][1]) In this context, the KIAT Guru program combines community-based social accountability (“Service Agreement” and “Community Score Card”) with performance-based incentives linked to the Teacher Special Allowance (TSA) for teachers in remote areas.([NBER][2]) Randomized assignment of 270 eligible schools across five remote districts into a control group and three treatment arms—social accountability only (SAM), SAM plus performance pay based on teacher presence (SAM+Cam), and SAM plus performance pay based on teacher service quality (SAM+Score)—has been shown to improve student learning, especially under SAM+Cam.([NBER][2])
-
-Existing impact evaluations focus on two main margins: teacher behaviour (attendance, time on learning-enhancing activities) and student learning outcomes.([NBER][2]) Recent work documents that KIAT Guru interventions also increase parental investments in children’s education—higher education expenditures, reduced child labour, more hours supervising study at home, and more meetings with teachers—again with the largest impacts under SAM+Cam.([NBER][2]) However, these parental responses are treated as secondary outcomes; there is no systematic attempt to quantify how far the learning gains operate through changes in parental engagement and expectations, rather than only through direct effects on teachers. Complementary qualitative and conceptual work on “coherence” in community accountability emphasises that information and motivation of parents are central to KIAT Guru’s theory of change, but this is not turned into a formal mediation analysis.([RISE Programme][3])
-
-This paper addresses that gap by asking: **to what extent do changes in parental engagement and expectations mediate the impact of KIAT Guru on student learning in remote Indonesian primary schools?** We first estimate the intent-to-treat (ITT) effects of each KIAT treatment arm on parental behaviours and beliefs, using the randomized school-level assignment and panel household surveys. We then examine the association between these parental mechanisms and student learning outcomes, conditioning on treatment and baseline test scores. Finally, we compare treatment coefficients in learning regressions with and without parental mediators to provide reduced-form evidence on the share of KIAT Guru’s learning impact that is plausibly channelled through parents. In doing so, the paper moves parental engagement from a narrative side effect to a quantified mechanism within a well-identified RCT framework.
-
----
-
-### 2. Data and methodology
-
-#### 2.1 Data and setting
-
-The study uses microdata from the KIAT Guru impact evaluation. Eligible schools are primary schools under the Ministry of Education and Culture located in remote villages at least one hour from the district capital, with at least 70 students and at least three TSA-receiving teachers in 2017.([NBER][2]) A total of **270 schools** in **220 villages** across **five districts** (Ketapang, Sintang, Landak in West Kalimantan; East and West Manggarai in East Nusa Tenggara) were selected.([NBER][2]) Schools were randomly assigned, within strata defined by village connectivity and school characteristics, to one of four groups: Control, SAM, SAM+Cam, and SAM+Score.([NBER][2])
-
-Three survey waves were conducted: a **baseline** in late 2016–early 2017, an **endline** roughly one year after implementation (early 2018), and a **follow-up** in 2019 for a subset of treatment arms.([NBER][2]) At each wave, the evaluation team collected: (i) student learning assessments in Indonesian and mathematics for all students in grades 1–5 at baseline and the same cohorts at endline; (ii) an unannounced Teacher Absence Survey; and (iii) structured interviews with principals, teachers, village officials, school and user committees, and a **random sample of 20 households per school** with children enrolled in the participating school, plus all panel parents.([NBER][2]) Parents were asked detailed questions on socio-economic characteristics, perceptions of school quality, interaction with teachers and schools, and their monetary and time investments in children’s education.([NBER][2])
-
-For this paper, the main analysis focuses on the balanced panel of children and their surveyed parents observed at both baseline and endline in the 270 schools, using the student learning assessment (SLA) scores and household survey data. Learning outcomes are measured as grade-adjusted standardized scores combining Indonesian and mathematics, following the original evaluation.([NBER][2]) Parental mechanisms are constructed from the household survey: education expenditures in the past academic year, indicators of child labour, total weekly hours in which the child is accompanied while studying at home, frequency of parent–teacher meetings, satisfaction with school and teacher, and expectations about the child’s highest future education level.([NBER][2]) Where appropriate, we standardize and aggregate these dimensions into indices of parental engagement and parental expectations.
-
-#### 2.2 Outcomes and mediators
-
-Let (Y_{is1}) denote the grade-adjusted standardized learning score at endline for child (i) in school (s), and (Y_{is0}) the corresponding baseline score. The primary outcome of interest is (Y_{is1}). Parental mechanisms are denoted (M_{hs1}), where (h) indexes the parent or household associated with child (i). We distinguish:
-
-* (M^{eng}_{hs1}): a standardized **parental engagement index** combining education expenditures, hours accompanying study, and number of meetings with teachers.
-* (M^{exp}_{hs1}): a standardized **expectations index**, based on reported desired/expected educational attainment and satisfaction with the child’s learning and school quality.
-* In robustness checks, we also examine the individual components (e.g. expenditures, accompaniment hours) separately.
-
-Baseline values (M_{hs0}) are constructed analogously wherever the variables are available at baseline.
-
-#### 2.3 Empirical strategy
-
-Because schools were randomly assigned to treatments conditional on strata, the causal effect of KIAT Guru on parental behaviours and learning can be estimated using standard RCT estimators. We follow the main evaluation and use **ANCOVA** specifications, which have higher power than pure difference-in-differences in this setting.([NBER][2])
-
-Let (SAM_s), (SAMScore_s), and (SAMCam_s) be dummy variables indicating the treatment arm for school (s), with Control as the omitted category. Let (\alpha_k) be strata fixed effects, (X_{is0}) a vector of baseline child and household characteristics, and (Z_s) baseline school characteristics.
-
-**Step 1: ITT effects on parental mechanisms (treatment → M).**
-
-For each mediator (M) (either an index or component), we estimate:
-
-[
-M_{hs1} = \alpha_k
-
-* \beta_1 SAM_s
-* \beta_2 SAMScore_s
-* \beta_3 SAMCam_s
-* \gamma M_{hs0}
-* \delta' X_{hs0}
-* \eta' Z_s
-* \varepsilon_{hs}.
-  ]
-
-Here (\beta_1, \beta_2, \beta_3) capture the ITT impact of each KIAT arm on parental behaviour or expectations at endline, controlling for baseline levels and covariates. Standard errors are clustered at the school level. This step provides causal estimates of how KIAT Guru changes parental engagement and expectations, building on but extending the descriptive analysis of parental investments in the existing evaluation.([NBER][2])
-
-**Step 2: ITT effects on student learning (treatment → Y).**
-
-We reproduce and slightly adapt the main learning specification:
-
-[
-Y_{is1} = \alpha_k
-
-* \tau_1 SAM_s
-* \tau_2 SAMScore_s
-* \tau_3 SAMCam_s
-* \phi Y_{is0}
-* \delta' X_{is0}
-* \eta' Z_s
-* \nu_{is}.
-  ]
-
-The coefficients (\tau_1, \tau_2, \tau_3) represent the causal impact of each treatment arm on endline learning, relative to control, conditional on baseline achievement and covariates. As in the original study, we expect SAM+Cam to yield the largest learning gains (around 0.17–0.20 standard deviations after one year).([NBER][2])
-
-**Step 3: Reduced-form mediation analysis (treatment + M → Y).**
-
-To assess the extent to which changes in parental mechanisms mediate the treatment effect on learning, we augment the learning regression with (M_{hs1}):
-
-[
-Y_{is1} = \alpha_k
-
-* \tau'_1 SAM_s
-* \tau'_2 SAMScore_s
-* \tau'_3 SAMCam_s
-* \theta M_{hs1}
-* \phi Y_{is0}
-* \delta' X_{is0}
-* \eta' Z_s
-* \upsilon_{is}.
-  ]
-
-We estimate separate models for (M^{eng}) and (M^{exp}), and then a combined model including both indices. The parameter (\theta) captures the association between the parental mechanism and learning, conditional on treatment and baseline controls. Comparing (\tau'_k) with (\tau_k) from Step 2 allows us to quantify how much the estimated treatment effect shrinks when parental behaviours or expectations are held constant. A simple measure of the share of the effect “explained” by mediator (M) is:
-
-[
-\text{Share mediated}_k \approx \frac{\tau_k - \tau'_k}{\tau_k},
-]
-
-for each treatment arm (k \in {SAM, SAMScore, SAMCam}).
-
-This is a **reduced-form mediation** exercise, not a full structural identification of causal mediation. The treatment → M and treatment → Y links are causal because of randomization; the M → Y link is interpreted more cautiously as an adjusted association.
-
-#### 2.4 Identification assumptions and limitations
-
-The identification of ITT effects in Steps 1 and 2 relies on standard RCT assumptions: random assignment within strata, no interference across schools conditional on treatment, and balanced attrition. The original evaluation finds good covariate balance and no strong evidence that attrition differs systematically across treatment arms; we replicate and report these checks.([NBER][2])
-
-The mediation step additionally assumes that, after controlling for baseline outcomes, covariates, treatment status, and strata, there are no unobserved factors that jointly determine both parental mechanisms and endline learning in a way that would fully confound (\theta). This is a strong assumption, so we interpret the mediation results as **suggestive evidence on channels**, not as exact causal decompositions. To probe robustness, we plan to: (i) construct alternative engagement indices; (ii) re-estimate models using school-level averages of parental indices to reduce idiosyncratic measurement error; and (iii) apply inverse-probability weights if attrition is found to depend on observables.([NBER][2])
-
-[1]: https://documents1.worldbank.org/curated/en/552081590478574722/pdf/Community-Participation-and-Teacher-Accountability-Improving-Learning-Outcomes-in-Remote-Areas-of-Indonesia.pdf "World Bank Document"
-[2]: https://www.nber.org/system/files/working_papers/w30758/w30758.pdf "Does Performance Pay Enhance Social Accountability? Evidence from Remote Schools in Indonesia"
-[3]: https://riseprogramme.org/sites/default/files/2022-02/Role_Coherence_Strengthening_Community_Accountability_Indonesia.pdf?utm_source=chatgpt.com "The Role of Coherence in Strengthening ..."
+* Keys + panel restriction: `childid_new`, `schid_new`, `dcov01d` (panel), `kcov05a` (tested).  
+* Treatment: `kelompok` (school-level). 
+* Outcomes: `bah_score`, `mat_score` (baseline+endline).
+* Mediators: `dpr04-06`, `dpo01-08`, spending core (`dps01*`, `dps02`).   
 
